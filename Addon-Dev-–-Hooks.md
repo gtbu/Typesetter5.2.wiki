@@ -1,184 +1,224 @@
 Addon hooks are defined in the Addon.ini file of a plugin or theme and registered during its installation. During addon development, to add or remove hooks, the addon must be updated (or uninstalled / reinstalled) via Typesetter's admin menu.
 
-Filters: Filter hooks are designed to manipulate certain values that are used in the execution of Typesetter. Depending on the hook, the output, the response to a certain request or the behavior of the system can be changed. Usually one or more parameters are passed to the hook function / method as an array or as an array of arrays. The called filter method will normally return the first passed parameter – in a modified form.
+**Filters**: Filter hooks are designed to manipulate certain values that are used in the execution of Typesetter. Depending on the hook, the output, the response to a certain request or the behavior of the system can be changed. Usually one or more parameters are passed to the hook function / method as an array or as an array of arrays. The called filter method will normally return the first passed parameter &ndash; in a modified form.
 
-Actions: Contrary to filters, action hook calls do not expect a return value and they do not necessarily pass any parameters. They may, for example, be used to simply output content at the point in the CMS execution stack where the hook is called, e.g. when the <head> section of a page is created. Action hook calls may also trigger the execution of custom actions (hence the name) such as creating a custom thumbnail from a just uploaded image.
+**Actions**: Contrary to filters, action hook calls do not expect a return value and they do not necessarily pass any parameters. They may, for example, be used to simply output content at the point in the CMS execution stack where the hook is called, e.g. when the &lt;head&gt; section of a page is created. Action hook calls may also trigger the execution of custom actions (hence the name) such as creating a custom thumbnail from a just uploaded image.
 
 Both filter and action hooks are commonly used to process global variables (e.g. $config), global objects (e.g. $page) or superglobals (e.g. $_REQUEST). It largely depends on the point where the hook is called if a global variable, object or object property is already available. For optimal performance, it is recommended to implement early exit conditions in hook methods to avoid unnecessary code execution. If a hook is used by several addons, its calls will be executed in the order of addon installation. This fact usually has no noticable effect but may play a role in plugin design under rather special circumstances, e.g. when addons themselves call other addon hooks.
-All Current Plugin Hooks
-A
 
-    [AdminLinkLabel](https://github.com/gtbu/Typesetter5.2/blob/master/include/admin/Tools.php)[Line 349](filter) (new as of ver. 5.2)
-    Replace an Admin Link Label (of a plugin or theme) e.g. for internationalization, based on $config('language')
 
-    AllowedTypes	(filter)
-    Change the file type extensions allowed to upload via finder
+## All Current Plugin Hooks ##
 
-    AntiSpam_Form	(filter)
-    Append form elements to the contact form, e.g. for anti-spam measures
+# A #
 
-    AntiSpam_Check	(filter)
-    Check the submitted input values of the contact form, e.g. to verify anti-spam measures added via AntiSpam_Form
+* [AdminLinkLabel](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27AdminLinkLabel%27%22)  						(filter) (new as of ver. 5.2)  
+			Replace an Admin Link Label (of a plugin or theme) e.g. for internationalization, based on `$config('language')`
 
-    AvailableClasses	(filter) (new as of ver. 5.2)
-    Dynamically filters the Available Classes array before loaded into the Manage Sections editor. Does not affect the saved classes via configuration.
+* [AllowedTypes](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27AllowedTypes%27%22)							(filter)  
+			Change the file type extensions allowed to upload via finder
 
-B
-C
+* [AntiSpam_Form](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27AntiSpam_Form%27%22)						(filter)  
+			Append form elements to the contact form, e.g. for anti-spam measures
 
-    CKEditorConfig	(filter)
-    Allows to change the CKEditor configuration in order to add / remove toolbar elements and others
+* [AntiSpam_Check](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27AntiSpam_Check%27%22)						(filter)  
+			Check the submitted input values of the contact form, e.g. to verify anti-spam measures added via AntiSpam_Form
 
-    CKEditorPlugins	(filter)
-    Allows to add CKEditor plugins
+* [AvailableClasses](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27AvailableClasses%27%22)					(filter) (new as of ver. 5.2)  
+			Dynamically filters the Available Classes array before loaded into the Manage Sections editor. Does not affect the saved classes via configuration.
 
-    CleanText	(filter)
-    Allows to modify strings after being filtered by the CleanText method
 
-    contact_form_check	(filter)
-    May be used to prevent sending an e-mail by returning false
+# B #
 
-    contact_form_pre_captcha	(action)
-    May be used to echo html / text before the output of a CAPTCHA in the contact form
 
-D
-E
+# C #
 
-    edit_layout_cmd	(action)
-    No description
+* [CKEditorConfig](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27CKEditorConfig%27%22)						(filter)  
+			Allows to change the CKEditor configuration in order to add&nbsp;/&nbsp;remove toolbar elements and others
 
-    ExecArea	(filter)
-    May be used to modify parameters before they are passed to the \gp\tool\Output::ExecInfo function
+* [CKEditorPlugins](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27CKEditorPlugins%27%22)					(filter)  
+			Allows to add CKEditor plugins
 
-F
+* [CleanText](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27CleanText%27%22)								(filter)  
+			Allows to modify strings after being filtered by the CleanText method
 
-    FileDeleted	(action)
-    Allows to take actions after a file was deleted (via finder or gallery editor)
+* [contact_form_check](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27contact_form_check%27%22)				(filter)  
+			May be used to prevent sending an e-mail by returning `false`
 
-    FileUploaded	(action)
-    Allows to take actions after a file was uloaded (via finder or gallery editor)
+* [contact_form_pre_captcha](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AAction%28%27contact_form_pre_captcha%27%22)	(action)  
+			May be used to echo html / text before the output of a CAPTCHA in the contact form
 
-    FinderOptionsClient	(filter)
-    May be used to modify the client options of finder
 
-G
+# D #
 
-    GenerateContent_Admin	(action)
-    Add to all pages in case a user adds a gallery
 
-    GetAdminLink	(action)
-    May be used to add output to the admin link (login / logout link)
+# E #
 
-    GetContent_After	(action)
-    Gets called after the content has been send, so you can add your own stuff
+* [edit_layout_cmd](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AAction%28%27edit_layout_cmd%27%22)					(action)  
+			No description
 
-    GetDefaultContent	(filter)
-    Get the default content for the specified content type (section type)
+* [ExecArea](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27ExecArea%27%22)									(filter)  
+			May be used to modify parameters before they are passed to the `\gp\tool\Output::ExecInfo` function
 
-    GetHead	(action)
-    May be used to add output to the <head> section. Last chance to modify the page object before template.php is executed
 
-    GetMenuArray	(filter)
-    Allows to modify a menu before rendering
 
-    GetUrl	(filter)
-    May be used to filter urls generated by the \gp\tool::GetUrlfunction
+# F #
 
-H
+* [FileDeleted](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AAction%28%27FileDeleted%27%22)							(action)  
+			Allows to take actions after a file was deleted (via finder or gallery editor)
 
-    HeadContent	(action)
-    Gets called before ob_start() so plugins can get buffer content
+* [FileUploaded](https://github.com/gtbu/Typesetter5.2setter/search?q=%22Plugins%3A%3AAction%28%27FileUploaded%27%22)							(action)  
+			Allows to take actions after a file was uloaded (via finder or gallery editor)
 
-    Html_Output	(filter)
-    Allows to filter the DOM array of the html output before saving it, e.g. to remove elements that shouldn't be saved
+* [FinderOptionsClient](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27FinderOptionsClient%27%22)			(filter)  
+			May be used to modify the client options of finder
 
-I
 
-    InlineEdit_Scripts	(filter)
-    Define the script content sent to the editor component of a section type (via AJAX)
+# G #
 
-J
-K
-L
+* [GenerateContent_Admin](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AAction%28%27GenerateContent_Admin%27%22)		(action)  
+				Add to all pages in case a user adds a gallery
 
-    LoggedIn	(filter)
-    May be used to modify the boolean returned by the \gp\tool\LoggedIn function. Use it wisely.
+* [GetAdminLink](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AAction%28%27GetAdminLink%27%22)							(action)  
+			May be used to add output to the admin link (login / logout link)
 
-M
+* [GetContent_After](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AAction%28%27GetContent_After%27%22)					(action)  
+			Gets called after the content has been send, so you can add your own stuff
 
-    MenuCommand	(filter)
-    Allows to modify the $cmd value used by menu editing operations
+* [GetDefaultContent](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27GetDefaultContent%27%22)				(filter)  
+			Get the default content for the specified content type (section type)
 
-    MenuPageOptions	(action)
-    Allows to add options (e.g. controls) to the menu editing callout in Page Manager
+* [GetHead](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AAction%28%27GetHead%27%22)									(action)  
+			May be used to add output to the `<head>` section. Last chance to modify the page object before template.php is executed
 
-    MenuPageTrashed	(action)
-    May be used to take custom actions after a menu item (page) was moved to the trash
+* [GetMenuArray](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27GetMenuArray%27%22)							(filter)  
+			Allows to modify a menu before rendering
+			
+* [GetUrl](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27GetUrl%27%22)										(filter)  
+			May be used to filter urls generated by the `\gp\tool::GetUrl`function
 
-    MetaTitle	(filter)
-    Allows to modify the content of the <title> tag in the <head> section
 
-N
+# H #
 
-    NewSections	(filter)
-    Used to define new section types that can be added to a page via 'Sections' (formerly 'Page') mode of the content editor
+* [HeadContent](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AAction%28%27HeadContent%27%22)							(action)  
+			Gets called before ob_start() so plugins can get buffer content
 
-    Notifications	(action) (new as of ver. 5.2)
-    Allows to use the methods of the $notifications object e.g. to add custom ones before output
+* [Html_Output](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27Html_Output%27%22)							(filter)  
+			Allows to filter the DOM array of the html output before saving it, e.g. to remove elements that shouldn't be saved
 
-O
-P
 
-    PageCreated	(action)
-    Allows to take additional actions when a new page was created
+# I #
 
-    PageRunScript	(filter)
-    A mighty hook, called relatively early, that allows to execute own functions based on the passed cmd parameter in a request. It has complete control of the type and content of the response / output
+* [InlineEdit_Scripts](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27InlineEdit_Scripts%27%22)				(filter)  
+			Define the script content sent to the editor component of a section type (via AJAX)
 
-    PageSetVars	(action)
-    A hook called relatively early to modify variables of the $page object
 
-    PostedSlug	(filter)
-    May be used to modify a slug posted by the user. Called after cleaning / filtering a slug by the \gp\admin\Tools::PostedSlug function
+# J #
 
-Q
-R
 
-    RenameFileDone	(action)
-    May be used to take custom actions once a file was deleted (via finder)
+# K #
 
-    ReplaceContentVars	(filter) (new as of ver. 5.2)
-    Allows to change existing or implement additional processing / replacement of variables used in content
 
-S
+# L #
 
-    SaveSection	(filter)
-    Used to process posted data of certain / custom section types before saving them
+* [LoggedIn](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27LoggedIn%27%22)									(filter)  
+			May be used to modify the boolean returned by the `\gp\tool\LoggedIn` function. Use it wisely.
+			
 
-    Search	(action)
-    Used to add custom content to be queried by Typesetter's built-in search 'engine'
 
-    SectionIsHidden	(filter)
-    Allows to change a content section's hidden state programmatically
+# M #
 
-    SectionToContent	(filter)
-    This filter is used to return formatted content built from the $section_data array
+* [MenuCommand](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27MenuCommand%27%22)							(filter)  
+			Allows to modify the `$cmd` value used by menu editing operations
 
-    SectionTypes	(filter)
-    Used with plugins to introduce / register new section types to the CMS
+* [MenuPageOptions](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AAction%28%27MenuPageOptions%27%22)					(action)  
+			Allows to add options (e.g. controls) to the menu editing callout in Page Manager
 
-    SimilarTitles	(filter) (new as of ver. 5.2)
-    Hook to filter/remove similar page links suggested on the 'Missing' (Error 404) page and used for auto-redirection
+* [MenuPageTrashed](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AAction%28%27MenuPageTrashed%27%22)					(action)  
+			May be used to take custom actions after a menu item (page) was moved to the trash
 
-T
-U
-V
-W
+* [MetaTitle](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27MetaTitle%27%22)								(filter)  
+			Allows to modify the content of the `<title>` tag in the `<head>` section
 
-    WhichPage	(filter)
-    The WhichPage filter hook is one of the first hooks called hence it can be used for quite a lot of 'early stuff'.
 
-X
-Y
-Z
-Add a custom footer 
+# N #
+
+* [NewSections](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27NewSections%27%22)							(filter)  
+			Used to define new section types that can be added to a page via 'Sections' (formerly 'Page') mode of the content editor
+
+* [Notifications](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AAction%28%27Notifications%27%22)						(action) (new as of ver. 5.2)  
+			Allows to use the methods of the `$notifications` object e.g. to add custom ones before output
+
+
+# O #
+
+
+# P #
+
+* [PageCreated](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AAction%28%27PageCreated%27%22)							(action)  
+			Allows to take additional actions when a new page was created
+
+* [PageRunScript](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27PageRunScript%27%22)						(filter)  
+			A mighty hook, called relatively early, that allows to execute own functions based on the passed cmd parameter in a request. It has complete control of the type and content of the response / output
+
+* [PageSetVars](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AAction%28%27PageSetVars%27%22)							(action)  
+			A hook called relatively early to modify variables of the `$page` object
+
+* [PostedSlug](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27PostedSlug%27%22)								(filter)  
+			May be used to modify a slug posted by the user. Called after cleaning / filtering a slug by the `\gp\admin\Tools::PostedSlug` function
+
+
+# Q #
+
+
+# R #
+
+* [RenameFileDone](https://github.com//gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AAction%28%27RenameFileDone%27%22)						(action)  
+			May be used to take custom actions once a file was deleted (via finder)
+
+* [ReplaceContentVars](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27ReplaceContentVars%27%22)				(filter) (new as of ver. 5.2)  
+			Allows to change existing or implement additional processing / replacement of variables used in content
+
+
+# S #
+
+* [SaveSection](https://github.com//gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27SaveSection%27%22)							(filter)  
+			Used to process posted data of certain / custom section types before saving them
+
+* [Search](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AAction%28%27Search%27%22)										(action)  
+			Used to add custom content to be queried by Typesetter's built-in search 'engine'
+
+* [SectionIsHidden](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27SectionIsHidden%27%22)					(filter)  
+			Allows to change a content section's hidden state programmatically
+
+* [SectionToContent](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27SectionToContent%27%22)					(filter)  
+			This filter is used to return formatted content built from the $section_data array
+
+* [SectionTypes](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27SectionTypes%27%22)							(filter)  
+			Used with plugins to introduce / register new section types to the CMS
+
+* [SimilarTitles](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27SimilarTitles%27%22)						(filter) (new as of ver. 5.2)  
+			Hook to filter/remove similar page links suggested on the 'Missing' (Error 404) page and used for auto-redirection
+
+
+# T #
+
+
+# U #
+
+
+# V #
+
+
+# W #
+
+* [WhichPage](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27WhichPage%27%22)								(filter)  
+			The WhichPage filter hook is one of the first hooks called hence it can be used for quite a lot of 'early stuff'.
+
+
+# X #
+
+
+# Y #
+
+
+# Z #
