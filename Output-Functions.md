@@ -7,7 +7,7 @@
 
 <p>&nbsp;</p>
 
-<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2"></div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php </code>
+<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php </code>
 <code class="php variable">$page</code><code class="php plain">-&gt;GetContent(); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
 
 <p>&nbsp;</p>
@@ -18,7 +18,7 @@
 
 <p>&nbsp;</p>
 
-<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php gpOutput::GetHead(); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
+<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::GetHead(); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
 
 <p>&nbsp;</p>
 
@@ -28,7 +28,7 @@
 
 <p>&nbsp;</p>
 
-<div><div id="highlighter_158285" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php gpOutput::GetAdminLink(); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
+<div><div id="highlighter_158285" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"> <code class="php plain">&lt;?php gpOutput::GetAdminLink(); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
 
 <p>&nbsp;</p>
 
@@ -41,7 +41,7 @@
 
 <p>&nbsp;</p>
 
-<div><div id="highlighter_177837" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2"  >1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'Menu'</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
+<div><div id="highlighter_177837" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'Menu'</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
 
 <p>&nbsp;</p>
 
@@ -51,7 +51,7 @@
 
 <p>&nbsp;</p>
 
-<div><div id="highlighter_967818" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2"  >1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'FullMenu'</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
+<div><div id="highlighter_967818" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'FullMenu'</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
 
 <p>&nbsp;</p>
 
@@ -61,7 +61,7 @@
 
 <p>&nbsp;</p>
 
-<div><div id="highlighter_439363" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2"  >1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'SubMenu'</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
+<div><div id="highlighter_439363" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'SubMenu'</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
 
 <p>&nbsp;</p>
 
@@ -71,7 +71,7 @@
 
 <p>&nbsp;</p>
 
-<div><div id="highlighter_575865" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2"  >1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'ExpandMenu'</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
+<div><div id="highlighter_575865" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'ExpandMenu'</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
 
 <p>&nbsp;</p>
 
@@ -81,7 +81,7 @@
 
 <p>&nbsp;</p>
 
-<div><div id="highlighter_510477" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2"  >1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'ExpandLastMenu'</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
+<div><div id="highlighter_510477" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'ExpandLastMenu'</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
 
 <p>&nbsp;</p>
 
@@ -91,7 +91,7 @@
 
 <p>&nbsp;</p>
 
-<div><div id="highlighter_955093" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2"  >1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'TopTwoMenu'</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
+<div><div id="highlighter_955093" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'TopTwoMenu'</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
 
 <p>&nbsp;</p>
 
@@ -101,7 +101,7 @@
 
 <p>&nbsp;</p>
 
-<div><div id="highlighter_916635" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2"  >1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'BottomTwoMenu'</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
+<div><div id="highlighter_916635" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'BottomTwoMenu'</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
 
 <p>&nbsp;</p>
 
@@ -111,7 +111,7 @@
 
 <p>&nbsp;</p>
 
-<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2"  >1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'MiddleSubMenu'</code><code class="php plain">);&nbsp; ?&gt;</code></div></div></td></tr></tbody></table></div></div>
+<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'MiddleSubMenu'</code><code class="php plain">);&nbsp; ?&gt;</code></div></div></td></tr></tbody></table></div></div>
 
 <p>&nbsp;</p>
 
@@ -121,7 +121,7 @@
 
 <p>&nbsp;</p>
 
-<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2"  >1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'BottomSubMenu'</code><code class="php plain">);&nbsp; ?&gt;</code></div></div></td></tr></tbody></table></div></div>
+<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'BottomSubMenu'</code><code class="php plain">);&nbsp; ?&gt;</code></div></div></td></tr></tbody></table></div></div>
 
 <p>&nbsp;</p>
 
@@ -136,7 +136,7 @@
 
 <p>&nbsp;</p>
 
-<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2"  >1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'Extra'</code><code class="php plain">,string </code><code class="php variable"  >$area</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
+<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'Extra'</code><code class="php plain">,string </code><code class="php variable"  >$area</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
 
 <p>&nbsp;</p>
 
@@ -151,7 +151,7 @@
 
 <p>&nbsp;</p>
 
-<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2"  >1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php gpOutput::GetImage( string </code><code class="php variable"  >$image_path</code> <code class="php plain">, </code><code class="php keyword">array</code> <code class="php variable"  >$html_attributes</code> <code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
+<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::GetImage( string </code><code class="php variable"  >$image_path</code> <code class="php plain">, </code><code class="php keyword">array</code> <code class="php variable"  >$html_attributes</code> <code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
 
 <p>&nbsp;</p>
 
@@ -171,10 +171,10 @@
 
 <p>&nbsp;</p>
 
-<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2"  >1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php gpOutput::Area(string </code><code class="php variable"  >$area_name</code><code class="php plain">, string </code><code class="php variable"  >$html</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
+<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Area(string </code><code class="php variable"  >$area_name</code><code class="php plain">, string </code><code class="php variable"  >$html</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
 ...
 
-<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2"  >1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php gpOutput::GetArea(string </code><code class="php variable"  >$area_name</code><code class="php plain">, string </code><code class="php variable"  >$area_text</code><code class="php plain">);&nbsp; ?&gt;</code></div></div></td></tr></tbody></table></div></div>
+<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::GetArea(string </code><code class="php variable"  >$area_name</code><code class="php plain">, string </code><code class="php variable"  >$area_text</code><code class="php plain">);&nbsp; ?&gt;</code></div></div></td></tr></tbody></table></div></div>
 
 <p>&nbsp;</p>
 
@@ -184,13 +184,13 @@
 
 <p>This line of code defines an area named <em>My_Html_Area</em> that contains the html <em>&lt;div class="my_html_area"&gt;%s&lt;/div&gt;</em></p>
 
-<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2"  >1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">gpOutput::Area(</code><code class="php string">'My_Html_Area'</code><code class="php plain">,</code><code class="php string">'&lt;div class="my_html_area"&gt;%s&lt;/div&gt;'</code><code class="php plain">);</code></div></div></td></tr></tbody></table></div></div>
+<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">gpOutput::Area(</code><code class="php string">'My_Html_Area'</code><code class="php plain">,</code><code class="php string">'&lt;div class="my_html_area"&gt;%s&lt;/div&gt;'</code><code class="php plain">);</code></div></div></td></tr></tbody></table></div></div>
 
 <p>&nbsp;</p>
 
 <p>Then using this line of code, we can retrieve that html, in a user draggable wrapper with editable text.</p>
 
-<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2"  >1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">gpOutput::GetArea(</code><code class="php string">'My_Html_Area'</code><code class="php plain">,</code><code class="php string">'This Text'</code><code class="php plain">);</code></div></div></td></tr></tbody></table></div></div>
+<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">gpOutput::GetArea(</code><code class="php string">'My_Html_Area'</code><code class="php plain">,</code><code class="php string">'This Text'</code><code class="php plain">);</code></div></div></td></tr></tbody></table></div></div>
 
 <p>&nbsp;</p>
 
@@ -208,7 +208,7 @@
 
 <p>By default, most of the areas outlined above can be rearranged by the user within Typesetter's administration scripts. To prevent users from being able to move an area in your theme, you can precede the function call with <strong>$GP_ARRANGE = false;</strong>. Example:</p>
 
-<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2"  >1</div><div class="line number2 index1 alt1"  >2</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php variable"  >$GP_ARRANGE</code> <code class="php plain">= false;</code></div><div class="line number2 index1 alt1"><code class="php plain">gpOutput::Get(</code><code class="php string">'Menu'</code><code class="php plain">);</code></div></div></td></tr></tbody></table></div></div>
+<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php variable"  >$GP_ARRANGE</code> <code class="php plain">= false;</code></div><code class="php plain">gpOutput::Get(</code><code class="php string">'Menu'</code><code class="php plain">);</code></div></div></td></tr></tbody></table></div></div>
 
 <p>&nbsp;</p>
 
