@@ -1,0 +1,1 @@
+Css stylimng happens within the styles.css (scss, less) in the template folder or in the layout editor in the site.
