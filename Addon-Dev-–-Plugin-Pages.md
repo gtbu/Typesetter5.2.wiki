@@ -133,8 +133,4 @@ echo '<p>This is the configuration page of my first Typesetter plugin. </p>';
 You may always change the code of installed plugins. Sometimes you will need to click the 'Upgrade' link in the <em>Options</em> section of your plugin on the <em>Plugins → Manage</em> page in order to activate new parts and features. There are also cases where un-installation and re-installation is required, e.g. when you want to change the plugin name.
 </blockquote>
 
-              </div>
-
-              
-          </div>
 </div>
