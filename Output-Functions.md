@@ -18,7 +18,7 @@
 
 <p>&nbsp;</p>
 
-<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2"  >1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php gpOutput::GetHead(); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
+<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php gpOutput::GetHead(); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
 
 <p>&nbsp;</p>
 
@@ -28,7 +28,7 @@
 
 <p>&nbsp;</p>
 
-<div><div id="highlighter_158285" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2"  >1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php gpOutput::GetAdminLink(); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
+<div><div id="highlighter_158285" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php gpOutput::GetAdminLink(); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
 
 <p>&nbsp;</p>
 
