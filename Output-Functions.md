@@ -1,28 +1,13 @@
 <div id="ExtraEditArea" class="filetype-text editable_area" data-gp-area-id="" data-gp-section="0"  ><p></p><div class="guide"><a id="WBheadergpEasy_Themes" name="WBheadergpEasy_Themes"></a>
-
-<h3  >gpEasy Themes</h3>
-<a id="WBheaderUsing_Themes" name="WBheaderUsing_Themes"></a>
-
-<h4  >Using Themes</h4>
-
-<ul>
-	<li><a href="/Docs/Themes_and_Layouts">Introduction</a></li>
-	<li><a href="/Docs/Footer%20Links">Footer Links</a></li>
-	<li><a class="external" href="/Special_Addon_Themes">Download Themes</a></li>
-</ul>
-<a id="WBheaderCreating_Themes" name="WBheaderCreating_Themes"></a>
-
 <h4  >Creating Themes</h4>
-
+<h4  > Output Functions</h4>
 </div>
  There are a variety of output functions available to theme builders. Some you'll need to include for proper site functioning, while others can be mixed.<p></p>
-<a id="WBheaderNecessary_Functions" name="WBheaderNecessary_Functions"></a>
-
 <h3  >Necessary Functions</h3>
 
 <p>&nbsp;</p>
 
-<div><div id="highlighter_527168" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2"></div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php </code>
+<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2"></div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php </code>
 <code class="php variable">$page</code><code class="php plain">-&gt;GetContent(); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
 
 <p>&nbsp;</p>
@@ -33,7 +18,7 @@
 
 <p>&nbsp;</p>
 
-<div><div id="highlighter_585147" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2"  >1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php gpOutput::GetHead(); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
+<div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2"  >1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;?php gpOutput::GetHead(); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
 
 <p>&nbsp;</p>
 
