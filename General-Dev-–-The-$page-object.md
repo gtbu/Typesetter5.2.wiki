@@ -45,11 +45,13 @@ You may read or modify them using the $page-&gt;<em>property_name</em> syntax.</
 			<td d__="">array</td>
 			<td d__="">Array of links to CSS stylesheets to be always loaded.</td>
 		</tr>
+
 		<tr>
 			<td d__="">$page-&gt;file</td>
 			<td d__="">string</td>
 			<td d__="">Absolute path to the page's data file</td>
 		</tr>
+
 		<tr>
 			<td d__="">$page-&gt;fileModTime</td>
 			<td d__="">string</td>
