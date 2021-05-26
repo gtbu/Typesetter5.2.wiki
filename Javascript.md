@@ -1,4 +1,4 @@
-<div id="gpx_content" class=" cf"><div id="bread_nav"><div><a href="/Docs" title="Documentation" d__="">Documentation</a></div><h2><a href="/Docs/Javascript" title="Javascript">Javascript</a></h2></div><div id="ExtraEditArea" class="filetype-text editable_area" data-gp-area-id="" data-gp-section="0"><p d__="">Typesetter currently uses <a class="external" href="http://docs.jquery.com" rel="nofollow">jquery</a> and some custom JavaScript for site functions, but if you're looking to do a little more, JavaScript can be added to Typesetter sites multiple ways.</p>
+<div id="gpx_content" class=" cf"><div id="bread_nav"><div id="ExtraEditArea" class="filetype-text editable_area" data-gp-area-id="" data-gp-section="0"><p d__="">Typesetter currently uses <a class="external" href="http://docs.jquery.com" rel="nofollow">jquery</a> and some custom JavaScript for site functions, but if you're looking to do a little more, JavaScript can be added to Typesetter sites multiple ways.</p>
 
 <ul>
 	<li><a href="#WBheaderAdding_to_a_File">Adding to a File</a></li>
