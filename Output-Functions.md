@@ -1,9 +1,6 @@
-<div id="ExtraEditArea" class="filetype-text editable_area" data-gp-area-id="" data-gp-section="0"  ><p></p><div class="guide"><a id="WBheadergpEasy_Themes" name="WBheadergpEasy_Themes"></a>
-<h4  >Creating Themes</h4>
-<h4  > Output Functions</h4>
-</div>
+<div id="ExtraEditArea" class="filetype-text editable_area" data-gp-area-id="" data-gp-section="0"  ><p></p>
  There are a variety of output functions available to theme builders. Some you'll need to include for proper site functioning, while others can be mixed.<p></p>
-<h3  >Necessary Functions</h3>
+<h3>Necessary Functions in Themes</h3>
 
 <p>&nbsp;</p>
 
