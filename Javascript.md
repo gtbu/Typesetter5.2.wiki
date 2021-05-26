@@ -16,7 +16,7 @@
 
 <h2 d__="">Adding to a File</h2>
 
-<p d__="">Javascript can be added directly to a file in Typesetter. This is the best option for users wanting to add scripting to just a few pages. To add &lt;script&gt; tags, start editing your page by clicking the "Edit" button and then click "Source" in the editor once it has loaded. Here you'll be able to see all the HTML of your file and you can add your &lt;script&gt; content as needed.</p>
+<p d__="">Javascript can be added directly to a file in Typesetter. This is the best option for users wanting to add scripting to just a few pages. To add &lt;script&gt; tags, start editing your page by clicking the "Edit" button and then click "Source" in the editor once it has loaded. Here you'll be able to see all the HTML of your file and you can add your &lt;script&gt; content as needed. The settings.php of the templates allows to add specific Javascripts of the template.</p>
 
 <p d__="">Note: Typesetter uses HTML Tidy when available to clean the html of your pages. To keep HTML Tidy from removing your &lt;script&gt; content, don't add it as the first part of your document. HTML Tidy prefers, for some reason, to have some HTML before Javascript.<br>
 <br>
