@@ -8,7 +8,7 @@ Both filter and action hooks are commonly used to process global variables (e.g.
 All Current Plugin Hooks
 A
 
-    [AdminLinkLabel](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AFilter%28%27AdminLinkLabel%27%22)[AdminLinkLabel](filter) (new as of ver. 5.2)
+    [AdminLinkLabel](https://github.com/gtbu/Typesetter5.2/include/admin/Tools.php)[Line 349](filter) (new as of ver. 5.2)
     Replace an Admin Link Label (of a plugin or theme) e.g. for internationalization, based on $config('language')
 
     AllowedTypes	(filter)
