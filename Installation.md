@@ -1,6 +1,6 @@
 Installation on Apache
 
-The easiest way ist to extract the downloaded zip and copy it with Filezilla-portable into a subdirectory of the root of the webserver.
+The easiest way ist to extract the downloaded zip (i.e. https://github.com/gtbu/Typesetter5.2/archive/refs/tags/5.2a.zip) and copy it with Filezilla-portable into a subdirectory of the root of the webserver.
 
 Other ways as copying the zip into a subdirectory and  extraction with "unzip and parameters" with ssh commandline can sometimes lead to a corrupted extraction (gunzip -r /foo/bar).
 
