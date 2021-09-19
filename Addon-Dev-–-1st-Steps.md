@@ -18,4 +18,4 @@ But for our debut we're starting from scratch:
 
 To get started, we first need to create a new plugin directory – e.g. `/‌addons/‌MyFirstPlugin`.
 
-**Proceed to [Addon Dev – Addon.ini](https://github.com/gtbu/Typesetter5.2/wiki/Addon-Dev___Addon.ini)**
+**Proceed to [Addon Dev – Addon.ini](https://github.com/gtbu/Typesetter5.2/wiki/Addon-Dev-%E2%80%93-Addon.ini)**
