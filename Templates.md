@@ -27,13 +27,21 @@ The template.php file contains the html and php calls to organize your theme. Th
 
 < !DOCTYPE html>
   < html lang="en">
+
     < head>
+
       < ?php gpOutput::GetHead(); ?>
+ 
     < /head>
-    < body>
+
+    < body> 
+
     < ?php $page->GetContent(); ?>
+
     < ?php gpOutput::GetAdminLink(); ?>
+
   < /body>
+
 < /html>
 
 *The settings.php is for addition of js-files (also css-possible which are then not minified) 
