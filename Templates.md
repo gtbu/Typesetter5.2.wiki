@@ -21,7 +21,7 @@ A skeleton theme contains four files and one subfolder:
     ../skeleton/Addon.ini
     ../skeleton/Color/style.css
 
-The template.php file contains the html and php calls to organize your theme. There are a number of output functions available, but 3 are needed : $page->GetContent(), gpOutput::GetHead(), gpOutput::GetAdminLink().
+The template.php file contains the html and php calls to organize your theme. There are a number of [Output functions](https://github.com/gtbu/Typesetter5.2/wiki/Theme-Dev-%E2%80%93-Output-Functions) available, but 3 are needed : $page->GetContent(), gpOutput::GetHead(), gpOutput::GetAdminLink().
 
 * Here's an example of a very minimal template.php file.
 
