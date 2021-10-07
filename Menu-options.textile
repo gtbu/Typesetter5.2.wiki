@@ -31,3 +31,22 @@ gpOutput::Get('TopTwoMenu');<br>
 == Several menus ==
 Typesetter allows creation of "several menus":http://typesetter5.bplaced.net/Forumtips-1 in the pagemanger-bottom: 
 * gpOutput::GetFullMenu('m1'); (m0 is standard)
+
+== Menu options ==
+
+< ?php
+$GP_ARRANGE = false;
+$GP_MENU_CLASSES = array(
+'menu_top'	    => 'nav navbar-nav',
+'selected'	    => '',
+'selected_li'	    => 'active',
+'childselected'	    => '',
+'childselected_li'  => '',
+'li_title'	    => '',
+'haschildren'	    => 'dropdown-toggle',
+'haschildren_li'    => 'dropdown',
+'child_ul'	    => 'dropdown-menu',
+			);
+
+gpOutput::Get('TopTwoMenu'); //top two levels
+					?>
