@@ -13,6 +13,7 @@ There are several solutions :
 * Paste the styles.cs into a [Online-Prefixer](http://www.cssdrive.com/cssautoprefixer/).
 
 == Template Development ==
+
 A skeleton theme contains four files and one subfolder:
 
     ../skeleton/template.php
