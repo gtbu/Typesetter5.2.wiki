@@ -23,26 +23,18 @@ A skeleton theme contains four files and one subfolder:
 
 The template.php file contains the html and php calls to organize your theme. There are a number of output functions available, but 3 are needed : $page->GetContent(), gpOutput::GetHead(), gpOutput::GetAdminLink().
 
-*Here's an example of a very minimal template.php file.
-
+* Here's an example of a very minimal template.php file.
+####
 < !DOCTYPE html>
   < html lang="en">
-
     < head>
-
-      < ?php gpOutput::GetHead(); ?>
- 
+      < ?php gpOutput::GetHead(); ?> 
     < /head>
-
     < body> 
-
     < ?php $page->GetContent(); ?>
-
     < ?php gpOutput::GetAdminLink(); ?>
-
   < /body>
-
-< /html>
+< /html>####
 
 *The settings.php is for addition of js-files (also css-possible which are then not minified) 
 *The Addon.ini file is not required for your theme to work unless you want to upload it to typesettercms.com.
