@@ -25,16 +25,16 @@ The template.php file contains the html and php calls to organize your theme. Th
 
 *Here's an example of a very minimal template.php file.
 
-<!DOCTYPE html>
-  <html lang="en">
-    <head>
-      <?php gpOutput::GetHead(); ?>
-    </head>
-    <body>
-    <?php $page->GetContent(); ?>
-    <?php gpOutput::GetAdminLink(); ?>
-  </body>
-</html>
+< !DOCTYPE html>
+  < html lang="en">
+    < head>
+      < ?php gpOutput::GetHead(); ?>
+    < /head>
+    < body>
+    < ?php $page->GetContent(); ?>
+    < ?php gpOutput::GetAdminLink(); ?>
+  < /body>
+< /html>
 
 *The settings.php is for addition of js-files (also css-possible which are then not minified) 
 *The Addon.ini file is not required for your theme to work unless you want to upload it to typesettercms.com.
