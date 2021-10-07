@@ -20,12 +20,12 @@ gpOutput::Get('TopTwoMenu');<br>
 
 The menus will always follow a hierarchical < ul>... < li>... structure, but you can customize the format the html within each < li>...< /li>. For example, if you want a <span> element within each <a> element you could do the following:
 ...
-<div id="menuwrap"><br>
+< div id="menuwrap"><br>
 <?php<br>
 $GP_MENU_LINKS = '<a href="{$href_text}" {$attr}><span class="sub-t">{$label}< /span>< /a>';
 gpOutput::Get('TopTwoMenu');<br>
 ?><br>
-</div>
+< /div>
 ...
 
 == Several menus ==
