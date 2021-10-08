@@ -10,7 +10,7 @@ There are several solutions :
 * [HTML - Autoprefixer](https://github.com/devinus/html-autoprefixer) (old)
 * [PHP Autoprefixer](https://github.com/padaliyajay/php-autoprefixer/wiki/Installation)
 
-* Paste the styles.cs into a [Online-Prefixer](http://www.cssdrive.com/cssautoprefixer/).
+* Paste the styles.css into a [Online-Prefixer](http://www.cssdrive.com/cssautoprefixer/).
 
 == Template Development ==
 
