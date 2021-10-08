@@ -8,7 +8,7 @@ There are several solutions :
 
 * Another solution would be to add [Lera Veraous's Prefixer](https://github.com/LeaVerou/prefixfree) to the templates([Limitations](https://projects.verou.me/prefixfree/#jquery)).
 * [HTML - Autoprefixer](https://github.com/devinus/html-autoprefixer) (old)
-* [Standalone - Js](https://raw.github.com/ai/autoprefixer-rails/master/vendor/autoprefixer.js)
+* [Standalone - php](https://github.com/padaliyajay/php-autoprefixer)
 
 * Paste the styles.cs into a [Online-Prefixer](http://www.cssdrive.com/cssautoprefixer/).
 
