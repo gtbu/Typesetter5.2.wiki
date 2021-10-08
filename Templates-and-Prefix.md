@@ -6,7 +6,7 @@ But the official bootstrap.css has inbuilt vendor - prefixes, because it uses Au
 There are several solutions : 
 * add a CSS preprocessor like ([Crush](https://github.com/peteboere/css-crush)) and rewrite the minification - process  - not for users.
 
-* Another solution would be to add [Lera Veraous's Prefixer](https://github.com/LeaVerou/prefixfree) to the templates([Limitations](https://projects.verou.me/prefixfree/#jquery)).
+* Another solution would be to add [Lera Veraous's Prefixer](https://github.com/LeaVerou/prefixfree) to the templates([Limitations, old](https://projects.verou.me/prefixfree/#jquery)).
 * [HTML - Autoprefixer](https://github.com/devinus/html-autoprefixer) (old)
 * [PHP Autoprefixer](https://github.com/padaliyajay/php-autoprefixer/wiki/Installation)
 
