@@ -1,5 +1,5 @@
-Typesetter comes with several bootstrap - templates which are comiled with the inner Less- or Scss-Compilers, which add no vendor - prefixes. 
-But the official bootstrap.css has inbuilt vendor - prefixes, because it uses Autoprefixer during the compilation-process. 
+Typesetter comes with several bootstrap - templates which are comiled with the inner Less- or Scss-Compilers, which add vendor - prefixes(_vendor-prefixes.scss, _vendor-prefixes.less). 
+The official bootstrap.css has inbuilt vendor - prefixes, because it uses Autoprefixer during the compilation-process since Bootstrap 3.3. 
 
 * The bootstrap4-compiler of Typesetter 5.2 has now (with manually added mixins) automatic vendor - prefixes. (The Smartstrap-templates use the bootstrap.css but have no prefixes for the stylesheet.)
 
