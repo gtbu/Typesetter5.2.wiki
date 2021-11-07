@@ -1,4 +1,4 @@
-There are two ways to structure Typestter content 
+There are two ways in Typesetter to structure the content :
 
 * The normal CSS-dom (with css3 or some framework)
 
