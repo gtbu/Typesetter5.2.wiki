@@ -47,6 +47,7 @@ $GP_MENU_CLASSES = array(
 gpOutput::Get('TopTwoMenu'); //top two levels
 					?>
 
-== Several menus ==
+== Several independent menus ==
+
 Typesetter allows creation of "several menus":http://typesetter5.bplaced.net/Forumtips-1 in the pagemanger-bottom: 
 * gpOutput::GetFullMenu('m1'); (m0 is standard)
