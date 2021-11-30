@@ -6,4 +6,4 @@ If You want a different ckeditor-skin, You can install the "Theme-Plugin":https:
 
 If You want to make Your own vwersion, You can upload the build-config.js to ckeditor.com and add further plugins. This should function with official plugins. If You also add inofficial plugins, which were written for older ckeditor - versions, You can have a malfunction of ckeditor. 
 
-It is therefor advisable to install them from within the CMS (please watch their dependencies). If ckeditor doesnt come up, You can uninstall the plugin.  
+It is therefore advisable to install them from within the CMS (please watch their dependencies). If ckeditor doesnt come up, You can uninstall the plugin.  
