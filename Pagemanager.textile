@@ -4,4 +4,6 @@ Typesetter's pagemanager allows visual structuring of the menu-tree and shifting
 
 At the bottom of the pagemanger the creation of several additional menus is possible.
 
-All menus have the 'root' common, and for "independent menus":https://github.com/gtbu/Typesetter5.2/wiki/Menu-options" the root must be set from public to 'private'(and never deleted!). 
+All menus have the 'root' common.
+
+*** For "independent menus":https://github.com/gtbu/Typesetter5.2/wiki/Menu-options" the root must be set from public to 'private'(and never deleted!). 
