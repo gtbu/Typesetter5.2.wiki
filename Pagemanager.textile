@@ -6,4 +6,4 @@ At the bottom of the pagemanger the creation of several additional menus is poss
 
 All menus have the 'root' common.
 
-*** For "independent menus":https://github.com/gtbu/Typesetter5.2/wiki/Menu-options" the root must be set from public to 'private'(and never deleted!). 
+*** For "independent menus":https://github.com/gtbu/Typesetter5.2/wiki/Menu-options" ( gpOutput::GetFullMenu(‘m1’) the root must be set from public to 'private'(and never deleted!). 
