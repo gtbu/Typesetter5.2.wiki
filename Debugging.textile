@@ -1,0 +1,10 @@
+Typesetter has inbuilt debugging : To activate You have to edit the gpconfig.php in the root-directory.
+169 defined('gpdebug') or define('gpdebug',true);
+
+177 define('gpdebugjs',true);
+
+evtl. 186 @ini_set('display_errors',1); <- also a hook in the CMS
+
+For PHP exist further possibilities with free tools like xdebug and [Online-debugger](https://sandbox.onlinephpfunctions.com/). 
+
+Tools like phpstorm cost monthly.
