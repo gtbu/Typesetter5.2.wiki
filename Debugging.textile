@@ -1,4 +1,5 @@
-Typesetter has inbuilt debugging : To activate You have to edit the gpconfig.php in the root-directory.
+Typesetter has inbuilt debugging : To activate, You have to edit the gpconfig.php in the root-directory.
+
 169 defined('gpdebug') or define('gpdebug',true);
 
 177 define('gpdebugjs',true);
