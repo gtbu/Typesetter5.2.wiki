@@ -47,6 +47,8 @@ $GP_MENU_CLASSES = array(
 gpOutput::Get('TopTwoMenu'); //top two levels
 					?>
 
+*** In the pagemanager-menu You can add several classes to LI and ul (menupoint)
+
 == Several independent menus ==
 
 Typesetter allows creation of "several menus":http://typesetter5.bplaced.net/Forumtips-1 in the pagemanger-bottom: 
