@@ -8,7 +8,7 @@ C. Rename the /include-directory to include.old and copy the 5.3-include directo
 
 Problems : Some templates and plugins of 5.x and some manually installed ckeditor-plugins may be so old and outdated that they do not function or that the new CMS will hang (written for php4 or old JS : otherwise i would develop a core-update-plugin for /include)
 
-*** After successful core-update You should update /addons and /themes --- BUT NOT overwrite the /data - directory !!! (or themes or templates which You modified).
+*** _After successful core-update_ You should update /addons and /themes --- BUT NOT overwrite the /data - directory !!! (or themes or templates which You modified).
 * Plugins from web-installation are under data/_addoncode ; such themes are under data/_themes.
 
 ***  Safer is a process which first updates stepwise to my 5.1.1 (also in this git ; also the templates and addons (NOT overwrite the data - directory!!!) - and then the templates and plugins
