@@ -1,6 +1,6 @@
 If You want to update from 5.x to my TP 5.2 (only php7.3 and 7.4)
 
-A . First make a backup under tools and install Filezillla-portable (doesnt omit some filetypes and stabilizes the connection) at Your PC
+A . _First make a backup under tools_ and install Filezillla-portable (doesnt omit some filetypes and stabilizes the connection) at Your PC
 
 B. Rename the gpconfig.php to gpconfig.old and copy the new gpconfig.php there (ftp)
 
