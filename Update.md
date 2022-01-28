@@ -11,6 +11,6 @@ Problems : Some templates and plugins of 5.1 and some manually installed ckedito
 *** After successful core-update You should update /addons and /themes --- BUT NOT overwrite /data !!! (or themes or templates which You modified).
 * Plugins from web-installation are under data/_addoncode ; such themes are under data/_themes.
 
-***  Safer is a process which first updates stepwise to my 5.1.1 (also in this git ; also the templates and addons (NOT the _data - directory!!!) or to my 5.2 (php7.3 or 7.4) - and then the templates and plugins
+***  Safer is a process which first updates stepwise to my 5.1.1 (also in this git ; also the templates and addons (NOT the _data - directory!!!) - and then the templates and plugins
 
 *** If You still use php 5.6 or 7.2 then You should do all this with the github.com/Typesetter - master.
