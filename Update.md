@@ -1,6 +1,8 @@
 If You want to update from 5.1 to my TP 5.2 (only php7.3 and 7.4)
 A . First make a backup under tools and install Filezillla-portable (doesnt omit some filetypes and stabilizes the connection) at Your PC
+
 B. Rename the gpconfig.php to gpconfig.old and copy the new gpconfig.php there (ftp)
+
 C. Rename the /include-directory to include.old and copy the 5.3-include directory parallel
 
 Problems : Some templates and plugins of 5.1 and manually installed ckeditor-plugins may be so old and outdated that the new CMS will hang (otherwise i would develop a core-update-plugin)
