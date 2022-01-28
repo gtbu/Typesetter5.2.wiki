@@ -6,7 +6,7 @@ B. Rename the gpconfig.php to gpconfig.old and copy the new gpconfig.php there (
 
 C. Rename the /include-directory to include.old and copy the 5.3-include directory parallel
 
-Problems : Some templates and plugins of 5.1 and manually installed ckeditor-plugins may be so old and outdated that the new CMS will hang (otherwise i would develop a core-update-plugin)
+Problems : Some templates and plugins of 5.1 and manually installed ckeditor-plugins may be so old and outdated that they do not function or that the new CMS will hang (otherwise i would develop a core-update-plugin)
 
 *** Plugins from web-installation are under data/_addoncode ; such themes are under data/_themes.
 
