@@ -1,4 +1,4 @@
-Since Typesetter 5.1b1 - github - master,  the "ckeditor":https://github.com/gtbu/Ckeditor-4-Typesetter is in the directory  include/thirdparty/ckeditor (before in include/thirdparty/ckeditor_34).  
+Since Typesetter 5.1b1 (github - master),  the "ckeditor 4":https://github.com/gtbu/Ckeditor-4-Typesetter is in the directory  include/thirdparty/ckeditor (before in include/thirdparty/ckeditor_34).  
 
 All ckeditor - versions -  also for Typesetter 5.1x - are "available here":http://typesetter5.bplaced.net/Ckeditor.
 
