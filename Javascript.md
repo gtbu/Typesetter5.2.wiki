@@ -90,7 +90,25 @@
 
 <p d__="">Very similarly to $page-&gt;head, this option can be used to add strings of text to Typesetter pages. The primary difference between this option and $page-&gt;head is that any text added to <em>html_head</em> will be included in all pages once the plugin is installed.</p>
 
-<div><div id="highlighter_500462" class="syntaxhighlighter  ini"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2" d__="">1</div><div class="line number2 index1 alt1" d__="">2</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="ini comments">;used to add css/js/feed elements to the installation</code></div><div class="line number2 index1 alt1"><code class="ini variable" d__="">html_head</code> <code class="ini plain">= </code><code class="ini string">'&lt;link rel="alternate" type="application/atom+xml" href="../data/_addondata/{$addon}/feed.atom" /&gt;'</code></div></div></td></tr></tbody></table></div></div>
+<div><div id="highlighter_500462" class="syntaxhighlighter  ini"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2" d__="">1</div><div class="line number2 index1 alt1" d__="">2</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="ini comments">;used to add css/js/feed elements to the installation</code></div><div class="line number2 index1 alt1"><code class="ini variable" d__="">html_head</code> <code class="ini plain">= </code><code class="ini string">'&lt;link rel="alternate" type="application/atom+xml" href="../data/_addondata/{$addon}/feed.atom" /&gt;'</code></div></div></td></tr></tbody></table></div>
+
+** Since Typesetter 5.2 the style of a template is a new point of  the addon.ini.
+
+[FrontEndFramework]
+
+name = Css
+
+version = 3
+
+For bootstrap 4 it would be
+
+[FrontEndFramework]
+
+name = Bootstrap
+
+version = 4
+
+</div>
 
 <p>&nbsp;</p>
 <a id="WBheaderColorBox" name="WBheaderColorBox"></a>
