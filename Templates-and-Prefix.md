@@ -40,6 +40,7 @@ The template.php file contains the html and php calls to organize your theme. Th
 
 *The [Addon.ini](https://github.com/gtbu/Typesetter5.2/wiki/Addon-Dev-%E2%80%93-Addon.ini) file is not required for your theme to work unless you want to upload it to typesettercms.com.
 
-** A Notice to the new high configuarble BOOTSTRAP4 - Template : In some cases the complementary header stays (unwanted) visible at the top. A workaround is to add to the top of the layout-editor (scss) :
+** A Notice to the new high configurable BOOTSTRAP4 - Template : In some cases the complementary header stays (unwanted) visible at the top. 
+* A workaround is to add to the top of the layout-editor (scss) :
  
 header.complementary-header, nav.complementary-nav{ visibility:hidden !important; height:0.0001em !important;}
