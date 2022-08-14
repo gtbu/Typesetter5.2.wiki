@@ -2,7 +2,7 @@ If You want to update from 5.x to my TP 5.2 (only php7.3 and 7.4)
 
 A . _First make a backup under tools_ and install Filezillla-portable (doesnt omit some filetypes and stabilizes the connection) at Your PC
 
-B. Rename the gpconfig.php to gpconfig.old and copy the new gpconfig.php there (ftp)
+B. Rename the gpconfig.php (in the root) to gpconfig.old and copy the new gpconfig.php there (ftp)
 
 C. Rename the /include-directory to include.old and copy the 5.3-include directory parallel
 
@@ -14,3 +14,15 @@ Problems : Some templates and plugins of 5.x and some manually installed ckedito
 ***  Safer for older 5.x is a process which first updates stepwise to my 5.1.1 (also in this git ; also the templates and addons (NOT overwrite the data - directory!!!) - and then the templates and plugins
 
 *** If You still use php 5.6 or 7.2 then You should do all this with the github.com/Typesetter - master.
+
+
+***
+
+P.S. If Your existing installation has _no bugs and no  very outdated plugins_ from Web-installation (instead manually under /addons) :
+1. Make a backup under tools
+2. Extract the backup into a harddisk - directory
+3. The make a completely new installation in the web.
+4. Rename the data-directoy to data.old and copy (only) the data - directory from the harddisk parallel.
+5. Typesetter will now overtake the old parameters 
+
+
