@@ -19,7 +19,7 @@ Problems : Some templates and plugins of 5.x and some manually installed ckedito
 ***
 
 P.S. If Your existing installation has _no bugs and no  very outdated plugins_ from Web-installation (instead manually under /addons) :
-1. Make a backup under tools
+1. Make a backup under tools (export)
 2. Extract the backup into a harddisk - directory
 3. The make a completely new installation in the web.
 4. Rename the data-directoy to data.old and copy (only) the data - directory from the harddisk parallel.
