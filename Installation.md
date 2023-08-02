@@ -5,3 +5,5 @@ The easiest way ist to extract the downloaded zip (i.e. https://github.com/gtbu/
 Other ways as copying the zip into a subdirectory and  extraction with "unzip and parameters" at ssh commandline can sometimes lead to a corrupted extraction (gunzip -r /foo/bar).
 
 After extraction You can put a domain on the subdirectory and start the installation.
+
+* [Help-site for handling typesetter](http://www.derekswebdesign.com.au/Typesetter-CMS-FAQs)
