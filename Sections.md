@@ -5,4 +5,4 @@ Typesetter has 2 methods of editing the content of a site.
 Such areas have then a wrapper-div with code like < div class="GPAREA filetype-wrapper_section gpRow editable_area" data-gp_label="Text &amp; Gallery" data-gp_color="#555" data-gp-attrs="{&quot;class&quot;:&quot;gpRow&quot;}" id="ExtraEditArea7" data-gp-section="1" >
 * In the CMS under content -> extra content (/Admin/extra) You can directly edit the code and the source - code of extra - areas.
 
-*** Many plugins were written for Php5 and do not function with Php8, because deprecations are errors in Php8. You can look in the Support-Tab of the Typesetter - [Plugin - Site](https://www.typesettercms.com/Plugins) whether an updated version exists.
+*** Many Typesetter-plugins were written for Php5 and may not function with Php8, because php7-deprecations are errors in Php8. You can look in the **Support-Tab** of the Typesetter - [Plugin - Site](https://www.typesettercms.com/Plugins) whether an updated version exists.
