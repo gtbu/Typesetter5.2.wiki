@@ -15,3 +15,5 @@ Nowadays many installations run with the nginx-Webserver (though Apache with the
 * For example at [Winginx](https://winginx.com/en/htaccess) is a online converter from htaccess to nginx.conf.
 
 Some further explainations are at [Gist](https://gist.github.com/plentz/6737338) and at [Nginx](https://www.nginx.com/blog/converting-apache-to-nginx-rewrite-rules/).
+
+***
