@@ -11,5 +11,5 @@ After extraction You can put a domain on the subdirectory and start the installa
 
 ***
 
-Nowadays many installations run with the nginx-Webserver (though Apache with the nginx-module-plugin is not much slower). Therefore the **automatic generated** .htacess (for Apache Webserver) has no effect. 
+Nowadays many installations run with the nginx-Webserver (though Apache with the nginx-module-plugin is not much slower). With Nginx the **automatic generated** .htaccess - file (for Apache Webserver) has no effect. 
 * For example at [Winginx](https://winginx.com/en/htaccess) is a online converter from htaccces to nginx.conf.
