@@ -7,3 +7,9 @@ Other ways as copying the zip into a subdirectory and  extraction with "unzip an
 After extraction You can put a domain on the subdirectory and start the installation.
 
 * [Help-site for handling typesetter](http://www.derekswebdesign.com.au/Typesetter-CMS-FAQs)
+
+
+***
+
+Nowadays many installations run with the nginx-Webserver (though Apache with the nginx-module-plugin is not much slower). Therefore the automatic generated .htacess (for Apache Webserver) has no effect. 
+* For example at [Winginx](https://winginx.com/en/htaccess) is a online converter from htaccces to nginx.conf.
