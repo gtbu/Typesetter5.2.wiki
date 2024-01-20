@@ -19,3 +19,49 @@ Nowadays many installations run with the nginx-Webserver (though Apache with the
 Some further explainations are at [Gist](https://gist.github.com/plentz/6737338) and at [Nginx](https://www.nginx.com/blog/converting-apache-to-nginx-rewrite-rules/).
 
 ***
+A htaccess - example is :
+
+AddType application/x-javascript .js
+AddType text/css .css
+AddType text/xml .xml
+
+AcceptPathInfo On
+
+# BEGIN Typesetter
+<IfModule mod_rewrite.c>
+	RewriteEngine On
+
+	RewriteBase "/"
+	
+	# Don't rewrite multiple times
+	RewriteCond %{QUERY_STRING} gp_rewrite
+	RewriteRule .* - [L]
+	
+	# Redirect away from requests with index.php
+	RewriteRule index\.php(.*) "$1" [R=302,L]
+	
+	# Add gp_rewrite to root requests
+	RewriteRule ^$ "/index.php?gp_rewrite" [qsa,L]
+	
+	# Don't rewrite for static files
+	RewriteCond %{REQUEST_FILENAME} -f [OR]
+	RewriteCond %{REQUEST_FILENAME} -d [OR]
+	RewriteCond %{REQUEST_URI} \.(js|css|jpe?g|jpe|gif|png|ico)$ [NC]
+	RewriteRule .* - [L]
+	
+	# Send all other requests to index.php
+	# Append the gp_rewrite argument to tell cms not to use index.php and to prevent multiple rewrites
+	RewriteRule /?(.*) "/index.php?gp_rewrite=$1" [qsa,L]
+	
+</IfModule>
+
+<IfModule mod_deflate.c>
+    <filesMatch "\.(js|css|html|php)$">
+        SetOutputFilter DEFLATE
+    </filesMatch>
+</IfModule>
+
+RewriteCond %{REQUEST_METHOD} ^TRACE 
+RewriteRule .* - [F]
+
+# END Typesetter
