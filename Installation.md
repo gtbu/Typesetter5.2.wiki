@@ -64,7 +64,7 @@ A htaccess - example is :
 
 
 
-Nginx-vonveter gives for above code (untested !)
+Nginx-online-conveter gives for above code (untested !!!)
 
     location ~ ^"/"/(.*)$ { }
 
