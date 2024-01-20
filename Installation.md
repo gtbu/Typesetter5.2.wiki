@@ -6,7 +6,7 @@ Other ways as copying the zip into a subdirectory and  extraction with "unzip an
 
 After extraction You can put a domain on the subdirectory and start the installation.
 
-* [Help-site for handling typesetter](http://www.derekswebdesign.com.au/Typesetter-CMS-FAQs)
+* A [Help-site for handling typesetter](http://www.derekswebdesign.com.au/Typesetter-CMS-FAQs)
 
 
 ***
