@@ -27,7 +27,7 @@ AddType text/xml .xml
 <code>
 AcceptPathInfo On 
 <code>
-# BEGIN Typesetter
+
 <IfModule mod_rewrite.c>
 	RewriteEngine On
 <code>
@@ -63,4 +63,4 @@ AcceptPathInfo On
 RewriteCond %{REQUEST_METHOD} ^TRACE 
 RewriteRule .* - [F]
 <code>
-# END Typesetter (please remove  "< code >" from source)
+# END Typesetter (please remove this line and "< code >" -  Tags from source)
