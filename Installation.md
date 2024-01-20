@@ -21,13 +21,13 @@ Some further explainations are at [Gist](https://gist.github.com/plentz/6737338)
 ***
 A htaccess - example is :
 
-AddType application/x-javascript .js
-AddType text/css .css
-AddType text/xml .xml
+    AddType application/x-javascript .js
+    AddType text/css .css
+    AddType text/xml .xml
 
-AcceptPathInfo On 
+    AcceptPathInfo On 
 
-<IfModule mod_rewrite.c>
+    <IfModule mod_rewrite.c>
 	RewriteEngine On
 
 	RewriteBase "/"
@@ -51,15 +51,14 @@ AcceptPathInfo On
 	# Send all other requests to index.php
 	# Append the gp_rewrite argument to tell cms not to use index.php and to prevent multiple rewrites
 	RewriteRule /?(.*) "/index.php?gp_rewrite=$1" [qsa,L]
-</IfModule>
+    </IfModule>
 
-<IfModule mod_deflate.c>
-    <filesMatch "\.(js|css|html|php)$">
+    <IfModule mod_deflate.c>
+      <filesMatch "\.(js|css|html|php)$">
         SetOutputFilter DEFLATE
-    </filesMatch>
-</IfModule>
+      </filesMatch>
+    </IfModule>
 
-RewriteCond %{REQUEST_METHOD} ^TRACE 
-RewriteRule .* - [F]
+    RewriteCond %{REQUEST_METHOD} ^TRACE 
+    RewriteRule .* - [F]
 
-# END Typesetter (please remove this line from source)
