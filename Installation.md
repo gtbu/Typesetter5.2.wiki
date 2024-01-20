@@ -20,47 +20,46 @@ Some further explainations are at [Gist](https://gist.github.com/plentz/6737338)
 
 ***
 A htaccess - example is :
-<code>
+
 AddType application/x-javascript .js
 AddType text/css .css
 AddType text/xml .xml
-<code>
+
 AcceptPathInfo On 
-<code>
 
 <IfModule mod_rewrite.c>
 	RewriteEngine On
-<code>
+
 	RewriteBase "/"
-<code>	
+	
 	# Don't rewrite multiple times
 	RewriteCond %{QUERY_STRING} gp_rewrite
 	RewriteRule .* - [L] 
-<code>	
+
 	# Redirect away from requests with index.php
 	RewriteRule index\.php(.*) "$1" [R=302,L] 
-<code>	
+	
 	# Add gp_rewrite to root requests
 	RewriteRule ^$ "/index.php?gp_rewrite" [qsa,L]
-<code>	
+
 	# Don't rewrite for static files
 	RewriteCond %{REQUEST_FILENAME} -f [OR]
 	RewriteCond %{REQUEST_FILENAME} -d [OR]
 	RewriteCond %{REQUEST_URI} \.(js|css|jpe?g|jpe|gif|png|ico)$ [NC]
 	RewriteRule .* - [L]
-<code>	
+	
 	# Send all other requests to index.php
 	# Append the gp_rewrite argument to tell cms not to use index.php and to prevent multiple rewrites
 	RewriteRule /?(.*) "/index.php?gp_rewrite=$1" [qsa,L]
 </IfModule>
-<code>
+
 <IfModule mod_deflate.c>
     <filesMatch "\.(js|css|html|php)$">
         SetOutputFilter DEFLATE
     </filesMatch>
 </IfModule>
-<code>
+
 RewriteCond %{REQUEST_METHOD} ^TRACE 
 RewriteRule .* - [F]
-<code>
-# END Typesetter (please remove this line and "< code >" -  Tags from source)
+
+# END Typesetter (please remove this line from source)
