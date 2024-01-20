@@ -64,7 +64,7 @@ A htaccess - example is :
 
 
 
-Nginx-vonveter gives for above code (untested)
+Nginx-vonveter gives for above code (untested !)
 
     location ~ ^"/"/(.*)$ { }
 
@@ -81,4 +81,25 @@ Nginx-vonveter gives for above code (untested)
       if ($request_method ~ "^TRACE"){
         return 403;
       }
+    }
+
+or...pagespeed.com).....
+
+
+    server {
+        server_name example.com;
+        if ($query_string ~ "gp_rewrite") {
+            rewrite .* "/"- last;
+        }
+        rewrite index\.php(.*) "/""$1" last;
+        rewrite ^/$ "/"/"/index.php?gp_rewrite" last;
+        # !!! UNABLE TO REWRITE: 
+        # RewriteCond %{REQUEST_FILENAME} -f [OR]
+        # RewriteCond %{REQUEST_FILENAME} -d [OR]
+        # RewriteCond %{REQUEST_URI} \.(js|css|jpe?g|jpe|gif|png|ico)$ [NC]
+        # RewriteRule .* - [L]
+        rewrite /?(.*) "/""/index.php?gp_rewrite=$1" last;
+        # !!! UNABLE TO REWRITE: 
+        # RewriteCond %{REQUEST_METHOD} ^TRACE
+        # RewriteRule .* - [F]
     }
