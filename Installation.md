@@ -62,10 +62,7 @@ A htaccess - example is :
     RewriteCond %{REQUEST_METHOD} ^TRACE 
     RewriteRule .* - [F]
 
-Nginx-vonveter gives for above code (untested)
-
-
-# nginx configuration by winginx.com
+* Nginx-vonveter gives for above code (untested)
 
     location ~ ^"/"/(.*)$ { }
 
