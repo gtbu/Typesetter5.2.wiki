@@ -62,3 +62,24 @@ A htaccess - example is :
     RewriteCond %{REQUEST_METHOD} ^TRACE 
     RewriteRule .* - [F]
 
+Nginx-vonveter gives for above code (untested)
+
+
+# nginx configuration by winginx.com
+
+    location ~ ^"/"/(.*)$ { }
+
+    location ~ ^"/"/(.*)$ { }
+
+    location "/"/ {
+      if ($query_string ~ "gp_rewrite"){
+        rewrite index\.php(.*) "/"/"$1" redirect;
+      }
+      rewrite ^"/"/$ "/"/"/index.php?gp_rewrite" break;
+      if (-e $request_filename){
+        rewrite /?(.*) "/"/"/index.php?gp_rewrite=$1" break;
+      }
+      if ($request_method ~ "^TRACE"){
+        return 403;
+      }
+    }
