@@ -6,6 +6,8 @@ Other ways as copying the zip into a subdirectory and  extraction with "unzip an
 
 After extraction You can put a domain on the subdirectory and start the installation.
 
+* Under Xampp You should activate intl and zip in the php.ini
+
 * A [Help-site for handling typesetter](http://www.derekswebdesign.com.au/Typesetter-CMS-FAQs)
 
 
