@@ -12,6 +12,7 @@ Addon_Name = 'My First Plugin'
 ;Addon_Unique_ID = 999
 Addon_Version = 1.0
 min_gpeasy_version = 5.1
+php_version = 8.0    
 About = 'My first Typesetter Plugin.'
   
 ```
@@ -31,6 +32,9 @@ About = 'My first Typesetter Plugin.'
 ### min_gpeasy_version ###
 
 **REQUIRED** This defines from which Typesetter version the plugin can run and prevents installation on older unsupported Typsesetter installations. The term 'gpeasy' derives from Typesetter's former name 'gpEasy'. While support for older typesetter versions is generally appreciated, it requires some developer experience and testing to ensure compatibility. If in doubt, use your current typesetter version number.
+
+### php_version ###
+minimum php-version (optional but necessary for new plugins)
 
 ### About ###
 
