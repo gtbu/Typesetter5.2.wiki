@@ -10,11 +10,9 @@
 	<li><a href="#WBheaderAdding_to_Addon.ini">Adding to Addon.ini</a></li>
 </ul>
 
-<p>&nbsp;</p>
-
 <p><a id="WBheaderAdding_to_a_File" name="WBheaderAdding_to_a_File"></a></p>
 
-<h2 d__="">Adding to a File</h2>
+<h2>Adding to a File</h2>
 
 <p d__="">Javascript can be added directly to a file in Typesetter. This is the best option for users wanting to add scripting to just a few pages. To add &lt;script&gt; tags, start editing your page by clicking the "Edit" button and then click "Source" in the editor once it has loaded. Here you'll be able to see all the HTML of your file and you can add your &lt;script&gt; content as needed. The settings.php of the templates allows to add specific Javascripts of the template.</p>
 
@@ -49,46 +47,54 @@
 
 <h3 d__="">Loading external scripts using $page-&gt;head</h3>
 
-<p d__="">This method can also be used to load external JavaScripts (e.g. from a CDN):</p>
+<p>This method can also be used to load external JavaScripts (e.g. from a CDN):</p>
 
 <div><div id="highlighter_239637" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2" d__="">1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php variable" d__="">$page</code><code class="php plain">-&gt;head .= </code><code class="php string">'&lt;script src="<a href="https://somecdn.com/some-jquery-plugin.js">https://somecdn.com/some-jquery-plugin.js</a>"&gt;&lt;/script&gt;'</code><code class="php plain">;</code></div></div></td></tr></tbody></table></div></div>
 
 <p><br>
 <a name="WBheaderAdding_to_$page->head_script"></a></p>
 
-<h2 d__="">Adding to $page-&gt;head_script</h2>
+<h2>Adding to $page-&gt;head_script</h2>
 
-<p d__="">Instead of $page-&gt;head you can also use the $page-&gt;head_script variabe. Omit the &lt;script&gt; tags in this case.</p>
+<p>Instead of $page-&gt;head you can also use the $page-&gt;head_script variabe. Omit the &lt;script&gt; tags in this case.</p>
 
-<div><div id="highlighter_247864" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2" d__="">1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php variable" d__="">$page</code><code class="php plain">-&gt;head_script .= </code><code class="php string">'alert("hello world");'</code><code class="php plain">;</code></div></div></td></tr></tbody></table></div></div>
+<div><div id="highlighter_247864" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div>
+<table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter">
+<div class="line number1 index0 alt2" d__="">1</div>
+</td><td class="code"><div class="container"><div class="line number1 index0 alt2">
+<code class="php variable" d__="">$page</code>
+<code class="php plain">-&gt;head_script .= </code>
+<code class="php string">'alert("hello world");'</code>
+<code class="php plain">;</code></div></div></td></tr></tbody>
+</table></div></div>
 
 <p><br>
 <a name="WBheaderAdding_to_$page->jQueryCode"></a></p>
 
-<h2 d__="">Adding to $page-&gt;jQueryCode</h2>
+<h2>Adding to $page-&gt;jQueryCode</h2>
 
-<p d__="">For any JavaScript or jQuery that should be executed when the DOM is ready, append your code to the $page-&gt;jQueryCode variable.</p>
+<p>For any JavaScript or jQuery that should be executed when the DOM is ready, append your code to the $page-&gt;jQueryCode variable.</p>
 
 <div><div id="highlighter_209251" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2" d__="">1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php variable" d__="">$page</code><code class="php plain">-&gt;jQueryCode .= </code><code class="php string">'$(".myElement").on("click", function(){ alert("Click!"); });'</code><code class="php plain">;</code></div></div></td></tr></tbody></table></div></div>
 
-<p d__="">Since everything here will only be executed after the document.ready event fired, you do not need to wrap your code into $(document).ready( function(){ /* ... */ } );</p>
+<p>Since everything here will only be executed after the document.ready event fired, you do not need to wrap your code into $(document).ready( function(){ /* ... */ } );</p>
 
-<p><br>
+<p>
 <a id="WBheaderLoading_a_script_files_using_$page->head_js[]" name="WBheaderLoading_a_script_files_using_$page->head_js[]"></a></p>
 
-<h2 d__="">Loading script files using $page-&gt;head_js[]</h2>
+<h2>Loading script files using $page-&gt;head_js[]</h2>
 
-<p d__="">To load JavaScript from a separate file, the best way is to use the $page-&gt;head_js<em> array</em>. This way Typesetter will be able to add your script file to the combined JavaScript file (if "Combine JS Files" is activated in the system configuration).</p>
+<p>To load JavaScript from a separate file, the best way is to use the $page-&gt;head_js<em> array</em>. This way Typesetter will be able to add your script file to the combined JavaScript file (if "Combine JS Files" is activated in the system configuration).</p>
 
 <div><div id="highlighter_593177" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2" d__="">1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php variable" d__="">$page</code><code class="php plain">-&gt;head_js[] = </code><code class="php string">'/path/to/your/script.js'</code><code class="php plain">;</code></div></div></td></tr></tbody></table></div></div>
-&nbsp;
+<p> or  inside php : $this->page->head_js[] = '/include/js/auto_width.js';</p>
 
-<p><br>
+<p>
 <a id="WBheaderAdding_to_Addon.ini" name="WBheaderAdding_to_Addon.ini"></a></p>
 
-<h2 d__="">Adding to Addon.ini</h2>
+<h2>Adding to Addon.ini</h2>
 
-<p d__="">Very similarly to $page-&gt;head, this option can be used to add strings of text to Typesetter pages. The primary difference between this option and $page-&gt;head is that any text added to <em>html_head</em> will be included in all pages once the plugin is installed.</p>
+<p>Very similarly to $page-&gt;head, this option can be used to add strings of text to Typesetter pages. The primary difference between this option and $page-&gt;head is that any text added to <em>html_head</em> will be included in all pages once the plugin is installed.</p>
 
 <div><div id="highlighter_500462" class="syntaxhighlighter  ini"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2" d__="">1</div><div class="line number2 index1 alt1" d__="">2</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="ini comments">;used to add css/js/feed elements to the installation</code></div><div class="line number2 index1 alt1"><code class="ini variable" d__="">html_head</code> <code class="ini plain">= </code><code class="ini string">'&lt;link rel="alternate" type="application/atom+xml" href="../data/_addondata/{$addon}/feed.atom" /&gt;'</code></div></div></td></tr></tbody></table></div>
 
@@ -100,7 +106,7 @@ name = Css
 
 version = 3
 
-For bootstrap 4 it would be
+* For bootstrap 4 it would be
 
 [FrontEndFramework]
 
@@ -110,43 +116,35 @@ version = 4
 
 </div>
 
-<p>&nbsp;</p>
+<p>
 <a id="WBheaderColorBox" name="WBheaderColorBox"></a>
 
-<h2 d__="">ColorBox</h2>
+<h2>ColorBox</h2>
 
-<p d__="">Typesetter also comes installed with support for <a class="external" href="http://colorpowered.com/colorbox/" rel="nofollow">colorbox</a>. Colorbox can be used to display elements (like images, forms, messages, etc) as an overlay.</p>
+<p>Typesetter also comes installed with support for <a class="external" href="http://colorpowered.com/colorbox/" rel="nofollow">colorbox</a>. Colorbox can be used to display elements (like images, forms, messages, etc) as an overlay.</p>
 <a id="WBheaderFunctions" name="WBheaderFunctions"></a>
 
-<h3 d__="">Functions</h3>
-
-<p>&nbsp;</p>
+<h3>Functions</h3>
 
 <div><div id="highlighter_643827" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2" d__="">1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">common::AddColorBox();</code></div></div></td></tr></tbody></table></div></div>
 
-<p d__="">As of Typesetter 5+ use</p>
+<p>As of Typesetter 5+ use</p>
 
 <div><div id="highlighter_644376" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2" d__="">1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">\gp\tool::AddColorBox();</code></div></div></td></tr></tbody></table></div></div>
 
-<p>&nbsp;</p>
-
-<p d__="">Add the above php code before</p>
+<p>Add the above php code before</p>
 
 <div><div id="highlighter_537126" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2" d__="">1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">gpOutput::GetHead();</code></div></div></td></tr></tbody></table></div></div>
 
-<p d__="">As of Typesetter 5+ it might also be</p>
+<p>As of Typesetter 5+ it might also be</p>
 
 <div><div id="highlighter_450699" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2" d__="">1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">\gp\tool\Output::GetHead();</code></div></div></td></tr></tbody></table></div></div>
 
 <p>&nbsp;</p>
-
-<p>&nbsp;</p>
 <a id="WBheaderComponents" name="WBheaderComponents"></a>
 
-<h2 d__="">Loadable Components</h2>
+<h2>Loadable Components</h2>
 
-<p d__="">Typesetter also implements a lot of other components you might want to load and use in your theme or plugin. You can load a single component or multiple ones in one go using a comma separated value. A complete list of all available components can be found <strong><a href="https://github.com/Typesetter/Typesetter/blob/master/include/tool/Output/Combine.php#L14" target="_blank">here</a></strong>.</p>
-
-<p>&nbsp;</p>
+<p>Typesetter also implements a lot of other components you might want to load and use in your theme or plugin. You can load a single component or multiple ones in one go using a comma separated value. A complete list of all available components can be found <strong><a href="https://github.com/Typesetter/Typesetter/blob/master/include/tool/Output/Combine.php#L14" target="_blank">here</a></strong>.</p>
 
 <div><div id="highlighter_187956" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2" d__="">1</div><div class="line number2 index1 alt1" d__="">2</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">\gp\tool::LoadComponents(</code><code class="php string">'fontawesome'</code><code class="php plain">);</code></div><div class="line number2 index1 alt1"><code class="php plain">\gp\tool::LoadComponents(</code><code class="php string">'fontawesome,respondjs,bootstrap3-js'</code><code class="php plain">);</code></div></div></td></tr></tbody></table></div></div></div></div>
