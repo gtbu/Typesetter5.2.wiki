@@ -14,6 +14,10 @@ Addon_Version = 1.0
 min_gpeasy_version = 5.1
 php_version = 8.0    
 About = 'My first Typesetter Plugin.'
+
+[FrontEndFramework]
+name = Bootstrap
+version = 4
   
 ```
   
