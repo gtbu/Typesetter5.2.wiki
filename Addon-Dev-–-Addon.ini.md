@@ -43,6 +43,9 @@ minimum php-version (optional but necessary for new plugins)
 ### About ###
 
 **OPTIONAL** Describe the purpose of the plugin and everything you want potential users to know before installing it. The info text is displayed before the installation and later on the dashboard. You can use HTML markup, to highlight important parts. Avoid line breaks.  
-  
+
+### FrontEndFramework (new since Typesetter 5.2)
+name = Bootstrap (or css or other frameork)
+version = 4 ( or 3 or other )
 
 **Continue reading [Addon Dev – Plugin Pages](https://github.com/gtbu/Typesetter5.2/wiki/Addon-Dev-%E2%80%93-Plugin-Pages)**
