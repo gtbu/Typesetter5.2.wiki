@@ -1,6 +1,6 @@
 # What you need to know from the start #
 
-Typesetter plugins can be installed in two ways: via remote or manual installation. Most users will normally choose the remote method, which  automatically fetches all required files directly from typesettercms.com and install them in a (randomly named) subdirectory of ‌/‌‌‌‌‌‌data/‌‌‌‌‌‌_addoncode. This, of course, only works with plugins already published on typesettercms.com
+Typesetter plugins can be installed in two ways: via remote or manual installation. Most users will normally choose the remote method, which  automatically fetches all required files directly from typesettercms.com (which is DOWN since 2024 - a new repository will first be active at 2025) and install them in a (randomly named) subdirectory of ‌/‌‌‌‌‌‌data/‌‌‌‌‌‌_addoncode. This, of course, only works with plugins already published on typesettercms.com
 
 All plugins available for remote installation can also be downloaded as ZIP archive from [typesettercms.com/Plugins](https://www.typesettercms.com/Plugins). For manual installation, the folder from the downloaded ZIP and its content must be extracted into the /addons directory of your typesetter installation. The 'Example' and 'Multi Site' folders already exist there but the plugins are not installed by default. 
 
