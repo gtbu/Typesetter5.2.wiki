@@ -60,7 +60,7 @@
 	<dd>Outputs all the 1st and 2nd level links.</dd>
 </dl>
 
-<div><div id="highlighter_916635" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'BottomTwoMenu'</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
+<div><div id="highlighter_916635" class="syntaxhighlighter  php"><div class="toolbar"></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'BottomTwoMenu'</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
 
 <dl>
 	<dd>Outputs all the 2nd and 3rd level links.</dd>
