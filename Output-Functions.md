@@ -2,32 +2,20 @@
  There are a variety of output functions available to theme builders. Some you'll need to include for proper site functioning, while others can be mixed.<p></p>
 <h3>Necessary Functions in Themes</h3>
 
-<p>&nbsp;</p>
-
 <div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php </code>
 <code class="php variable">$page</code><code class="php plain">-&gt;GetContent(); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
-
-<p>&nbsp;</p>
 
 <dl>
 	<dd  >This function outputs the primary content of each page.</dd>
 </dl>
 
-<p>&nbsp;</p>
-
 <div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::GetHead(); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
-
-<p>&nbsp;</p>
 
 <dl>
 	<dd  >This function will output the necessary meta, style and link information found in the &lt;head&gt; tag of the html document.</dd>
 </dl>
 
-<p>&nbsp;</p>
-
 <div><div id="highlighter_158285" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"> <code class="php plain">&lt;?php gpOutput::GetAdminLink(); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
-
-<p>&nbsp;</p>
 
 <dl>
 	<dd  >This function will output the Login link so users can log in as administrators.</dd>
@@ -36,91 +24,55 @@
 
 <h3  >Menu Output</h3>
 
-<p>&nbsp;</p>
-
 <div><div id="highlighter_177837" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'Menu'</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
-
-<p>&nbsp;</p>
 
 <dl>
 	<dd  >Outputs only the top level links.</dd>
 </dl>
 
-<p>&nbsp;</p>
-
 <div><div id="highlighter_967818" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'FullMenu'</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
-
-<p>&nbsp;</p>
 
 <dl>
 	<dd  >Outputs all links within the user's menu.</dd>
 </dl>
 
-<p>&nbsp;</p>
-
 <div><div id="highlighter_439363" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'SubMenu'</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
-
-<p>&nbsp;</p>
 
 <dl>
 	<dd>Outputs all 2nd and 3rd level links within the selected group.</dd>
 </dl>
 
-<p>&nbsp;</p>
-
 <div><div id="highlighter_575865" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'ExpandMenu'</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
-
-<p>&nbsp;</p>
 
 <dl>
 	<dd>Outpus all 1st level links and the 2nd and 3rd level links within the selected group.</dd>
 </dl>
 
-<p>&nbsp;</p>
-
 <div><div id="highlighter_510477" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'ExpandLastMenu'</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
-
-<p>&nbsp;</p>
 
 <dl>
 	<dd>Outputs all 1st and 2nd level links and the 3rd level links within the selected group.</dd>
 </dl>
 
-<p>&nbsp;</p>
-
 <div><div id="highlighter_955093" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'TopTwoMenu'</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
-
-<p>&nbsp;</p>
 
 <dl>
 	<dd>Outputs all the 1st and 2nd level links.</dd>
 </dl>
 
-<p>&nbsp;</p>
-
 <div><div id="highlighter_916635" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'BottomTwoMenu'</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
-
-<p>&nbsp;</p>
 
 <dl>
 	<dd>Outputs all the 2nd and 3rd level links.</dd>
 </dl>
 
-<p>&nbsp;</p>
-
 <div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'MiddleSubMenu'</code><code class="php plain">);&nbsp; ?&gt;</code></div></div></td></tr></tbody></table></div></div>
-
-<p>&nbsp;</p>
 
 <dl>
 	<dd>Outputs only the 2nd level links when the 1st level parent is selected.</dd>
 </dl>
 
-<p>&nbsp;</p>
-
 <div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'BottomSubMenu'</code><code class="php plain">);&nbsp; ?&gt;</code></div></div></td></tr></tbody></table></div></div>
-
-<p>&nbsp;</p>
 
 <dl>
 	<dd>Outputs only the 3rd level links when the 2nd level parent is selected.</dd>
@@ -131,11 +83,7 @@
 
 <h3>HTML Content Areas</h3>
 
-<p>&nbsp;</p>
-
 <div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Get(</code><code class="php string">'Extra'</code><code class="php plain">,string </code><code class="php variable"  >$area</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
-
-<p>&nbsp;</p>
 
 <dl>
 	<dd>Where $area is the name of a content area. 'Header', 'Footer', 'Side_Menu' are all standard areas. Additional areas can be added just by changing the value of <em>area</em>.</dd>
@@ -146,11 +94,7 @@
 
 <h3>Images</h3>
 
-<p>&nbsp;</p>
-
 <div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::GetImage( string </code><code class="php variable"  >$image_path</code> <code class="php plain">, </code><code class="php keyword">array</code> <code class="php variable"  >$html_attributes</code> <code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
-
-<p>&nbsp;</p>
 
 <dl>
 	<dd>New in Typesetter 3.5b2, the GetImage() function allows designers to add images to themes in a way that allows end users to easily edit and customize the image. Outputs an &lt;img /&gt; tag.</dd>
@@ -166,14 +110,10 @@
 
 <h3>Text Areas</h3>
 
-<p>&nbsp;</p>
-
 <div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::Area(string </code><code class="php variable"  >$area_name</code><code class="php plain">, string </code><code class="php variable"  >$html</code><code class="php plain">); ?&gt;</code></div></div></td></tr></tbody></table></div></div>
 ...
 
 <div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">&lt;?php gpOutput::GetArea(string </code><code class="php variable"  >$area_name</code><code class="php plain">, string </code><code class="php variable"  >$area_text</code><code class="php plain">);&nbsp; ?&gt;</code></div></div></td></tr></tbody></table></div></div>
-
-<p>&nbsp;</p>
 
 <dl>
 	<dd>These two can be used used in combination to define and output a draggable area with custom html and editable text.</dd>
@@ -183,13 +123,9 @@
 
 <div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">gpOutput::Area(</code><code class="php string">'My_Html_Area'</code><code class="php plain">,</code><code class="php string">'&lt;div class="my_html_area"&gt;%s&lt;/div&gt;'</code><code class="php plain">);</code></div></div></td></tr></tbody></table></div></div>
 
-<p>&nbsp;</p>
-
 <p>Then using this line of code, we can retrieve that html, in a user draggable wrapper with editable text.</p>
 
 <div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php plain">gpOutput::GetArea(</code><code class="php string">'My_Html_Area'</code><code class="php plain">,</code><code class="php string">'This Text'</code><code class="php plain">);</code></div></div></td></tr></tbody></table></div></div>
-
-<p>&nbsp;</p>
 
 <p>The result will be an area in your template that a user can do two things with:</p>
 
@@ -206,7 +142,5 @@
 <p>By default, most of the areas outlined above can be rearranged by the user within Typesetter's administration scripts. To prevent users from being able to move an area in your theme, you can precede the function call with <strong>$GP_ARRANGE = false;</strong>. Example:</p>
 
 <div><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"></td><td class="code"><div class="container"><code class="php variable"  >$GP_ARRANGE</code> <code class="php plain">= false;</code></div><code class="php plain">gpOutput::Get(</code><code class="php string">'Menu'</code><code class="php plain">);</code></div></div></td></tr></tbody></table></div></div>
-
-<p>&nbsp;</p>
 
 <p>&nbsp;</p></div>
