@@ -1,7 +1,7 @@
 <div>
 <h2 d__="">Hooks</h2>
 
-<p>Below is a <a href="https://www.typesettercms.com/Plugin_Hooks" target="_blank">list of all hooks</a> available in Typesetter</p>
+<p>Below is a <a href="https://github.com/gtbu/Typesetter5.2/wiki/Addon-Dev-%E2%80%93-Hooks" target="_blank">list addon - hooks</a> available in Typesetter</p>
 <p>If you are looking for the corresponding source code, you can search the CMS offline with a tool like ' Superfinder XT ' </p>
 
 <table class="addon_table" style="padding-left:20px;">
