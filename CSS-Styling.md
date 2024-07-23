@@ -3,3 +3,6 @@ Css styling happens within the styles.css (.scss, .less) in the template folder 
 * As Typesetter has inbuilt compilers for LESS and SCSS, the format can  be .css .less or .scss.
 
 * If You want to style a leave (' li ') in the pagemanger, You have the possibility to add classes to each individual ' li - Element ' . The menu - point : _Menu Output - classes_ allows to add custom - classes to each li. You can so for example add icons like li.custom1::before {...}.
+
+
+* More mixins [https://github.com/uswds/uswds/tree/837f00f318784d180748414c4ddebf915776bc02/src/stylesheets/core/mixins](Mixins) (untested with Typesetter)
