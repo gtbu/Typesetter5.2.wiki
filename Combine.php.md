@@ -22,7 +22,7 @@ bootstrap3-js, bootstrap4-js , bootstrap5.2-js and bootstrap-icons (Typesetter 5
 
     < ?php
 
-    \gp\tool::LoadComponents( 'bootstrap3-js' );
+    \gp\tool::LoadComponents( 'bootstrap3-js' , fontawesome);
 
     ....
 
