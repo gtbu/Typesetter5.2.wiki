@@ -12,12 +12,19 @@ bootstrap3-js, bootstrap4-js , bootstrap5.2-js and bootstrap-icons (Typesetter 5
 
 ***
 
- <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <?php
+ < head >
+
+    < meta charset="utf-8">
+
+    < meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    < meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    < ?php
+
     \gp\tool::LoadComponents( 'bootstrap3-js' );
+
+    ....
 
 ***
 This method allows easy embedding these files in the template.php
