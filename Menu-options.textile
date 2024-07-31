@@ -53,3 +53,5 @@ gpOutput::Get('TopTwoMenu'); //top two levels
 
 Typesetter allows creation of "several menus":http://typesetter5.bplaced.net/Forumtips-1 in the pagemanger-bottom: 
 * gpOutput::GetFullMenu('m1'); (m0 is standard)
+
+If You want a different skin : the skin of a higher menu must be changed manually in the top left corner under 'options'
