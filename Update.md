@@ -1,10 +1,12 @@
-If You want to update from 5.x to my TP 5.2 (only php7.3 and 7.4)
+Typesetter CMS has no core-update-function : A **core-updater-addon** is in preparation ( and a repo with the zipped cores and the addon)
+
+**If You want to update from 5.x to my TP 5.2** (only php7.3 and 7.4)****
 
 A . _First make a backup under tools_ and install Filezillla-portable (doesnt omit some filetypes and stabilizes the connection) at Your PC
 
 B. Rename the gpconfig.php (in the root) to gpconfig.old and copy the new gpconfig.php there (ftp)
 
-C. Rename the /include-directory to include.old and copy the 5.3-include directory parallel
+C. Rename the **/include-directory** (the core-directory) to include.old and copy the 5.3-include directory parallel
 
 Problems : Some templates and plugins of 5.x and some manually installed ckeditor-plugins may be so old and outdated that they do not function or that the new CMS will hang (written for php4 or old JS : otherwise i would develop a core-update-plugin for /include)
 
