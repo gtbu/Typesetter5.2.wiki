@@ -19,4 +19,11 @@ The  Gadget - Name stands in the addon.ini of the plugin. Gadgets are also used 
 
 Several code-examples are in the "Bootstrap4-Theme":https://github.com/gtbu/Typesetter5.2/blob/master/themes/Bootstrap4/settings.php !
 
+<pre> 
+ob_start();
+gpOutput::GetGadget('Search');
+$area_content = ob_get_clean();
+gpOutput::Area('Search-Gadget', $area_content);
+</pre>
+
 Evtl. it is necessary to put the call at a specific position of the code (like page-button in the footer)
