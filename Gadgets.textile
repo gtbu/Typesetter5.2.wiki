@@ -17,4 +17,6 @@ The  Gadget - Name stands in the addon.ini of the plugin. Gadgets are also used 
 *    Admin Link
 *    Login Link
 
+Several code-examples are in the "Bootstrap4-Theme":https://github.com/gtbu/Typesetter5.2/blob/master/themes/Bootstrap4/settings.php !
+
 Evtl. it is necessary to put the call at a specific position of the code (like page-button in the footer)
