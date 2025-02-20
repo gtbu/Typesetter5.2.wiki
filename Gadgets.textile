@@ -6,6 +6,7 @@ Gadgets can also be called programmatically from template.php via  (need revisio
 The  Gadget - Name stands in the addon.ini of the plugin. Gadgets are also used in themes like bootstrap4.
 gpOutput::Get('Gadget','Gadget_Name'); 
 now : gpOutput::GetGadget('Gadget_Name'); 
+output.php 1089	public static function GetGadget($id)
 </pre>
 == CMS Built-in Gadgets ==
 *  Contact
