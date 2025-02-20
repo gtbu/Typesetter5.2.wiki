@@ -2,24 +2,19 @@
 Gadgets can also be called programmatically from template.php via  (need revision with options) 
 
 "Variable :":General-Dev-–-Variables$GP_GETALLGADGETS $GP_GETALLGADGETS ; boolean : Normally used in a theme's settings.php file to define if all available Gadgets should be loaded by default.
-< ?php
-
-<? gpOutput::Get('Gadget','Gadget_Name');?> 
-
-<? gpOutput::Get('Gadget','Gadget_Name');?> 
-
+<pre>
 The  Gadget - Name stands in the addon.ini of the plugin. Gadgets are also used in themes like bootstrap4.
-
+gpOutput::Get('Gadget','Gadget_Name'); 
+now : gpOutput::GetGadget('Gadget_Name'); 
+</pre>
 == CMS Built-in Gadgets ==
-
-*   Contact
-*    Search
-*    Admin Link
-*    Login Link
+*  Contact
+*  Search
+*  Admin Link
+*  Login Link
 
 Several code-examples are in the "Bootstrap4-Theme":https://github.com/gtbu/Typesetter5.2/blob/master/themes/Bootstrap4/settings.php !
 
-<pre> 
 ob_start();
 gpOutput::GetGadget('Search');
 $area_content = ob_get_clean();
