@@ -22,4 +22,4 @@ $area_content = ob_get_clean();
 gpOutput::Area('Search-Gadget', $area_content);
 </pre>
 
-Evtl. it is necessary to put the call at a specific position of the code (like page-button in the footer)
+Evtl. it is necessary to put the pho-call at a specific position of the code (like page-button in the footer)
