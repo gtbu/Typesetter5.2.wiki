@@ -15,6 +15,8 @@ gpOutput::Get('Gadget','Gadget_Name');
 *  Admin Link
 *  Login Link
 
+1248 [output.php](https://github.com/gtbu/Typesetter5.2/blob/master/include/tool/Output.php#L1248) public static function Area($name,$html)
+
 Several code-examples are in the [Bootstrap4-Theme](https://github.com/gtbu/Typesetter5.2/blob/master/themes/Bootstrap4/settings.php) !
 <pre>In settings.php :
 ob_start();
