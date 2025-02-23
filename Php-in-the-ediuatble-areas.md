@@ -1,4 +1,4 @@
-In Typesetter the addition of pure php like <?php echo "..."; ?> has been disabled out of security reasons 
+In Typesetter the addition of pure php like < ?php echo "..."; ? > has been disabled out of security reasons 
 
 User have posted workarounds with [Javascript execution](https://stackoverflow.com/questions/12498839/how-to-execute-php-code-within-javascript) of such php and of loading a picture and then change the link into a link to a php-file.
 
