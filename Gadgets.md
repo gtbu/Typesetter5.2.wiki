@@ -28,4 +28,6 @@ gpOutput::Area('Search-Gadget', $area_content);
 
 gpOutput::GetArea('Search-Gadget', ''); --- 1259 [output.php](https://github.com/gtbu/Typesetter5.2/blob/master/include/tool/Output.php#L1259) : public static function GetArea($name, $text)
 
+* Other examples are in the [Bootstrap4-Theme](https://github.com/gtbu/Typesetter-5.3-p8/blob/main/themes/Bootstrap4/footer/template.php#L153)
+
 * Evtl. it is necessary to put the php-call at a specific position of the code (like page-button in the footer)
