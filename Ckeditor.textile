@@ -2,8 +2,12 @@ Since Typesetter 5.1b1 (github - master),  the "ckeditor 4":https://github.com/g
 
 All ckeditor - versions -  also for Typesetter 5.1x - are "available here":http://typesetter5.bplaced.net/Ckeditor.
 
-If You want a different ckeditor-skin, You can install the "Theme-Plugin":https://github.com/gtbu/CKE_Themes.
+If You want a different ckeditor-skin, You can install the "Theme-Plugin":https://github.com/gtbu/CKE_Themes. The newest master of 2025 has an inbuilt skin-switch.
 
-If You want to make Your own ckeditor - version, You can upload the build-config.js to ckeditor.com and add further plugins. This should function with official plugins. If You also add inofficial plugins, which were written for older ckeditor - versions, You can have a malfunction of ckeditor. 
+!https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Cms/ckeditor-config.jpg(Ckeditor Configuration)!
+
+If You want to make Your own ckeditor - version, You can upload the build-config.js to ckeditor.com and add further plugins. This should function with official plugins. 
+
+* If You  add inofficial plugins, which were written for older ckeditor - versions, You can have a malfunction of ckeditor. 
 
 It is therefore advisable to install them from within the CMS (please watch their dependencies). If ckeditor doesnt come up, You can uninstall the plugin.  
