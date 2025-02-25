@@ -1,0 +1,19 @@
+Typesetter has inbuilt debugging : To activate, You have to edit the gpconfig.php in the root-directory.
+
+* 169 defined('gpdebug') or define('gpdebug',true);
+
+* 177 define('gpdebugjs',true);
+
+* evtl. 186 @ini_set('display_errors',1); <- also a hook in the CMS
+
+* 206 define('notify_deprecated',true); 
+
+***
+
+* W3schools has published about [PHP-Errorhandling](https://www.w3schools.com/php/php_error.asp) .
+
+* For PHP exist further possibilities with free tools like xdebug and [Online-debugger](https://sandbox.onlinephpfunctions.com/). 
+
+* Tools like phpstorm cost monthly fees. For the free [Visual Studio Code](https://github.com/microsoft/vscode) - IDE exists plugins like php-codesniffer.
+
+* A Mozilla - site about [css-debugging](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Debugging_CSS) with firefox
