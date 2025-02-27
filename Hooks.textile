@@ -6,7 +6,7 @@
 
 <table class="addon_table" style="padding-left:20px;">
 <caption> "Hooks-Filter":https://github.com/gtbu/Typesetter5.2/blob/master/include/tool/Plugins.php#L158
-<br>
+<br>Some hooks have been removed </cation>
 	<tbody>
 		<tr>
 			<th>Hook</th>
