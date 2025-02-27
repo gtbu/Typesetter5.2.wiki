@@ -175,7 +175,7 @@
 			<td>2</td>
 		</tr>
 		<tr class="line_row odd_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/GetUrl" title="GetUrl">GetUrl</a></td>
+			<td><a href="https://github.com/gtbu/Typesetter5.2/blob/master/include/tool.php#L658" title="GetUrl">GetUrl</a></td>
 			<td>filter</td>
 			<td>3.5 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
