@@ -2,9 +2,11 @@
 <h2>Hooks</h2>
 
 <p>Below is a <a href="https://github.com/gtbu/Typesetter5.2/wiki/Addon-Dev-%E2%80%93-Hooks" target="_blank">list addon - hooks</a> available in Typesetter</p>
-<p>If you are looking for the corresponding source code, you can search the CMS offline with a tool like ' Superfinder XT ' </p>
+<p>If you are looking for the corresponding source code, you can search the CMS offline with a tool like 'Superfinder XT' or 'AgentRucksack'</p>
 
 <table class="addon_table" style="padding-left:20px;">
+<caption> "Hooks-Filter":https://github.com/gtbu/Typesetter5.2/blob/master/include/tool/Plugins.php#L158
+<br>
 	<tbody>
 		<tr>
 			<th>Hook</th>
