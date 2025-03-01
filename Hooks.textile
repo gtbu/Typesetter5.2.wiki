@@ -1,7 +1,10 @@
 <div>
 <h2>Hooks</h2>
-<p>Hooks are not native PHP methods (see : "Stackoverflow - article":https://stackoverflow.com/questions/5931324/what-is-a-hook-in-php  and "php.net-article":https://wiki.php.net/rfc/property-hooks )</p>
-<p>Below is a <a href="https://github.com/gtbu/Typesetter5.2/wiki/Addon-Dev-%E2%80%93-Hooks" target="_blank">list addon - hooks</a> available in Typesetter Cms.</p>
+<p>Hooks are not native PHP methods (see : "Stackoverflow - article":https://stackoverflow.com/questions/5931324/what-is-a-hook-in-php  and "php.net-article":https://wiki.php.net/rfc/property-hooks )
+
+* "Event dispatcher hook libraray - example":https://github.com/gtbu/event-dispatcher25
+
+* Below is a <a href="https://github.com/gtbu/Typesetter5.2/wiki/Addon-Dev-%E2%80%93-Hooks" target="_blank">list addon - hooks</a> available in Typesetter Cms.</p>
 <p>If you are looking for the corresponding source code, you can search the CMS offline with a tool like 'Superfinder XT' or 'AgentRucksack'</p>
 
 <table class="addon_table" style="padding-left:20px;">
