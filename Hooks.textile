@@ -4,7 +4,7 @@
 
 * "Event dispatcher hook libraray - example":https://github.com/gtbu/event-dispatcher25
 
-* Below is a <a href="https://github.com/gtbu/Typesetter5.2/wiki/Addon-Dev-%E2%80%93-Hooks" target="_blank">list addon - hooks</a> available in Typesetter Cms.</p>
+* HERE : A list with description <a href="https://github.com/gtbu/Typesetter5.2/wiki/Addon-Dev-%E2%80%93-Hooks" target="_blank">of  addon - hooks</a> available in Typesetter Cms !</p>
 <p>If you are looking for the corresponding source code, you can search the CMS offline with a tool like 'Superfinder XT' or 'AgentRucksack'</p>
 
 <table class="addon_table" style="padding-left:20px;">
