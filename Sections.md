@@ -20,7 +20,7 @@ Such areas have then a wrapper-div with code like < div class="GPAREA filetype-w
 * The code of a **new added gallery** is stored in data/pages/.../draft.php as array value of $file_sections = array {}.
 * The used image-files are stored in data/uploaded/imag/\galleryname. You can add further images with the file-manager.
 
-If You cklick at the right top of the sections at 'Options' then You get lots of parameters 
+If You cklick at the right top of the sections at !['Options'](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Cms/section-options.jpg) then You get a table with parameter-classes
 ![gallery-options](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Cms/sections-image-gallery.jpg)
 ***
 
