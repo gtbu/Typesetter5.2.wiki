@@ -16,7 +16,7 @@ Such areas have then a wrapper-div with code like < div class="GPAREA filetype-w
 *** Many Typesetter-plugins were written for Php5 and may not function with Php8, because php7-deprecations are errors in Php8. You can look at this Typesetter - [Plugin - Site](https://github.com/gtbu/online-Plugins) whether an updated version exists.
 
 ***
-**Example - gallery ** (image and image-gallery is buggy from old code )
+**Example - gallery ** 
 * The code of a **new added gallery** is stored in data/pages/.../draft.php as array value of $file_sections = array {}.
 * The used image-files are stored in data/uploaded/imag/\galleryname. You can add further images with the file-manager.
 
