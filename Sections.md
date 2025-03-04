@@ -11,3 +11,8 @@ Such areas have then a wrapper-div with code like < div class="GPAREA filetype-w
 * In the CMS under content -> extra content (/Admin/extra) You can directly edit the code and the source - code of [Extra areas](https://github.com/gtbu/Typesetter5.2/wiki/Extra-Areas).
 
 *** Many Typesetter-plugins were written for Php5 and may not function with Php8, because php7-deprecations are errors in Php8. You can look in the **Support-Tab** of the Typesetter - [Plugin - Site](https://www.typesettercms.com/Plugins) whether an updated version exists.
+
+***
+**Example - gallery **
+* The code of a **new added gallery** is sored in data/pages/.../draft.php as array value of $file_sections = array [}.
+* The used files are stored in data\_uploaded\image\galleryname
