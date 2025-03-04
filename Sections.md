@@ -14,5 +14,8 @@ Such areas have then a wrapper-div with code like < div class="GPAREA filetype-w
 
 ***
 **Example - gallery **
-* The code of a **new added gallery** is sored in data/pages/.../draft.php as array value of $file_sections = array [}.
-* The used files are stored in data\_uploaded\image\galleryname
+* The code of a **new added gallery** is stored in data/pages/.../draft.php as array value of $file_sections = array {}.
+* The used image-files are stored in data\_uploaded\image\galleryname . You can add further images with the file-manager.
+
+***
+
