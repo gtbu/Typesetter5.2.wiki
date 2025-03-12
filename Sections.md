@@ -14,6 +14,8 @@ The parameters of the sections of the single page are stored parallel to the pag
 
 ![Sections](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Cms/sections.jpg)
 
+* There is a plugin [Gallery editor tweaks](https://github.com/gtbu/GalleryEditorTweaks) which allows to edit image-gallerys in a magnified field (" Edit in box").
+
 * In the CMS under content -> extra content (/Admin/extra) You can directly edit the code and the source - code of [Extra areas](https://github.com/gtbu/Typesetter5.2/wiki/Extra-Areas).
 
 *** Many Typesetter-plugins were written for Php5 and may not function with Php8, because php7-deprecations are errors in Php8. You can look at this Typesetter - [Plugin - Site](https://github.com/gtbu/online-Plugins) whether an updated version exists.
