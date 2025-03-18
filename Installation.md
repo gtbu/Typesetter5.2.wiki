@@ -65,7 +65,7 @@ A htaccess - example is :
 
 
 
-Nginx-online-conveter gives for above code (untested !!!)
+Nginx-online-converter gives for above code (untested !!!)
 
     location ~ ^"/"/(.*)$ { }
 
