@@ -84,7 +84,7 @@ Nginx-online-conveter gives for above code (untested !!!)
       }
     }
 
-or...pagespeed.com).....
+or...pagespeed.com.....
 
 
     server {
