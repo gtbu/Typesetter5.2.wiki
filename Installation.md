@@ -1,12 +1,12 @@
 Installation on Apache
 
-The easiest way ist to extract the downloaded zip ( i.e. [Master](https://github.com/gtbu/Typesetter5.2/archive/refs/heads/master.zip) )and copy it with  [Filezilla-portable](https://filezilla-project.org/download.php?show_all=1) into a subdirectory of the root of the webserver.
+The easiest way ist to extract the downloaded zip ( i.e. [Master](https://github.com/gtbu/Typesetter5.2/archive/refs/heads/master.zip) )  and copy it with  [Filezilla-portable](https://filezilla-project.org/download.php?show_all=1) into a subdirectory of the root of the webserver.
 
 Other ways as copying the zip into a installation-directory and extraction with "unzip and parameters" at ssh commandline can sometimes lead to a corrupted extraction (gunzip -r /foo/bar). Some ftp-clients may evtl. omit certain file-types and may have problems with deep directory structures.
 
 After extraction You can put a domain on the subdirectory and start the installation.
 
-* Under Xampp You should activate intl and zip in the php.ini
+* Under Xampp You should activate intl and zip and GD in the php.ini
 
 * A [Help-site for handling typesetter](http://www.derekswebdesign.com.au/Typesetter-CMS-FAQs)
 
