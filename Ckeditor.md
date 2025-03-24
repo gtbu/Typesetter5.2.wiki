@@ -1,6 +1,6 @@
 Since Typesetter 5.1b1 (github - master),  the [ckeditor 4](https://github.com/gtbu/Ckeditor-4-Typesetter) is in the directory  include/thirdparty/ckeditor (before in include/thirdparty/ckeditor_34).  
 
-All ckeditor - versions -  also for Typesetter 5.1x - are " this site": http://typesetter5.bplaced.net/Ckeditor.
+All ckeditor - versions -  also for Typesetter 5.1x - are at http://typesetter5.bplaced.net/Ckeditor.
 
 If You want a different ckeditor-skin, You can install the [Theme-Plugin](https://github.com/gtbu/CKE_Themes). 
 **The newest master of 2025 has an inbuilt skin-switch.**
