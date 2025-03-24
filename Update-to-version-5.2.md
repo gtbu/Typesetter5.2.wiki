@@ -2,7 +2,7 @@ Typesetter CMS has no core-update-function : A **core-updater-addon** is in prep
 
 == If You want to update from 5.x to my TP 5.2** (only php7.3 and 7.4) ==
 
-A . _First make a backup under tools_ and install Filezillla-portable (doesnt omit some filetypes and stabilizes the connection) at Your PC
+A . _First make a backup under tools_ and install [Filezilla Portable](https://portableapps.com/apps/internet/filezilla_portable) at Your PC. (it doesnt omit some filetypes or deep directory structures and stabilizes the connection) 
 
 B. Rename the gpconfig.php (in the root) to gpconfig.old and copy the new [gpconfig.php](gpconfig) there (ftp)
 
