@@ -1,6 +1,6 @@
 Typesetter CMS has no core-update-function : A **core-updater-addon** is in preparation ( and a [repo with the cores](https://github.com/gtbu/Typesetter-Core) and the core - addon)
 
-**If You want to update from 5.x to my TP 5.2** (only php7.3 and 7.4)****
+== If You want to update from 5.x to my TP 5.2** (only php7.3 and 7.4) ==
 
 A . _First make a backup under tools_ and install Filezillla-portable (doesnt omit some filetypes and stabilizes the connection) at Your PC
 
