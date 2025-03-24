@@ -1,6 +1,6 @@
-The file [combine.php](https://github.com/gtbu/Typesetter5.2/blob/master/include/tool/Output/Combine.php)p contains variables like 
+The file [combine.php](https://github.com/gtbu/Typesetter5.2/blob/master/include/tool/Output/Combine.php) contains template-variables like 
  
-bootstrap3-js, bootstrap4-js , bootstrap5.2-js and bootstrap-icons (Typesetter 5.3) , fontawesome and fontawesome6 (Typesetter 5.3),
+bootstrap3-js, bootstrap4-js , bootstrap5.2-js and bootstrap-icons (Typesetter 5.3), fontawesome and fontawesome6 (Typesetter 5.3),
 
 ***
 
@@ -10,21 +10,20 @@ bootstrap3-js, bootstrap4-js , bootstrap5.2-js and bootstrap-icons (Typesetter 5
 
  etc.
 
-***
+...
 
- < head >
+ <head>
 
-    < meta charset="utf-8">
+    <meta charset="utf-8">
 
-    < meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
-    < meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    < ?php
+    <?php
 
     \gp\tool::LoadComponents( 'bootstrap3-js' , fontawesome);
 
-    ....
+...
 
-***
 This method allows easy embedding these files in the template.php
