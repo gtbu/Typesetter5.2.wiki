@@ -1,4 +1,4 @@
-Typesetter CMS has no core-update-function : A **core-updater-addon** is in preparation ( and a [repo with the cores](https://github.com/gtbu/Typesetter-Core) and the core - addon)
+Typesetter CMS has no core-update-function : A **core-updater-addon** is in preparation ( and a [repo with the cores](https://github.com/gtbu/Core5) and the core - addon)
 
 == If You want to update from 5.x to my TP 5.2** (only php7.3 and 7.4) ==
 
