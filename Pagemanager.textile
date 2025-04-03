@@ -4,7 +4,7 @@ Typesetter's pagemanager allows visual structuring of the menu-tree and shifting
 
 !https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Cms/pagemanager.jpg(Pagemanager)!
 
-At the top of the pagemanager-page is a Homepage: 'Home' - link with which  the startpage  can be set - also a page in a second menu  ( or direct :  .../Admin/Menu/Ajax?cmd=HomepageSelect )
+At the top of the pagemanager-page is a 'Home' - link with which  the startpage  can be set - also a page in a second menu  ( or direct :  .../Admin/Menu/Ajax?cmd=HomepageSelect )
 
 ***
 At the bottom of the pagemanger it is possible to create multiple additional menus.
