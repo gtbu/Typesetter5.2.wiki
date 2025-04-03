@@ -6,14 +6,14 @@ Typesetter's pagemanager allows visual structuring of the menu-tree and shifting
 
 At the top of the pagemanager-page is a 'Home' - link with which  the startpage  can be set - also a page in a second menu  ( or direct :  .../Admin/Menu/Ajax?cmd=HomepageSelect )
 
+All menus have the 'root' of the pagemanager common - which should not be set to 'private'.
+
 ***
 At the bottom of the pagemanger it is possible to create multiple additional menus.
 
 * In the Theme-sourcecode : gpOutput::GetFullMenu(‘m1’); (m0 is standard ; m1 .... m99))
 
-All menus have the 'root' of the pagemanager common - which should not be set to 'private'.
-
-Their skin can only be changed in the page (left top : Options - > current layout )
+The skin of m1...m99 - menus can only be changed in the individual page (left top : Options - > current layout )
 
 *** For "independent menus":https://github.com/gtbu/Typesetter5.2/wiki/Menu-options" ( gpOutput::GetFullMenu(‘m1’) the root must be set from public to 'private'(and never deleted!). 
 
