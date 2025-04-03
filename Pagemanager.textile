@@ -11,7 +11,7 @@ At the bottom of the pagemanger it is possible to create multiple additional men
 
 * In the Theme-sourcecode : gpOutput::GetFullMenu(‘m1’); (m0 is standard ; m1 .... m99))
 
-All menus have the 'root' common.
+All menus have the 'root' of the pagemanager common - which should not be set to 'private'.
 
 Their skin can only be changed in the page (left top : Options - > current layout )
 
