@@ -1,0 +1,3 @@
+Typesetter has its own small navwalker , which is configurable in the [sourcecode of the theme](https://github.com/gtbu/Typesetter5.2/blob/master/themes/Cajon_Scss/template.php#L87) (template.php and settings.php). 
+
+In the [pagemanager](https://github.com/gtbu/Typesetter5.2/wiki/Pagemanager) is a menu item "Menu Output Classes" , which allows you to assign additional classes to each sheet (li) - for icons etc.
