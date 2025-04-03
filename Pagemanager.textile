@@ -9,7 +9,7 @@ At the top of the pagemanager-page is a Homepage: 'Home' - link with which  the 
 ***
 At the bottom of the pagemanger it is possible to create multiple additional menus.
 
-In the theme-code : gpOutput::GetFullMenu(‘m1’); (m0 is standard)
+* In the Theme-sourcecode : gpOutput::GetFullMenu(‘m1’); (m0 is standard ; m1 .... m99))
 
 All menus have the 'root' common.
 
