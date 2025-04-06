@@ -30,7 +30,7 @@ gpOutput::GetArea('Search-Gadget', '');
 --- 1259 [output.php](https://github.com/gtbu/Typesetter5.2/blob/master/include/tool/Output.php#L1259) : public static function GetArea($name, $text)
 </pre>
 
-or : 
+[or](https://github.com/gtbu/Typesetter5.2/blob/master/themes/Bootstrap4/starter/template.php#L124) : 
 <pre>if( gpOutput::GadgetExists('Simple_Blog') ){ gpOutput::GetArea('Simple-Blog-Gadget', ''); }  </pre>
 // as defined in settings.php						}
 
