@@ -25,8 +25,14 @@ $area_content = ob_get_clean();
 gpOutput::Area('Search-Gadget', $area_content);
 </pre>
 * and in the **template.php** (in this case behind the menu : gpOutput::Get('TopTwoMenu'); )  
+<pre>
+gpOutput::GetArea('Search-Gadget', ''); 
+--- 1259 [output.php](https://github.com/gtbu/Typesetter5.2/blob/master/include/tool/Output.php#L1259) : public static function GetArea($name, $text)
+</pre>
 
-gpOutput::GetArea('Search-Gadget', ''); --- 1259 [output.php](https://github.com/gtbu/Typesetter5.2/blob/master/include/tool/Output.php#L1259) : public static function GetArea($name, $text)
+or : 
+<pre>if( gpOutput::GadgetExists('Simple_Blog') ){ gpOutput::GetArea('Simple-Blog-Gadget', ''); }  </pre>
+// as defined in settings.php						}
 
 * Other examples are in the [Bootstrap4-Theme](https://github.com/gtbu/Typesetter-5.3-p8/blob/main/themes/Bootstrap4/footer/template.php#L153)
 
