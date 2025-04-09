@@ -2,7 +2,7 @@ Typesetter has inbuilt debugging : To activate, You have to edit the gpconfig.ph
 
 * 169 defined('gpdebug') or define('gpdebug',true);
 
-* 177 define('gpdebugjs',true);
+* 177 define('gpdebugjs',false);
 
 * evtl. 186 @ini_set('display_errors',1); <- also a hook in the CMS
 
