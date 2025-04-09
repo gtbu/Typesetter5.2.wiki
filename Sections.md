@@ -1,14 +1,16 @@
 Typesetter has 2 methods of editing the content of a site.
 
-*  The ['Ckeditor 4'](https://github.com/gtbu/Ckeditor-4-Typesetter) in the single pages of the  [Template](https://github.com/gtbu/Typesetter5.2/wiki/Templates-and-Prefix) and the Layout-editor in the top-line for adding styles
+A.  The ['Ckeditor 4'](https://github.com/gtbu/Ckeditor-4-Typesetter) in the single pages of the  [Template](https://github.com/gtbu/Typesetter5.2/wiki/Templates-and-Prefix) and the Layout-editor in the top-line for adding styles.<br>
+* In the page-source the area-code is then : < div class="GPAREA filetype-text editable_area" data-gp-section="0" **data-gp-area-id="1" id="ExtraEditArea1"** .....
 
-**Sections** are a special type of [Extra-Areas](https://github.com/gtbu/Typesetter5.2/wiki/Extra-Areas).
+B. **Sections** are a special type of [Extra-Areas](https://github.com/gtbu/Typesetter5.2/wiki/Extra-Areas). <br>
+* In the source-code of a gallery-area is then <div class="GPAREA filetype-gallery gallery-size-lg gallery-theme-circle-grid editable_area" data-gp-section="1" **data-gp-area-id="2" id="ExtraEditArea2"** data-gp_label="Image Gallery".....
 
-* There is an additional addon [custom-sections](https://github.com/gtbu/CustomSections-23).
+* There is an additional example-addon [custom-sections](https://github.com/gtbu/CustomSections-23).
 
-*  In the top - line of the page is  a tab 'sections', for which several  [Custom sections](https://github.com/gtbu/Typesetter5.2/wiki/Custom-Sections)  exist. They insert a gp_area - div, to which You can add a class with a klick at the slider-icon. 
+*  In the top - line of the page is a tab 'sections', for which several  [Custom sections](https://github.com/gtbu/Typesetter5.2/wiki/Custom-Sections)  exist. They insert a gp_area - div, to which You can add a class with a klick at the slider-icon. 
 
-Such areas have then a wrapper-div with code like < div class="GPAREA filetype-wrapper_section gpRow editable_area" data-gp_label="Text &amp; Gallery" data-gp_color="#555" data-gp-attrs="{&quot;class&quot;:&quot;gpRow&quot;}" id="ExtraEditArea7" data-gp-section="1" >
+Such areas have then a wrapper-div with code like < div class="GPAREA filetype-wrapper_section gpRow editable_area" data-gp_label="Text &amp; Gallery" data-gp_color="#555" data-gp-attrs="{&quot;class&quot;:&quot;gpRow&quot;}" id="ExtraEditArea7" data-gp-section="1" >. Under options(Fa-Sliders - icon) are several classes choosable.
 
 The parameters of the sections of the single page are stored parallel to the page.php in a draft.php.
 
