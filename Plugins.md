@@ -6,3 +6,5 @@ The addon.ini contains the basic data of the plugin - the same is with the addon
 
 ***
 *** Many Typesetter-plugins were written for Php5 and may not function with Php8, because php7-deprecations are errors in Php8. You can look at this Typesetter - [Plugin - Site](https://github.com/gtbu/online-Plugins) whether an updated version exists.
+
+The [inbuilt php-debugger](https://github.com/gtbu/Typesetter5.2/wiki/Debugging) can give detailed information.
