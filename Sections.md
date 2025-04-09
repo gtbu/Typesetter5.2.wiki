@@ -21,8 +21,6 @@ The parameters of the sections of the single page are stored parallel to the pag
 
 * In the CMS under content -> extra content (/Admin/extra) You can directly edit the code and the source - code of [Extra areas](https://github.com/gtbu/Typesetter5.2/wiki/Extra-Areas) - and PUBLISH !
 
-*** Many Typesetter-plugins were written for Php5 and may not function with Php8, because php7-deprecations are errors in Php8. You can look at this Typesetter - [Plugin - Site](https://github.com/gtbu/online-Plugins) whether an updated version exists.
-
 ***
 **Example - gallery ** 
 * The code of a **new added gallery** is stored in data/pages/.../draft.php as array value of $file_sections = array {}.
