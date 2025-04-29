@@ -1,4 +1,4 @@
-In Typesetter the addition of pure php like < ?php echo "..."; ? > has been disabled out of security reasons (: method rmPHP() in the common.php file.) 
+In Typesetter the addition of pure php like < ?php echo "..."; ? > has been disabled out of security reasons (: method rmPHP() in the files.php file.) 
 
 * Some other CMS's use # .... # (with evaluate) which is a security-risk. 
 
