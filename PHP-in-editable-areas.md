@@ -12,3 +12,5 @@ The question is whether it is [a good practice](https://softwareengineering.stac
 * The inbuilt Elfinder-filemanager allows only acess to the userfiles-directory and no php-files.
 
 * An old form discussion of [this theme](http://typesetter5.bplaced.net/PHP). 
+
+* For Javascript is the [AddScript-Plugin for Typesetter](https://github.com/gtbu/AddScriptPluginTypesetter)
