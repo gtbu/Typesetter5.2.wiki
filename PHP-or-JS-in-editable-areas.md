@@ -13,4 +13,4 @@ The question is whether it is [a good practice](https://softwareengineering.stac
 
 * An old form discussion of [this theme](http://typesetter5.bplaced.net/PHP). 
 
-* For Javascript is the [AddScript-Plugin for Typesetter](https://github.com/gtbu/AddScriptPluginTypesetter)
+* For Javascript is the [AddScript-Plugin for Typesetter](https://github.com/gtbu/AddScriptPluginTypesetter), which can be used to enter source code directly into the page
