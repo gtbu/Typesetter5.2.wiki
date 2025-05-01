@@ -104,3 +104,9 @@ or...pagespeed.com.....
         # RewriteCond %{REQUEST_METHOD} ^TRACE
         # RewriteRule .* - [F]
     }
+
+***
+* HTTP/3 - protocol
+
+While HTTP/2, which compresses the traffic, is used by 25% of the webservers, the more advanced HTTP/3 with QUIC is now supported by Nginx and also with the [Apache APISIX - Plugin](https://apisix.apache.org/docs/apisix/installation-guide/#installation-via-deb-repository)
+
