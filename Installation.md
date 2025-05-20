@@ -10,6 +10,8 @@ After extraction You can put a domain on the subdirectory and start the installa
 
 * A [Help-site for handling typesetter](http://www.derekswebdesign.com.au/Typesetter-CMS-FAQs)
 
+* A [Youtube Gpeasy-Demo](https://www.youtube.com/watch?v=04cNgR1EiFY&t=4s)
+
 ![Installation](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Cms/install.jpg)
 
 Installation on Nginx
