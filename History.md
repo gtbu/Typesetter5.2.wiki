@@ -22,7 +22,7 @@ At the top of the pages is a history-button and a button for the creation of add
 == Typesetter CMS ==
 
 In 2015, Jürgen Krausz from Grafik Krausz in Graz, Austria, took over the development of GPEASY CMS and renamed it Typesetter CMS. He extended it with:
-* embedded [Less compiler)[https://github.com/wikimedia/less.php)
+* embedded [Less compiler](https://github.com/wikimedia/less.php)
 * embedded [Scss-PHP-compiler](https://github.com/scssphp/scssphp)
 * [Bootstrap framework](https://github.com/twbs/bootstrap) as standard for the themes (beside normal css3).
 * [Elfinder 2 filemanager](https://studio-42.github.io/elFinder/#elf_l1_Lw)
