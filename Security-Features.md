@@ -1,6 +1,6 @@
 A CMS has always problems with Hackers who want to damage or overtake the cms.
 
-Therefore a firewall like modsecurity is always recommended. 
+Therefore a firewall like modsecurity and plugins like fail2ban are always recommended. 
 
 Typesettter has a 404-errorpage. The text is editable in the cms. 
 
