@@ -4,6 +4,9 @@ Use `global $page;` in your functions to access it.
 
 The $page object contains (almost) all data of the currently rendered page. You may read or modify them using the $page->_property_name_ syntax.
 
+Php-Example : $page->css_user[]	= '/data/_addoncode/'.$addonFolderName.'/static/style.css';
+***
+
 <table class="table table-bordered table-striped" style="max-width:150%">
 	<thead>
 		<tr>
