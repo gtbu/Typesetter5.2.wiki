@@ -25,13 +25,13 @@
 			<td>string</td>
 			<td>/include/common.php</td>
 			<td>Web address (URL) of Typesetter CMS.<br>
-			Defaults to 'https://www.typesettercms.com'</td>
+			Defaults to 'https://www.typesettercms.com' (now to github.com/gtbu)</td>
 		</tr>
 		<tr>
 			<td><em>CMS_READABLE_DOMAIN</em></td>
 			<td>string</td>
 			<td>/include/common.php</td>
-			<td>Defaults to 'TypesetterCMS.com'</td>
+			<td>Defaults to 'TypesetterCMS.com'(now to github.com/gtbu)</td>
 		</tr>
 		<tr>
 			<td><em>create_css_sourcemaps</em></td>
