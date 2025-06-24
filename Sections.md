@@ -9,7 +9,7 @@ B. **Sections** are a special type of [Extra-Areas](https://github.com/gtbu/Type
 *  In the top - line of the page is a tab 'sections', for which several  [Custom sections](https://github.com/gtbu/Typesetter5.2/wiki/Custom-Sections)  exist. They insert a gp_area - div, to which You can add a class with a klick at the slider-icon. 
 * In the source-code of a gallery-area is then <div class="GPAREA filetype-gallery gallery-size-lg gallery-theme-circle-grid editable_area" data-gp-section="1" **data-gp-area-id="2" id="ExtraEditArea2"** data-gp_label="Image Gallery".....
 
-* There is an additional example-addon [custom-sections](https://github.com/gtbu/CustomSections-23).
+* There is an additional example-addon [custom-sections](https://github.com/gtbu/CustomSections-23) for faster development.
 
 Such areas have then a wrapper-div with code like < div class="GPAREA filetype-wrapper_section gpRow editable_area" data-gp_label="Text &amp; Gallery" data-gp_color="#555" data-gp-attrs="{&quot;class&quot;:&quot;gpRow&quot;}" id="ExtraEditArea7" data-gp-section="1" >. Under options(Fa-Sliders - icon) are several classes choosable.
 
