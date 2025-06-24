@@ -11,7 +11,7 @@ Addon.ini contains all important information for the installation and execution 
 Addon_Name = 'My First Plugin'
 ;Addon_Unique_ID = 999
 Addon_Version = 1.0
-min_gpeasy_version = 5.1
+min_gpeasy_version = 5.1   // min cms - version
 php_version = 8.0    
 About = 'My first Typesetter Plugin.'
 
