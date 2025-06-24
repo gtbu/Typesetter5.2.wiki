@@ -6,7 +6,11 @@ Typesetter Cms has 3 types of plugins
 
 ** general plugins - as for additional fonts etc.
 
-The installation of plugins can be done from the Internet (at the moment not possible since Tyesettercms.com is down - but will come back from github) into directory :  /_data/addondata ) and manually with ftp (filezilla-portable) into the directory /Addons. (Winscp doesnt copy all types of files.)
+The installation of plugins can be done
+
+* from the Internet (at the moment not possible since Tyesettercms.com is down - but will come back from github) into directory :  /_data/addoncode ) 
+
+* manually with ftp (filezilla-portable) into the directory /Addons. (Winscp doesnt copy all types of files.)
 
 ![Available plugins](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Cms/available-plugins.jpg)
 
