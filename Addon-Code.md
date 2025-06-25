@@ -8,11 +8,11 @@ I you want to add a language to an addon - a hint :
 function Load_Language($lan = 'en', &$msg) {
     global $addonPathCode;
 
-    $langFile = $addonPathCode . '/language/lang_' . $lan . '.php';
+    $langFile = $addonPathCode . '/language/lang_' . $lan . '.php';  
     if (file_exists($langFile)) {
         include($langFile);
     } else {
-        include($addonPathCode . '/language/lang_en.php');
+        include($addonPathCode . '/language/lang_en.php');  // default
     }
 }
 
