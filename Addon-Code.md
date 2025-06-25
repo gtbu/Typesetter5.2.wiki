@@ -2,7 +2,7 @@ Experienced developers will find code-examples in the code of existing plugins.
 
 * A problem are the many languages :
 
-I you want to add a language to an addon - a hint :
+I you want to add a language to an addon - a hint : You can store Your own language-translations in the addon-dirctory:
 
 ````
 function Load_Language($lan = 'en', &$msg) {
@@ -21,4 +21,4 @@ $msg['visible'] = 'visible';
 $msg['hidden'] = 'hidden';
 $msg['save'] = 'save'; .......expandable....
 ````
-In the sourcecode it is used with :  $langmessage['save']
+In the sourcecode it is used with :  $langmessage['save'] 
