@@ -2,7 +2,7 @@ Experienced developers will find code-examples in the code of existing plugins.
 
 * A problem are the many languages :
 
-I you want to add a language to an addon - a hint : You can store Your own language-translations in the addon-dirctory:
+I you want to add a language to an addon - a hint : You can store Your own language-translations in the addon-directory:
 
 ````
 function Load_Language($lang = 'en', &$msg) {
