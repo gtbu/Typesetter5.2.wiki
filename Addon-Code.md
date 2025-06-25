@@ -5,10 +5,10 @@ Experienced developers will find code-examples in the code of existing plugins.
 I you want to add a language to an addon - a hint : You can store Your own language-translations in the addon-dirctory:
 
 ````
-function Load_Language($lan = 'en', &$msg) {
+function Load_Language($lang = 'en', &$msg) {
     global $addonPathCode;
 
-    $langFile = $addonPathCode . '/language/lang_' . $lan . '.php';  
+    $langFile = $addonPathCode . '/language/lang_' . $lang . '.php';  
     if (file_exists($langFile)) {
         include($langFile);
     } else {
@@ -21,4 +21,8 @@ $msg['visible'] = 'visible';
 $msg['hidden'] = 'hidden';
 $msg['save'] = 'save'; .......expandable....
 ````
-In the sourcecode it is used with :  $langmessage['save'] 
+In the sourcecode it is used with : 
+
+ Load_Language($lang,$msg);   ... and ..... $langmessage['save'] 
+
+***
