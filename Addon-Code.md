@@ -23,6 +23,6 @@ $msg['save'] = 'save'; .......expandable....
 ````
 In the sourcecode it is used with : 
 
- Load_Language($lang,$msg);   ... and ..... $langmessage['save'] 
+ Load_Language($lang,$msg);   ... and ..... echo $msg['save'];
 
 ***
