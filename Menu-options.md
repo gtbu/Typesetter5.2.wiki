@@ -1,3 +1,28 @@
+1b : Grundlagen aus dem CMS  (output.php und menu.php)
+
+* Funktions of menu.php :
+````
+    func GetFullMenu
+     
+    func GetExpandLastMenu
+     
+    func GetMenu
+     
+    func GetSubMenu
+     
+    func GetTopTwoMenu
+     
+    func GetBottomTwoMenu
+     
+    func GetSecondSubMenu
+     
+    func GetThirdSubMenu
+     
+    funcGetExpandMenu
+     
+    func GetMenuArray
+````
+
 By default, menus are output with basic html similar to the following:
 < ul class="menu_top"><br>
   < li class="li_0 li_title_a"><br>
