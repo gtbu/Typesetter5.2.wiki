@@ -10,6 +10,7 @@ The user should always control during login, whether at the loginpage domain.com
 
 * A free [SSL-Checker](https://www.sslshopper.com/ssl-checker.html)
 
+* A [DMARC check tool](https://mxtoolbox.com/dmarc.aspx)
 ***
 Some users may get a message that a certificate is unsafe (fopen(): Peer certificate CN=`tp531test.abc' did not match expected CN=`www.tp531test.abc.page' in: /var/www/vhosts/abc/tp531test/tp531test/include/tool/RemoteGet.php on line: 191 ). 
 
