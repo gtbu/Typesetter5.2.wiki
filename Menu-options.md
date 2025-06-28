@@ -1,4 +1,4 @@
-1b : Grundlagen aus dem CMS  (output.php und menu.php)
+1b : Grundlagen aus dem CMS  ([output-php - parameters](https://github.com/gtbu/Typesetter5.2/wiki/Output-Functions) und menu.php)
 
 * Funktions of menu.php :
 ````
