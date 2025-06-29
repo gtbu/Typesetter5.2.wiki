@@ -11,6 +11,9 @@ The user should always control during login, whether at the loginpage domain.com
 * A free [SSL-Checker](https://www.sslshopper.com/ssl-checker.html)
 
 * A [DMARC check tool](https://mxtoolbox.com/dmarc.aspx)
+
+* [Email](https://github.com/gtbu/Typesetter-5.3-p8/wiki/Php%E2%80%90Mailer#dkim--safety-for-pishing) security [DKIM](https://en.wikipedia.org/wiki/DomainKeys_Identified_Mail) 
+ 
 ***
 Some users may get a message that a certificate is unsafe (fopen(): Peer certificate CN=`tp531test.abc' did not match expected CN=`www.tp531test.abc.page' in: /var/www/vhosts/abc/tp531test/tp531test/include/tool/RemoteGet.php on line: 191 ). 
 
