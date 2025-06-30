@@ -36,7 +36,7 @@ if ($zip->open($zipFile) === TRUE) {
 ?>
 --------------------------------------------------------------------------
 
-# .htaccess file in the protected instmp - directory - after  installation - berrer remove the whole directory or script
+# .htaccess file in the protected instmp - directory - after  installation - better remove the whole directory or script !
 
 <FilesMatch "\.(php|json|txt|cfg)$">
     Require all denied
