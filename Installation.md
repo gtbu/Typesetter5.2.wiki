@@ -4,6 +4,8 @@ The easiest way ist to extract the downloaded zip ( i.e. [Master](https://github
 
 Other ways as copying the zip into a installation-directory and extraction with "unzip and parameters" at ssh commandline can sometimes lead to a corrupted extraction (gunzip -r /foo/bar). Some ftp-clients may evtl. omit certain file-types and may have problems with deep directory structures.
 
+* Here is a [example - installation - script](Installation-Script)
+
 After extraction You can put a domain on the subdirectory and start the installation.
 
 * Under Xampp You should activate intl and zip and GD in the php.ini
