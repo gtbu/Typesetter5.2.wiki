@@ -1,7 +1,7 @@
 Transferring individual files via FTP is time-consuming and somewhat cumbersome. It's easier to create a "tmpdir" directory in the domain root and copy the entire CMS zip file into it. 
 Running the installation from this directory using example.com/tmpdir/inst.php is easier:
 
-Here's a sample script  :
+Here's a sample script, which remames the zip-file after extraction  :
 ```
 <?php
 // instmp/inst.php 
