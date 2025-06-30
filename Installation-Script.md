@@ -4,13 +4,13 @@ Running the installation from this directory using example.com/tmpdir/inst.php i
 Here's a sample script, which remames the zip-file after extraction  :
 ```
 <?php
-// instmp/inst.php 
+// instmp/inst.php  and master.zip
 
-$zipFile = __DIR__ . '/core.zip';
+$zipFile = __DIR__ . '/master.zip';
 $rootDir = dirname(__DIR__) . DIRECTORY_SEPARATOR;
 
 if (!file_exists($zipFile)) {
-    die("Error: core.zip not found in " . __DIR__);
+    die("Error: master.zip not found in " . __DIR__);
 }
 
 $zip = new ZipArchive();
@@ -19,7 +19,7 @@ if ($zip->open($zipFile) === TRUE) {
         // Generate a random 25-character string for the new filename
         $random = bin2hex(random_bytes(13)); // produces 26 chars (from 13 bytes), but close enough; 
         $random = substr($random, 0, 25); // trim to 25 chars if needed
-        $newName = __DIR__ . '/core-' . $random . '.zip';
+        $newName = __DIR__ . '/master-' . $random . '.zip';
         if (rename($zipFile, $newName)) {
             echo "Unzip and rename successful!<br>";
             echo "core.zip now renamed to: " . basename($newName) . "<br>";
