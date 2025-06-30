@@ -17,7 +17,7 @@ $zip = new ZipArchive();
 if ($zip->open($zipFile) === TRUE) {
     if ($zip->extractTo($rootDir)) {
         // Generate a random 25-character string for the new filename
-        $random = bin2hex(random_bytes(13)); // produces 26 chars (from 13 bytes), but close enough; adjust as needed
+        $random = bin2hex(random_bytes(13)); // produces 26 chars (from 13 bytes), but close enough; 
         $random = substr($random, 0, 25); // trim to 25 chars if needed
         $newName = __DIR__ . '/core-' . $random . '.zip';
         if (rename($zipFile, $newName)) {
