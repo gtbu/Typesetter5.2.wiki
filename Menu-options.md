@@ -27,34 +27,34 @@
 By default, menus are output with basic html similar to the following:
 
 ````
-<ul class="menu_top"><br>
-  <li class="li_0 li_title_a"><br>
-    <a title="Title" href="/">Title</a><br>
-  </li><br>
-  <li class="li_1 li_title_b"><br>
-    <a title="Title2" href="/">Title2</a><br>
-  </li><br>
+<ul class="menu_top">
+  <li class="li_0 li_title_a">
+    <a title="Title" href="/">Title</a>
+  </li>
+  <li class="li_1 li_title_b">
+    <a title="Title2" href="/">Title2</a>
+  </li>
 </ul>
+````
+* menu_top : You can change the class used for the topmost <ul> in your template.php file using the $GP_MENU_CLASS global variable:
 
 ````
-* menu_top : You can change the class used for the topmost <ul> in your template.php filem using the $GP_MENU_CLASS global variable:
+<div id="menuwrap">
+<?php
+$GP_MENU_CLASS = 'my_class';
+gpOutput::Get('TopTwoMenu');
+?>
+</div>
+````
+
+* The menus will always follow a hierarchical <ul>... <li>... structure, but you can customize the format of the html within each <li>...</li>. For example, if you want a <span> element within each <a> element you could do the following:
 
 ````
 <div id="menuwrap"><br>
-<?php<br>
-$GP_MENU_CLASS = 'my_class';<br>
-gpOutput::Get('TopTwoMenu');<br>
-?><br>
-</div><br>
-````
-
-The menus will always follow a hierarchical <ul>... <li>... structure, but you can customize the format the html within each < li>...< /li>. For example, if you want a <span> element within each <a> element you could do the following:
-````
-<div id="menuwrap"><br>
-<?php<br>
+<?php 
 $GP_MENU_LINKS = '<a href="{$href_text}" {$attr}><span class="sub-t">{$label}< /span>< /a>';
-gpOutput::Get('TopTwoMenu');<br>
-?><br>
+gpOutput::Get('TopTwoMenu');
+?>
 </div>
 ````
 == Menu options ==
@@ -85,7 +85,6 @@ $GP_MENU_CLASSES = array(
 		'li_title'		=> '',
 					);
 gpOutput::Get('CustomMenu','1,2,0,0');
-
 ````
 
 *** In the pagemanager-menu You can add several classes to LI and ul (menupoint)
