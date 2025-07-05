@@ -2,9 +2,10 @@
 
 == History ==
 
-Typesetter CMS started as ''Gpeasy CMS'', a free and open-source content management system (CMS) for PHP 5 under GPL V2 - license. 
+Typesetter CMS started 2008 as ''Gpeasy CMS'', a free and open-source content management system (CMS) for PHP 4 under GPL V2 - license. 
 
-**Gpeasy **was developed by [Joshua Schmid](https://github.com/oyejorge) who opened a forum on gpeasy.com in 2010. <br>
+**Gpeasy **was developed by [Joshua Schmid](https://github.com/oyejorge) who opened a forum on gpeasy.com in 2010. 
+
 The distribution was at first hosted on [SourceForge](https://sourceforge.net/projects/gpeasy/).
 Since 2013 it was also hosted on GitHub with [version 4.3](https://github.com/Typesetter/Typesetter/releases/tag/v4.3b1)
 
@@ -12,7 +13,7 @@ Gpeasy is characterized by its quick setup without much configuration and its us
 
 It contains within the jquery-UI-based dashboard a simple multilanguage - multi-user content management with detailed rights assignment. 
 
-Gpeasy creates a separate php-file for each page. This makes page access fast without file caching. <br>
+As a flat-file-Cms Gpeasy creates a separate php-file for each page. This makes page access fast without file caching. <br>
 The built-in pagemanager shows the page tree visually and makes the creation of new pages particularly easy. It allows to move the pages with the mouse. The individual leaves of the tree can be provided with meta information and since 2018 with classes.
 
 A special feature is that several menus can be created and several menu variants can be selected, which can be positioned at different positions in the theme. In addition, Gpeasy has the [CKEditor 4](https://github.com/gtbu/Ckeditor-4-Typesetter) with WYSIWYG mode directly in the page. 
@@ -25,7 +26,7 @@ In 2015, Jürgen Krausz from Grafik Krausz in Graz, Austria, took over the devel
 * embedded [Less compiler](https://github.com/wikimedia/less.php)
 * embedded [Scss-PHP-compiler](https://github.com/scssphp/scssphp)
 * [Bootstrap framework](https://github.com/twbs/bootstrap) as standard for the themes (beside normal css3).
-* [Elfinder 2 filemanager](https://studio-42.github.io/elFinder/#elf_l1_Lw)
+* [Elfinder 2 filemanager](https://studio-42.github.io/elFinder/#elf_l1_Lw) - later since 5.2
 * Improved registration for plugins and themes
 * Encrypted Login
 At that time, the development was hosted on GitHub and Joshua Schmid closed gpeasy.com and opened the website typesettercms.com with a forum and plugins and themes to download and publish.
@@ -41,7 +42,7 @@ It supports now
 * jQuery UI 14.1 and jQuery 3.6.3
 * Bootstrap - Framework 3.4 – 5.3
 * Scssphp 1.12
-* Lessphp 4.4 (2.53)
+* Lessphp 3.13 (before 2.53)
 * [[CKEditor]] 4.22 (with easy plugin-addition and skin-switching)
 * a Sil-Fonts - Repo
 * Elfinder 2.1 filemanager
