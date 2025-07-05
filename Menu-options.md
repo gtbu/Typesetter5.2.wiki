@@ -47,7 +47,8 @@ gpOutput::Get('TopTwoMenu');
 </div>
 ````
 
-* The menus will always follow a hierarchical <ul>... <li>... structure, but you can customize the format of the html within each <li>...</li>. For example, if you want a <span> element within each <a> element you could do the following:
+* The menus follow a hierarchical  ul... li structure, but you can customize the format of the html within each li.../li. 
+For example, if you want a 'span' element within each <a> element you could do the following:
 
 ````
 <div id="menuwrap"><br>
