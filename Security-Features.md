@@ -23,7 +23,8 @@ Some users may get a message that a certificate is unsafe (fopen(): Peer certifi
 
 ***
 == Cacert ==
-I You get errors with unsafe certification then evtl. a local [cacert.pem](https://curl.se/docs/caextract.html) can help, which has to be renewed periodically.
+
+If You get errors of unsafe certification then evtl. a local [cacert.pem](https://curl.se/docs/caextract.html) can help, which has to be renewed periodically.
 Some providers allow a userspecific php.ini in /cert.
 ````
 curl.cainfo = /cert/cacert.pem
