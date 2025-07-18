@@ -25,8 +25,50 @@ Some users may get a message that a certificate is unsafe (fopen(): Peer certifi
 == Cacert ==
 
 If You get errors of unsafe certification then evtl. a local [cacert.pem](https://curl.se/docs/caextract.html) can help, which has to be renewed periodically.
-Some providers allow a userspecific php.ini in /cert.
+1. Some providers allow a userspecific php.ini in /cert.
 ````
 curl.cainfo = /cert/cacert.pem
 openssl.cafile = /cert/cacert.pem
 ````
+Key Details:
+
+    curl.cainfo: Ensures cURL functions use the specified CA bundle.
+
+    openssl.cafile: Configures OpenSSL (used by PHP's streams, HTTPS, and SSL/TLS contexts).
+
+    Use absolute paths (/cert/cacert.pem) for reliability.
+
+2. Verify File Permissions
+
+Ensure the web server user (e.g., www-data) has read access to the certificate:
+
+bash
+sudo chmod 644 /cert/cacert.pem
+
+3. Restart PHP/PHP-FPM
+
+Apply the changes:
+
+bash
+* For PHP-FPM (common with NGINX/Apache):
+sudo systemctl restart php-fpm.service
+
+* For Apache with mod_php:
+sudo systemctl restart apache2
+
+4. Verify Configuration
+
+Create a test.php file in your CMS root with:
+````
+php
+<?php
+phpinfo();
+````
+Access it via browser and search for curl.cainfo and openssl.cafile to confirm the paths.
+Optional: Environment-Specific Notes
+
+    If using Docker/Containers, ensure /cert is mounted correctly.
+
+    For shared hosting, place cacert.pem in your home directory and adjust the path (e.g., /home/username/cert/cacert.pem).
+
+This setup ensures PHP uses your custom CA bundle for secure HTTPS requests.
