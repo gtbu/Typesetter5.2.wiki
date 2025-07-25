@@ -1,4 +1,4 @@
-Welcome to the Typesetter5.2 wiki!
+Welcome to the Typesetter 5.2 wiki!
 
 As typesettercms.com is down, here the old and updated documentation.
 
