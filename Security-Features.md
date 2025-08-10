@@ -77,9 +77,18 @@ This setup ensures PHP uses your custom CA bundle for secure HTTPS requests.
 
 ## CSP ##
 *Apache (.htaccess)
-
-Header set Content-Security-Policy "frame-src 'self' https://archive.org https://*.google.com; script-src 'self' https://archive.org https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://*.google.com; connect-src 'self' https://archive.org *.archive.org https://*.google.com"
+````
+Header set Content-Security-Policy "default-src 'self'; frame-src 'self' https://archive.org https://*.google.com; script-src 'self' 'unsafe-inline' https://archive.org https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://*.google.com; style-src 'self' 'unsafe-inline'; connect-src 'self' https://archive.org *.archive.org https://*.google.com; img-src 'self' data:; font-src 'self' data:;"
+````
 
 * Nginx (/etc/nginx/sites-available/your-domain.conf)
 
-add_header Content-Security-Policy "frame-src 'self' https://archive.org https://*.google.com; script-src 'self' https://archive.org https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://*.google.com; connect-src 'self' https://archive.org *.archive.org https://*.google.com;" always;
+````
+   # Add your Content-Security-Policy header here
+    add_header Content-Security-Policy "default-src 'self'; frame-src 'self' https://archive.org https://*.google.com; script-src 'self' 'unsafe-inline' https://archive.org https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://*.google.com; style-src 'self' 'unsafe-inline'; connect-src 'self' https://archive.org *.archive.org https://*.google.com; img-src 'self' data:; font-src 'self' data:;" always;
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+
+````
