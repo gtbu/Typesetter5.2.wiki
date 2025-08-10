@@ -1,7 +1,8 @@
 A CMS has always problems with Hackers who want to damage or overtake the cms.
 
-Therefore a firewall like modsecurity and plugins like fail2ban are always recommended. 
-A local WAF like [Safeline](https://github.com/gtbu/SafeLine25) or [shieldon](https://github.com/terrylinooo/shieldon) watches the traffic.
+Therefore  plugins like fail2ban are always recommended. 
+
+A local WAF like [modsecurity](https://github.com/owasp-modsecurity/ModSecurity) and [Safeline](https://github.com/gtbu/SafeLine25) or [shieldon](https://github.com/terrylinooo/shieldon) watches and protects the traffic.
 
 Typesettter has a 404-errorpage. The text is editable in the cms. 
 
