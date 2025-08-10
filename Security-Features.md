@@ -72,3 +72,12 @@ Optional: Environment-Specific Notes
     For shared hosting, place cacert.pem in your home directory and adjust the path (e.g., /home/username/cert/cacert.pem).
 
 This setup ensures PHP uses your custom CA bundle for secure HTTPS requests.
+
+## CSP ##
+*Apache (.htaccess)
+
+Header set Content-Security-Policy "frame-src 'self' https://archive.org https://*.google.com; script-src 'self' https://archive.org https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://*.google.com; connect-src 'self' https://archive.org *.archive.org https://*.google.com"
+
+* Nginx (/etc/nginx/sites-available/your-domain.conf)
+
+add_header Content-Security-Policy "frame-src 'self' https://archive.org https://*.google.com; script-src 'self' https://archive.org https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://*.google.com; connect-src 'self' https://archive.org *.archive.org https://*.google.com;" always;
