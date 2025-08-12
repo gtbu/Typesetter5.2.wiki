@@ -1,6 +1,6 @@
 Typesetter creates the .htaccess for Apache-Webserver automatic.
 
-* Nginx - configuration ( see also [winginx](https://www.winginx.com/en/htaccess) - online converter )
+* Nginx - configuration ( see also [winginx](https://www.winginx.com/en/htaccess) - online converter ) - but NOT for CSP-conversion
 
  Here an example of a htaccess-nginx-conversion. Place this logic inside your main server block, typically located in a file like /etc/nginx/sites-available/your-domain.conf.
 ````     
