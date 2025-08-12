@@ -24,7 +24,7 @@ Some users may get a message that a certificate is unsafe (fopen(): Peer certifi
  2.   The SSL Certificate must be valid: Even with allow_url_fopen enabled, PHP will still perform a security check on the SSL certificate. If the certificate name doesn't match the requested URL (your original CN did not match error), the connection will be blocked. (Include www)
 
 ***
-## == Cacert == ##
+##  Cacert  ##
 
 If You get errors of unsafe certification then evtl. a local [cacert.pem](https://curl.se/docs/caextract.html) can help, which has to be renewed periodically.
 1. Some providers allow a userspecific php.ini in /cert.
@@ -92,3 +92,8 @@ Header set Content-Security-Policy "default-src 'self'; frame-src 'self' https:/
     }
 
 ````
+* [nitinfotech ](https://www.nitinfotech.com/implementing-content-security-policy-csp/)
+
+* [htaccessbook](https://htaccessbook.com/important-security-headers/)
+
+* [content-security-policy](https://content-security-policy.com/)
