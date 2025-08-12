@@ -93,6 +93,26 @@ add_header Content-Security-Policy "default-src 'self'; frame-src 'self' https:/
     }
 
 ````
+The scheme is 
+````
+server {
+    listen 80;
+    server_name your-domain.com www.your-domain.com;
+
+    # ... other server settings ...
+
+    # THIS IS THE CORRECT LINE YOU NEED TO ADD
+    add_header Content-Security-Policy "default-src 'self'; frame-src 'self' https://archive.org https://*.google.com; script-src 'self' 'unsafe-inline' https://archive.org https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://*.google.com https://assets.github.com; style-src 'self' 'unsafe-inline' https://assets.github.com; connect-src 'self' https://archive.org *.archive.org https://*.google.com https://api.github.com; img-src 'self' data: avatars.githubusercontent.com camo.githubusercontent.com; font-src 'self' data: https://assets.github.com;" always;
+
+    location / {
+        # This is where your website's files are located
+        root /var/www/html;
+        index index.html index.htm;
+    }
+
+    # ... other settings like SSL if you have them ...
+}
+````
 * [nitinfotech ](https://www.nitinfotech.com/implementing-content-security-policy-csp/)
 
 * [htaccessbook](https://htaccessbook.com/important-security-headers/)
