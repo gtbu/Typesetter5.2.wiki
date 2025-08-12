@@ -141,6 +141,6 @@ sudo nginx -t
 * If the test is successful, reload Nginx
 sudo systemctl reload nginx
 
-##  CSP -Links ###
-[Csp](https://github.com/gtbu/Typesetter5.2/wiki/Security-Features)
+##  CSP - Security ###
+[Security Features](https://github.com/gtbu/Typesetter5.2/wiki/Security-Features)
     
