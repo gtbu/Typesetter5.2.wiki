@@ -16,6 +16,8 @@ The user should always control during login, whether at the loginpage domain.com
 
 * A [DMARC check tool](https://mxtoolbox.com/dmarc.aspx)
 
+* [CSP Check](https://securityheaders.com/) 
+
 * [Email](https://github.com/gtbu/Typesetter-5.3-p8/wiki/Php%E2%80%90Mailer#dkim--safety-for-pishing) security [DKIM](https://en.wikipedia.org/wiki/DomainKeys_Identified_Mail) 
 
 * [Browser CSP Test](https://content-security-policy.com/browser-test/) 
