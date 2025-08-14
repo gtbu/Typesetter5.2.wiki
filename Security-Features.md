@@ -1,6 +1,8 @@
-A CMS has always problems with Hackers who want to damage or overtake the cms.
+A CMS has always problems with Hackers who want to damage or overtake the cms. 
 
-Therefore  plugins like fail2ban are always recommended. 
+CSP - rules and HSTS protect against XSS together with a WAF.
+
+Plugins like fail2ban are always recommended. 
 
 A local WAF like [modsecurity](https://github.com/owasp-modsecurity/ModSecurity) and [Safeline](https://github.com/gtbu/SafeLine25) or [shieldon](https://github.com/terrylinooo/shieldon) watches and protects the traffic.
 
