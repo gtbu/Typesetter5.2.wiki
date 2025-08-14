@@ -2,7 +2,7 @@ Typesetter creates the .htaccess for Apache-Webserver automatic.
 
 * Nginx - configuration ( see also [winginx](https://www.winginx.com/en/htaccess) - online converter ) - but NOT for [CSP-conversion](https://github.com/gtbu/Typesetter5.2/wiki/Security-Features#csp)
 
- Here an example of a htaccess-nginx-conversion. Place this logic inside your main server block, typically located in a file like /etc/nginx/sites-available/your-domain.conf. The main configuration is usually found within /etc/nginx/nginx.conf file and its include files for site-specific directives, e.g. /etc/nginx/sites/example.com.conf.
+* Here an example of a htaccess-nginx-conversion. Place this logic inside your main server block, typically located in a file like /etc/nginx/sites-available/your-domain.conf. The main configuration is usually found within /etc/nginx/nginx.conf file and its include files for site-specific directives, e.g. /etc/nginx/sites/example.com.conf. (You need sudo root - rights  for that.)
 ````     
 server {
     listen 80;
