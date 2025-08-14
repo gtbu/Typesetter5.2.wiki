@@ -18,6 +18,18 @@ The user should always control during login, whether at the loginpage domain.com
 
 * [CSP Check](https://securityheaders.com/) 
 
+* [Check HTTP Strict Transport Security/HSTS](https://hstspreload.org/?referrer=wordpress.com)
+
+* [Check HSTS test website](https://gf.dev/hsts-test)
+
+* [Check WebPageTest](https://www.webpagetest.org)
+
+* [Check CSP test website](https://csper.io/evaluator) - csper.io/evaluator
+
+* [Check CSP Evaluator](https://csp-evaluator.withgoogle.com) - csp-evaluator with google.com
+
+* [CSP Content Security Policy Generator](https://addons.mozilla.org/en-US/firefox/addon/content-security-policy-gen) - addons.mozilla.org
+
 * [Email](https://github.com/gtbu/Typesetter-5.3-p8/wiki/Php%E2%80%90Mailer#dkim--safety-for-pishing) security [DKIM](https://en.wikipedia.org/wiki/DomainKeys_Identified_Mail) 
 
 * [Browser CSP Test](https://content-security-policy.com/browser-test/) 
