@@ -129,3 +129,6 @@ server {
 * [htaccessbook](https://htaccessbook.com/important-security-headers/)
 
 * [content-security-policy](https://content-security-policy.com/)
+
+* [Mozilla CSP Guides](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP)
+
