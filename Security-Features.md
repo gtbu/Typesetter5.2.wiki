@@ -1,6 +1,6 @@
 A CMS has always problems with Hackers who want to damage or overtake the cms. 
 
-CSP - rules and HSTS protect against XSS together with a WAF.
+[[CSP - rules]](https://github.com/gtbu/Typesetter5.2/wiki/Security-Features#csp) and HSTS protect against XSS together with a WAF.
 
 Plugins like fail2ban are always recommended. 
 
