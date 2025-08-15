@@ -104,7 +104,27 @@ header('Strict-Transport-Security: max-age=31536000; includeSubDomains; preload'
 ````
 
 ## CSP ##
-*Apache (.htaccess)
+
+A Content Security Policy is a security feature that helps prevent cross-site scripting (XSS) attacks.
+
+There are several implementation methods
+
+1. Entry into page-header as a Meta  like
+````
+<meta http-equiv="Content-Security-Policy" content="
+   default-src 'self';
+   img-src 'self' data: cdn.jsdelivr.net unsplash.com *.wikimedia.org;
+   font-src 'self' fonts.googleapis.com fonts.gstatic.com;
+   script-src 'self' 'unsafe-inline' cdnjs.cloudflare.com;
+   style-src 'self' 'unsafe-inline' fonts.googleapis.com;
+">
+This blocks 95 % of XSS attacs
+````
+2. A php security header library : Sensitive for php-overloading during attacks (so that the php - code is not executed )
+
+3. Entry into htaccess or Nginx-confg : Safe - but for Nginx You need sudo-rights
+
+* Apache (.htaccess)
 ````
 Header set Content-Security-Policy "default-src 'self'; frame-src 'self' https://archive.org https://*.google.com https://www.youtube.com https://www.youtube-nocookie.com; script-src 'self' 'unsafe-inline' https://archive.org https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://*.google.com https://assets.github.com; style-src 'self' 'unsafe-inline' https://assets.github.com; connect-src 'self' https://archive.org *.archive.org https://*.google.com https://api.github.com; img-src 'self' data: avatars.githubusercontent.com camo.githubusercontent.com https://upload.wikimedia.org *.ytimg.com; font-src 'self' data: https://assets.github.com;"
 ````
