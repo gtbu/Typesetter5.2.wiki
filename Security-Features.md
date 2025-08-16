@@ -94,6 +94,11 @@ Optional: Environment-Specific Notes
 This setup ensures PHP uses your custom CA bundle for secure HTTPS requests.
 
 ## HSTS ##
+*   Browsing history leaks: If a user clicks on an HTTP link to a site, an on-path network observer can see that URL. If the site has an HSTS policy that is enforced, the browser upgrades that URL to HTTPS and the path is not visible to the network observer.
+*    Protocol downgrades: If a site redirects from HTTP to HTTPS, an on-path network attacker can intercept and re-write the redirect to keep the browser using plaintext HTTP.
+*    Cookie hijacking: On HTTP requests, an on-path network attacker can see and modify cookies. Even if the site redirects to HTTPS, the on-path attacker can inject cookies into the redirect response.
+
+
 ```
 htaccess :  
 
@@ -103,6 +108,8 @@ php :
 
 header('Strict-Transport-Security: max-age=31536000; includeSubDomains; preload');
 ````
+* [Hstspreload](https://hstspreload.org/)
+
 
 ## CSP ##
 
