@@ -1,7 +1,7 @@
 A CMS has always problems with Hackers who want to damage or overtake the cms. Typesettercms uses php htmlspecialcharacters and a nonce.  The login is optionally encrypted and after repeated incorrect password the login is blocked for 15 minutes.
 <br>However, unreliable users may try lo load external code and against some XSS methods only a WAF with filters helps.
 
-[CSP - rules](https://github.com/gtbu/Typesetter5.2/wiki/Security-Features#csp) and HSTS protect against XSS together with a WAF.
+[CSP - rules](https://github.com/gtbu/Typesetter5.2/wiki/Security-Features#csp) and [HSTS](https://github.com/gtbu/Typesetter5.2/wiki/Security-Features#hsts) protect against XSS together with a WAF.
 
 Plugins like fail2ban are always recommended. 
 
