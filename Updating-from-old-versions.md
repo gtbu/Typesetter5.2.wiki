@@ -11,7 +11,7 @@ Typesettercms has no core-update-function : A **core-updater-addon** is in prepa
 
 **C**. Rename the **/include-directory** (the core-directory) to include.old and copy the 5.2-include directory parallel
 
-**Problems** : Some templates and plugins of 5.x and some manually installed ckeditor-plugins may be so old and outdated that they do not function or that the new CMS will hang (written for php4 or old JS : otherwise i would develop a core-update-plugin for /include)
+**Problems** : Some templates and plugins of 5.x and some manually installed ckeditor-plugins may be so old and outdated (deprecated php-code and incompatible code - also js) that they do not function or that the new CMS will hang (written for php4 or old JS : otherwise i would develop a core-update-plugin for /include)
 
 *** _After successful core-update You should update the /addons- and /themes - directories --- BUT Do NOT overwrite the /data - directory !!! (or themes or templates which You modified). Some themes may evtl. need a new registration.
 
