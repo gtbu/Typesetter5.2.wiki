@@ -3,7 +3,7 @@ Typesetter CMS has no core-update-function : A **core-updater-addon** is in prep
 # If You want to update from 5.x to my TP 5.2** (only php7.3 and 7.4) #
 
 ** If You have a very old 5.0 or 5.1 - version, You should first exchange the include directory with the include-directory of my [archived 5.1-CE-Version](https://github.com/gtbu/Typesetter5.1.1-CE) and test if there are any problems (very old plugins which make the CMS hang etc.). <br>
-**A problem may be** that very old versions still use md5 and sha1 and evtl. choosable sha512 in password-algoritms. Typesetter has changed to sha512 and paasword_hash (choosable). Users will evtl. have to renew the password online and should then choose sha512.
+**A problem may be** that very old versions still use md5 and sha1 and evtl. choosable sha512 in password-algorithms. Typesetter has changed to sha512 and password_hash (choosable). Users will evtl. have to renew the password online and should then choose sha512.
 
 **A **. _First make a backup under tools_ and install [Filezilla Portable](https://www.heise.de/download/product/filezilla-portable-48887) at Your PC. (it doesnt omit some filetypes or deep directory structures and stabilizes the connection) 
 
