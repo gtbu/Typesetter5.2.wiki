@@ -13,7 +13,8 @@ Typesettercms has no core-update-function : A **core-updater-addon** is in prepa
 
 **Problems** : Some templates and plugins of 5.x and some manually installed ckeditor-plugins may be so old and outdated that they do not function or that the new CMS will hang (written for php4 or old JS : otherwise i would develop a core-update-plugin for /include)
 
-*** _After successful core-update You should update the /addons- and /themes - directories --- BUT Do NOT overwrite the /data - directory !!! (or themes or templates which You modified).
+*** _After successful core-update You should update the /addons- and /themes - directories --- BUT Do NOT overwrite the /data - directory !!! (or themes or templates which You modified). Some themes may evtl. need a new registration.
+
 * Plugins from web-installation are under data/_addoncode ; such themes are under data/_themes. Since Typesettercms.com is down, such installations from web are not possible(in planning).
 
 *** If You still use php 5.6 or 7.2 then You should do all this with the github.com/Typesetter - master.
