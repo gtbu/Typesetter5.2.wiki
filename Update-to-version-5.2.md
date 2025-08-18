@@ -1,14 +1,15 @@
 Typesetter CMS has no core-update-function : A **core-updater-addon** is in preparation ( and a [repo with the cores](https://github.com/gtbu/Core5) and the core - addon)
 
-== If You want to update from 5.x to my TP 5.2** (only php7.3 and 7.4) ==
+# If You want to update from 5.x to my TP 5.2** (only php7.3 and 7.4) #
 
-** If You have a very old 5.0 or 5.1 - version, You should exchange the include directory with the include-directory of my [archived 5.1-CE-Version](https://github.com/gtbu/Typesetter5.1.1-CE) and test if there are any problems.
+** If You have a very old 5.0 or 5.1 - version, You should exchange the include directory with the include-directory of my [archived 5.1-CE-Version](https://github.com/gtbu/Typesetter5.1.1-CE) and test if there are any problems. <bnr>
+**A problem may be** that very old versions still use md5 and sha1 and evtl. choosable sha512 in password-algoritms. Typesetter has changed to sha512 and paasword_hash (choosable). Users will evtl. have to renew the password online and should then choose sha512.
 
-A . _First make a backup under tools_ and install [Filezilla Portable](https://portableapps.com/apps/internet/filezilla_portable) at Your PC. (it doesnt omit some filetypes or deep directory structures and stabilizes the connection) 
+**A **. _First make a backup under tools_ and install [Filezilla Portable](https://portableapps.com/apps/internet/filezilla_portable) at Your PC. (it doesnt omit some filetypes or deep directory structures and stabilizes the connection) 
 
-B. Rename the gpconfig.php (in the root) to gpconfig.old and copy the new [gpconfig.php](gpconfig) there (ftp)
+**B**. Rename the gpconfig.php (in the root) to gpconfig.old and copy the new [gpconfig.php](gpconfig) there (ftp)
 
-C. Rename the **/include-directory** (the core-directory) to include.old and copy the 5.2-include directory parallel
+**C**. Rename the **/include-directory** (the core-directory) to include.old and copy the 5.2-include directory parallel
 
 Problems : Some templates and plugins of 5.x and some manually installed ckeditor-plugins may be so old and outdated that they do not function or that the new CMS will hang (written for php4 or old JS : otherwise i would develop a core-update-plugin for /include)
 
@@ -22,7 +23,7 @@ Problems : Some templates and plugins of 5.x and some manually installed ckedito
 
 ***
 
-P.S. If Your existing installation has _no bugs and no  very outdated plugins_ from Web-installation (instead manually under /addons) :
+P.S. If Your existing installation has no bugs and no very outdated plugins_ from Web-installation (instead manually under /addons) :
 1. Make a backup under tools (export)
 2. Extract the backup into a harddisk - directory
 3. Now make a completely new installation in the web.
