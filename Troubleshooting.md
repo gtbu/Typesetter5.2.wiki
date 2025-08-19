@@ -1,6 +1,6 @@
 An installation can fail for several reasons.
 1. Incorrect file transfer: Many FTP clients have problems with certain files (i propose Filezilla-Portable).
-2. Unzipping with Unix Unzip often has problems with the deep file structures of the include directory and with certain file types. The directories should have a size of 777 and the files 644.
+2. Unzipping with Unix Unzip often has problems with the deep file structures of the include directory and with certain file types. The directories should have a right of 755 and the files 644.
 3. Some low-cost providers only allow a limited number of accounts (possibly only for specific installations - e.g., a maximum of 250,000 files and directories).
 4. A firewall with very strict OWASP rules can lead to malfunctions (also, for example, with Mediwiki).
 5. A JavaScript blocker in the browser will at least limit the Check Editor's functions.
