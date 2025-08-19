@@ -1,4 +1,4 @@
-An installation can fail for several reasons.
+An [installation](https://github.com/gtbu/Typesetter5.2/wiki/Installation) can fail for several reasons.
 
 1. Incorrect file transfer: Many FTP clients have problems with certain files (i propose Filezilla-Portable).
 2. Unzipping with Unix Unzip often has problems with the deep file structures of the include directory and with certain file types. The directories should have a right of 755 and the files 644.
