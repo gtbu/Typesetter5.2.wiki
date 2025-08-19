@@ -7,7 +7,7 @@ An [installation](https://github.com/gtbu/Typesetter5.2/wiki/Installation) can f
 4. A firewall with very strict OWASP rules can lead to malfunctions (also, for example, with Mediwiki).
 5. A JavaScript blocker in the browser will at least limit the Check Editor's functions.
 
-If you're [updating](https://github.com/gtbu/Typesetter5.2/wiki/Updating-from-old-versions) from an older version of Gpeasy, you should at least first update to Typesetter 5.1 in this repo (after backing up, first replace the entire include directory and gpconfig.php, and enable the [debugger](https://github.com/gtbu/Typesetter5.2/wiki/Debugging) in gpconfig.php. Then check the paths to see if an ancient plugin is crashing (php deprecations in php5 are errors in php7!).
+If you're [updating](https://github.com/gtbu/Typesetter5.2/wiki/Updating-from-old-versions) from an older version of Gpeasy, you should at least first update to Typesetter 5.1 in this repo (after backing up, first replace the entire include directory and gpconfig.php, and enable the [debugger](https://github.com/gtbu/Typesetter5.2/wiki/Debugging) in gpconfig.php. Then check the paths to see if an old plugin is crashing (php deprecations in php5 are errors in php7!).
 
 * Before posting an issue, Copilot or similar may also be able to comment on such general problems.
 
