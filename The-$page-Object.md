@@ -1,13 +1,16 @@
 The $page object
 
-Use `global $page;` (evtl. also global $addonFolderName;) in your functions to access it. 
+The property definitions of the $page object in Typesetter CMS are distributed across multiple classes. This is achieved through an object-oriented programming principle known as inheritance. Depending on the URL called, a different class is used to create the $page object, but they all inherit from a common base class. <br>
+The main.php file analyzes the requested URL to decide what type of page is being requested ( $page = new \gp\special\Page($title, $type);  --- $page->ajaxReplace[] = array('location',$url,0); etc. :
+
+* Use `global $page;` (evtl. also global $addonFolderName;) in your functions to access it. 
 
 The $page object contains (almost) all data of the currently rendered page. You may read or modify them using the $page->_property_name_ syntax.
-<pre>
+````
 Php-Css-Example : $page->css_user[]  = '/data/_addoncode/'.$addonFolderName.'/static/style.css'; <br>
 
 Php-jQuery-Example : $page->jQueryCode	.= '$(".blog_gadget_link").click(function(){ $(this).next(".nodisplay").toggle(); });';
-</code>
+````
 <table class="table table-bordered table-striped" style="max-width:150%">
 	<thead>
 		<tr>
