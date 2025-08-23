@@ -37,7 +37,7 @@ In 2020, Grafik Krausz gave up web development, and due to the Ukraine war, thre
 
 However, Typesetter CMS was forked here on GitHub. This allowed the CMS to be further developed and updated for newer PHP versions, bugs to be fixed and new features to be added. The actual [version 5.3](https://github.com/gtbu/Typesetter-5.3-p8) is one of the fastest CMSs with [Pagespeed over 90%](https://pagespeed.web.dev/analysis/https-cms-2ix-ch/gqqhrlc9zi?form_factor=mobile) without special htacess-caching-parameters. 
 
-It supports now
+[Version 5.3](https://github.com/gtbu/Typesetter-5.3-p8) supports now
 * PHP 8.x.
 * jQuery UI 14.1 and jQuery 3.6.3
 * Bootstrap - Framework 3.4 – 5.3
