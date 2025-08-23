@@ -1,5 +1,7 @@
 Typesetter creates the .htaccess for Apache-Webserver automatic.
 
+* Many users tend to Nginx and others [because of speed](https://linuxconfig.org/ultimate-web-server-benchmark-apache-nginx-litespeed-openlitespeed-caddy-lighttpd-compared). For normal users Apache with Nginx-Proxy is more than sufficient, also because Typesettercms is very fast.
+
 * Nginx - configuration ( see also [winginx](https://www.winginx.com/en/htaccess) - online converter ) - but NOT for [CSP-conversion](https://github.com/gtbu/Typesetter5.2/wiki/Security-Features#csp)
 
 * Here an example of a htaccess-nginx-conversion. Place this logic inside your main server block, typically located in a file like /etc/nginx/sites-available/your-domain.conf. The main configuration is usually found within /etc/nginx/nginx.conf file and its include files for site-specific directives, e.g. /etc/nginx/sites/example.com.conf. (You need sudo root - rights  for that.)
