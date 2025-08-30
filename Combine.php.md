@@ -26,4 +26,4 @@ bootstrap3-js, bootstrap4-js , bootstrap5.2-js and bootstrap-icons (Typesetter 5
 
 ...
 
-This method allows easy embedding these files in the template.php
+This method allows easy embedding these files [in the template.php](https://github.com/gtbu/Typesetter5.2/blob/master/themes/Bootswatch4_Scss/template.php#L12)
