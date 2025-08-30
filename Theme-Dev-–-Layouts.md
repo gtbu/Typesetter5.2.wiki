@@ -1,7 +1,7 @@
 A typesetter theme has 
-1. [Addon.ini](https://github.com/gtbu/Typesetter5.2/wiki/Addon-Dev-%E2%80%93-Addon.ini) for name and parameters
-2. standard template.php 
-3. settings.php for php-code - settings  (include Javascripts etc.)
+1. [Addon.ini](https://github.com/gtbu/Typesetter5.2/wiki/Addon-Dev-%E2%80%93-Addon.ini) for name and parameters and registration
+2. standard template.php for the theme-structure
+3. settings.php for php-code-settings  (include Javascripts etc.) : Automatic included in template.php ( Output.php line 406 (public static function TemplateSettings() ... IncludeScript... )
 4. style.css or style.scss or style.less for Css-styling.
 5. Evtl. further php-files which are included in settings.php or template.php.
 
