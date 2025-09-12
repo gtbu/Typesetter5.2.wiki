@@ -97,11 +97,11 @@ $page ->head_script .= 'alert("hello world");' ;
 
 <p>To load JavaScript from a separate file, the best way is to use the $page-&gt;head_js<em> array</em>. This way Typesetter will be able to add your script file to the combined JavaScript file (if "Combine JS Files" is activated in the system configuration).</p>
 
-<div><div id="highlighter_593177" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2">1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php variable">$page</code><code class="php plain">-&gt;head_js[] = </code><code class="php string">'/path/to/your/script.js'</code><code class="php plain">;</code></div></div></td></tr></tbody></table></div></div>
-<p> or  inside php : $this->page->head_js[] = '/include/js/auto_width.js';</p>
-<br>
-<p> or $page->head_js[] = dirname(rawurldecode($page->theme_path)) . '/_common/menu.js';</p>
-
+````
+ $page->head_js[] = '/path/to/your/script.js'; 
+ - or  inside php :  $this->page->head_js[] = '/include/js/auto_width.js';</p>
+ -  or :   $page->head_js[] = dirname(rawurldecode($page->theme_path)) . '/_common/menu.js';</p>
+````
 <p>
 <a id="WBheaderAdding_to_Addon.ini" name="WBheaderAdding_to_Addon.ini"></a></p>
 
