@@ -65,8 +65,9 @@
 
 <p>This method can also be used to load external JavaScripts (e.g. from a CDN):</p>
 
-<div><div id="highlighter_239637" class="syntaxhighlighter php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2">1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php variable">$page</code><code class="php plain">-&gt;head .= </code><code class="php string">'&lt;script src="<a href="https://somecdn.com/some-jquery-plugin.js">https://somecdn.com/some-jquery-plugin.js</a>"&gt;&lt;/script&gt;'</code><code class="php plain">;</code></div></div></td></tr></tbody></table></div></div>
-
+````
+ $page->head .= '<script src="https://somecdn.com/some-jquery-plugin.js"></script>'; 
+````
 <p><br>
 <a name="WBheaderAdding_to_$page->head_script"></a></p>
 
@@ -74,15 +75,9 @@
 
 <p>Instead of $page-&gt;head you can also use the $page-&gt;head_script variabe. Omit the &lt;script&gt; tags in this case.</p>
 
-<div><div id="highlighter_247864" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div>
-<table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter">
-<div class="line number1 index0 alt2">1</div>
-</td><td class="code"><div class="container"><div class="line number1 index0 alt2">
-<code class="php variable">$page</code>
-<code class="php plain">-&gt;head_script .= </code>
-<code class="php string">'alert("hello world");'</code>
-<code class="php plain">;</code></div></div></td></tr></tbody>
-</table></div></div>
+```` 	
+$page ->head_script .= 'alert("hello world");' ; 
+````
 
 <p><br>
 <a name="WBheaderAdding_to_$page->jQueryCode"></a></p>
