@@ -86,7 +86,9 @@ $page ->head_script .= 'alert("hello world");' ;
 
 <p>For any JavaScript or jQuery that should be executed when the DOM is ready, append your code to the $page-&gt;jQueryCode variable.</p>
 
-<div><div id="highlighter_209251" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2">1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php variable">$page</code><code class="php plain">-&gt;jQueryCode .= </code><code class="php string">'$(".myElement").on("click", function(){ alert("Click!"); });'</code><code class="php plain">;</code></div></div></td></tr></tbody></table></div></div>
+```` 	
+$page->jQueryCode .= '$(".myElement").on("click", function(){ alert("Click!"); });'; 
+````
 
 <p>Since everything here will only be executed after the document.ready event fired, you do not need to wrap your code into $(document).ready( function(){ /* ... */ } );</p>
 
@@ -109,7 +111,10 @@ $page ->head_script .= 'alert("hello world");' ;
 
 <p>Very similarly to $page-&gt;head, this option can be used to add strings of text to Typesetter pages. The primary difference between this option and $page-&gt;head is that any text added to <em>html_head</em> will be included in all pages once the plugin is installed.</p>
 
-<div><div id="highlighter_500462" class="syntaxhighlighter ini"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2">1</div><div class="line number2 index1 alt1">2</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="ini comments">;used to add css/js/feed elements to the installation</code></div><div class="line number2 index1 alt1"><code class="ini variable" >html_head</code> <code class="ini plain">= </code><code class="ini string">'&lt;link rel="alternate" type="application/atom+xml" href="../data/_addondata/{$addon}/feed.atom" /&gt;'</code></div></div></td></tr></tbody></table></div>
+````
+;used to add css/js/feed elements to the installation
+html_head = '<link rel="alternate" type="application/atom+xml" href="../data/_addondata/{$addon}/feed.atom" />'
+````
 
 ** Since Typesetter 5.2 the style of a template is a new point of  the addon.ini.
 
