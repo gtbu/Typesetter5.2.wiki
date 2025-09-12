@@ -28,11 +28,25 @@
 
 <p>So taking that simple template.php example, all we need to do to add some more javascript is add a &lt;script&gt; tag to the &lt;head&gt; section of the template.php file.</p>
 
-<div><div id="highlighter_84711" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2">1</div><div class="line number2 index1 alt1">2</div><div class="line number3 index2 alt2" >3</div><div class="line number4 index3 alt1">4</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;head&gt;</code></div><div class="line number2 index1 alt1"><code class="php spaces">&nbsp;&nbsp;&nbsp;&nbsp;</code><code class="php plain">&lt;?php gpOutput::GetHead(); ?&gt;</code></div><div class="line number3 index2 alt2"><code class="php spaces">&nbsp;&nbsp;&nbsp;&nbsp;</code><code class="php plain">&lt;script&gt; alert(</code><code class="php string">'hello world'</code><code class="php plain">); &lt;/script&gt;</code></div><div class="line number4 index3 alt1"><code class="php plain">&lt;/head&gt;</code></div></div></td></tr></tbody></table></div></div>
+````
+<head>
+    <?php gpOutput::GetHead(); ?>
+    <script> alert('hello world'); </script>
+</head>
+````
 
 <p><strong>Important:</strong> Since Typesetter version 5, javascript files will be loaded at the end of the &lt;body&gt; element. While the example above will still work as long as you write plain javascript, it will not when you try to use jQuery. That’s because jQuery will only be loaded later. So the following example will cause an error:</p>
 
-<div><div id="highlighter_517655" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2">1</div><div class="line number2 index1 alt1">2</div><div class="line number3 index2 alt2">3</div><div class="line number4 index3 alt1 highlighted">4</div><div class="line number5 index4 alt2 highlighted">5</div><div class="line number6 index5 alt1 highlighted">6</div><div class="line number7 index6 alt2">7</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php plain">&lt;head&gt; </code></div><div class="line number2 index1 alt1"><code class="php spaces">&nbsp;&nbsp;&nbsp;&nbsp;</code><code class="php plain">&lt;?php gpOutput::GetHead(); ?&gt; </code></div><div class="line number3 index2 alt2"><code class="php spaces">&nbsp;&nbsp;&nbsp;&nbsp;</code><code class="php plain">&lt;script&gt;</code></div><div class="line number4 index3 alt1 highlighted"><code class="php spaces">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code class="php comments">/* ### IN TYPESETTER 5+ THE FOLLOWING CODE WILL NOT WORK HERE! ### */</code></div><div class="line number5 index4 alt2 highlighted"><code class="php spaces">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><code class="php plain">$(document).ready( </code><code class="php keyword">function</code><code class="php plain">(){ </code><code class="php comments">/* your script code */</code> <code class="php plain">}); </code></div><div class="line number6 index5 alt1 highlighted"><code class="php spaces">&nbsp;&nbsp;&nbsp;&nbsp;</code><code class="php plain">&lt;/script&gt; </code></div><div class="line number7 index6 alt2"><code class="php plain">&lt;/head&gt;</code></div></div></td></tr></tbody></table></div></div>
+````
+
+<head> 
+    <?php gpOutput::GetHead(); ?> 
+    <script>
+        /* ### IN TYPESETTER 5+ THE FOLLOWING CODE WILL NOT WORK HERE! ### */
+        $(document).ready( function(){ /* your script code */ }); 
+    </script> 
+</head>
+````
 
 <p>So for any jQuery code <strong>do not</strong> use a &lt;script&gt; tag in the head section anymore but use <a href="#WBheaderAdding_to_$page->jQueryCode">$page-&gt;jQueryCode (see below)</a>.</p>
 
@@ -43,7 +57,9 @@
 
 <p>If you're designing a plugin for Typesetter, you won't have access to the template.php. You can add javascript by using the $page-&gt;head variable. While using this method, be sure to append to the $page-&gt;head variable.</p>
 
-<div><div id="highlighter_625434" class="syntaxhighlighter  php"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help">?</a></span></div><table cellspacing="0" cellpadding="0" border="0"><tbody><tr><td class="gutter"><div class="line number1 index0 alt2" d__="">1</div></td><td class="code"><div class="container"><div class="line number1 index0 alt2"><code class="php variable" d__="">$page</code><code class="php plain">-&gt;head .= </code><code class="php string">'&lt;script&gt;alert("hello world")&lt;/script&gt;'</code><code class="php plain">;</code></div></div></td></tr></tbody></table></div></div>
+````
+ $page->head .= '<script>alert("hello world")</script>'; 
+````
 
 <h3>Loading external scripts using $page-&gt;head</h3>
 
