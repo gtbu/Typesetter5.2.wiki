@@ -1,6 +1,6 @@
 Please look at the [Php Mailer - instructions](https://github.com/gtbu/Typesetter-5.3-p8/wiki/Php%E2%80%90Mailer)
 
-* P.S. Newer mail-servers use a DMARC - Policy :: 
+# P.S. Newer mail-servers use a DMARC - Policy ! 
 
 DMARC is like a security policy published by your-domain.com that tells all receiving mail servers:
 
