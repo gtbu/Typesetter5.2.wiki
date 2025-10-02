@@ -10,6 +10,6 @@ The  problem is therefore not a simple spam filter. It is a hard rejection based
 
 The solution remains the same and is now more critical than ever: You must use the **authenticated SMTP method ** on all your websites. The php-mail() function is no longer a viable option for reliable email delivery in a modern server environment.
 
-* Typesettercms stores an individual email-address für every user but only one common smtp-user-mail. Therefore a smtp - password-recovery goes in a multiuser-enveronment to this email. A multiuser-solution with individual smtp-configuration for every single user is in preparation.
+* Typesettercms stores an individual email-address für every user but only one common smtp-user-mail-address. Therefore a smtp - password-recovery goes in a multiuser-enveronment to this email. A multiuser-solution with individual smtp-configuration for every single user is in preparation.
 
 
