@@ -1,6 +1,6 @@
 Please look at the [Php Mailer - instructions](https://github.com/gtbu/Typesetter-5.3-p8/wiki/Php%E2%80%90Mailer)
 
-# P.S. Newer mail-servers use a DMARC - Policy ! 
+### P.S. Most mail-servers use now a DMARC - Policy ! 
 
 DMARC is like a security policy published by your-domain.com that tells all receiving mail servers:
 
@@ -8,5 +8,8 @@ DMARC is like a security policy published by your-domain.com that tells all rece
 
 The  problem is therefore not a simple spam filter. It is a hard rejection based on a modern, mandatory email authentication policy (DMARC).
 
-The solution remains the same and is now more critical than ever: You must use the authenticated SMTP method on all your websites. The php-mail() function is no longer a viable option for reliable email delivery in a modern server environment.
+The solution remains the same and is now more critical than ever: You must use the **authenticated SMTP method ** on all your websites. The php-mail() function is no longer a viable option for reliable email delivery in a modern server environment.
+
+* Typesettercms stores an individual email-address für every user but only one common smtp-user-mail. Therefore a smtp - password-recovery goes in a multiuser-enveronment to this email. A multiuser-solution with individual smtp-configuration for every single user is in preparation.
+
 
