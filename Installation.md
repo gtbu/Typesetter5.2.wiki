@@ -117,7 +117,7 @@ After installation You should add some security features like [CSP](https://gith
 
 * HTTP/3 - protocol
 
-While HTTP/2, which compresses the traffic, is used by 25% of the webservers, the more advanced HTTP/3 with QUIC is now supported by Nginx and also with the [Apache APISIX - Gateway - Plugin](https://apisix.apache.org/docs/apisix/installation-guide/#installation-via-deb-repository)
+While [HTTP/2](https://github.com/gtbu/Typesetter-5.3-p8/wiki/HTTP-2), which compresses the traffic, is used by 25% of the webservers, the more advanced HTTP/3 with QUIC is now supported by Nginx and also with the [Apache APISIX - Gateway - Plugin](https://apisix.apache.org/docs/apisix/installation-guide/#installation-via-deb-repository)
 
 ***
 * [Security](https://github.com/gtbu/Typesetter5.2/wiki/Security-Features) 
