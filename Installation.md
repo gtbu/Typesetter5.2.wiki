@@ -18,7 +18,7 @@ After extraction You can put a domain on the subdirectory and start the installa
 
 Installation on Nginx
 
-Nowadays many installations run with the nginx-Webserver (though Apache with the nginx-module-plugin is not much slower). With Nginx the **automatic generated** .htaccess - file (for Apache Webserver) has no effect. 
+Nowadays many installations run with the nginx-Webserver (though Apache with the nginx-module-plugin is not much slower and newer versions of Apache as nearly as fast). With Nginx the **automatic generated** .htaccess - file (for Apache Webserver) has no effect. 
 * For example at [Winginx](https://winginx.com/en/htaccess) is a online converter from htaccess to nginx.conf (also at [pagespeed](https://www.getpagespeed.com/apache-to-nginx).)
 
 Some further explainations are at [Gist](https://gist.github.com/plentz/6737338) and at [Nginx](https://www.nginx.com/blog/converting-apache-to-nginx-rewrite-rules/).
