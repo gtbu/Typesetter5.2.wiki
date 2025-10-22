@@ -4,6 +4,8 @@ The easiest way ist to extract the downloaded zip ( i.e. [Master](https://github
 
 Other ways as copying the zip into a installation-directory and extraction with "unzip and parameters" at ssh commandline can sometimes lead to a corrupted extraction (gunzip -r /foo/bar). Some ftp-clients may evtl. omit certain file-types and may have problems with deep directory structures.
 
+* Since [Typesetter 5.3.2](https://github.com/gtbu/typesetter-5.3-p8/releases/tag/v5.3.2) You can also use [Composer](https://github.com/gtbu/typesetter-5.3-p8/wiki/Composer) for installation.
+
 * Here is a [example - installation - script](Installation-Script)
 
 After extraction You can put a domain on the subdirectory and start the installation.
