@@ -1,5 +1,8 @@
-Typesetter CMS uses an inbuilt Less3-Php - compiler from [Github-mediawiki](https://github.com/wikimedia/less.php). The compiler is configured in css.php.
-<br>Version 5.3.1 is official almost compatible to [Less 3.1](https://devdocs.io/less~3-functions-color-blending/)
+Typesetter CMS has inbuilt compilers for [Scssphp](https://github.com/gtbu/typesetter-5.3-p8/wiki/Scssphp-2.10) and Less3  from [Github-mediawiki](https://github.com/wikimedia/less.php). 
+
+The compiler is configured in css.php.
+
+Version 5.5 is official compatible to [Less 3.13.3](https://devdocs.io/less~3-functions-color-blending/)
 
 * A documentation for less 2.7 is at [devdocs](https://devdocs.io/less~2-functions-misc/)
 
