@@ -3,7 +3,7 @@ A CMS has always problems with Hackers who want to damage or overtake the cms. T
 
 [CSP - rules](https://github.com/gtbu/Typesetter5.2/wiki/Security-Features#csp) and [HSTS](https://github.com/gtbu/Typesetter5.2/wiki/Security-Features#hsts) protect against XSS together with a WAF.
 
-**Server-Plugins** like **fail2ban** and its jails (or [crowdsec](https://github.com/crowdsecurity/crowdsec) ) are always recommended - because over 90% of webtraffic are bots and crawlers.
+**Server-Plugins** like **fail2ban** and its jails (or [crowdsec](https://github.com/crowdsecurity/crowdsec) ) / [Doku](https://doc.crowdsec.net/docs/next/appsec/intro) are always recommended - because over 90% of webtraffic are bots and crawlers.
 
 A local WAF like [modsecurity](https://github.com/owasp-modsecurity/ModSecurity) and [Safeline](https://github.com/gtbu/SafeLine25) or [shieldon](https://github.com/terrylinooo/shieldon) watches and protects the traffic.
 
