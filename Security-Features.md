@@ -178,3 +178,54 @@ server {
 
 * [Mozilla CSP Guides](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP)
 
+## A small php protection script ##
+````
+<?php
+// Path to the CMS Cache-folder
+$cacheDir = __DIR__ . '/data/_cache/login_locks';
+
+// 1. create folder if not existsn
+if (!is_dir($cacheDir)) {
+    mkdir($cacheDir, 0700, true); // 0700 ist sicherer als 755
+}
+
+// 2. .htaccess Schutz automatisch anlegen
+$htaccessFile = $cacheDir . '/.htaccess';
+if (!file_exists($htaccessFile)) {
+    file_put_contents($htaccessFile, "Deny from all");
+}
+
+$ip = $_SERVER['REMOTE_ADDR'];
+$lockFile = $cacheDir . '/' . md5($ip) . '.json';
+
+$limit = 5;       // trials
+$duration = 600;  // 10 Minutes lock
+
+// 3. IP-Status 
+if (file_exists($lockFile)) {
+    $data = json_decode(file_get_contents($lockFile), true);
+    
+    if ($data['attempts'] >= $limit) {
+        if (time() - $data['last_attempt'] < $duration) {
+            header('HTTP/1.1 429 Too Many Requests');
+            die("Safety : Too many trials - come back in 10 minutes.");
+        } else {
+            unlink($lockFile); // Sperre abgelaufen
+        }
+    }
+}
+
+// ---  LOGIN-LOGIK (Example) ---
+$loginWasWrong = true; 
+
+if ($loginWasWrong) {
+    $currentData = file_exists($lockFile) ? json_decode(file_get_contents($lockFile), true) : ['attempts' => 0];
+    
+    file_put_contents($lockFile, json_encode([
+        'attempts' => $currentData['attempts'] + 1,
+        'last_attempt' => time()
+    ]));
+}
+?>
+````
+You can modify the pathes 
