@@ -186,10 +186,10 @@ $cacheDir = __DIR__ . '/data/_cache/login_locks';
 
 // 1. create folder if not existsn
 if (!is_dir($cacheDir)) {
-    mkdir($cacheDir, 0700, true); // 0700 ist sicherer als 755
+    mkdir($cacheDir, 0700, true); // 0700 is safer than 755
 }
 
-// 2. .htaccess Schutz automatisch anlegen
+// 2. .htaccess protection automatic
 $htaccessFile = $cacheDir . '/.htaccess';
 if (!file_exists($htaccessFile)) {
     file_put_contents($htaccessFile, "Deny from all");
@@ -198,7 +198,7 @@ if (!file_exists($htaccessFile)) {
 $ip = $_SERVER['REMOTE_ADDR'];
 $lockFile = $cacheDir . '/' . md5($ip) . '.json';
 
-$limit = 5;       // trials
+$limit = 5;       // maximum attempts
 $duration = 600;  // 10 Minutes lock
 
 // 3. IP-Status 
@@ -208,9 +208,9 @@ if (file_exists($lockFile)) {
     if ($data['attempts'] >= $limit) {
         if (time() - $data['last_attempt'] < $duration) {
             header('HTTP/1.1 429 Too Many Requests');
-            die("Safety : Too many trials - come back in 10 minutes.");
+            die("Safety : Too many attempts - come back in 10 minutes.");
         } else {
-            unlink($lockFile); // Sperre abgelaufen
+            unlink($lockFile); // lock ended
         }
     }
 }
