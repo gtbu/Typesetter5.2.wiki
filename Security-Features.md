@@ -184,48 +184,76 @@ server {
 // Path to the CMS Cache-folder
 $cacheDir = __DIR__ . '/data/_cache/login_locks';
 
-// 1. create folder if not existsn
 if (!is_dir($cacheDir)) {
-    mkdir($cacheDir, 0700, true); // 0700 is safer than 755
+    mkdir($cacheDir, 0700, true);
 }
 
-// 2. .htaccess protection automatic
 $htaccessFile = $cacheDir . '/.htaccess';
 if (!file_exists($htaccessFile)) {
-    file_put_contents($htaccessFile, "Deny from all");
+    file_put_contents($htaccessFile, "Deny from all\n");
 }
 
-$ip = $_SERVER['REMOTE_ADDR'];
-$lockFile = $cacheDir . '/' . md5($ip) . '.json';
+$ip = $_SERVER['REMOTE_ADDR'] ?? '0.0.0.0';
+$method = $_SERVER['REQUEST_METHOD'] ?? 'GET';
+$uri = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH);
 
-$limit = 5;       // maximum attempts
-$duration = 600;  // 10 Minutes lock
-
-// 3. IP-Status 
-if (file_exists($lockFile)) {
-    $data = json_decode(file_get_contents($lockFile), true);
-    
-    if ($data['attempts'] >= $limit) {
-        if (time() - $data['last_attempt'] < $duration) {
-            header('HTTP/1.1 429 Too Many Requests');
-            die("Safety : Too many attempts - come back in 10 minutes.");
-        } else {
-            unlink($lockFile); // lock ended
-        }
-    }
+// Only protect the actual login endpoint
+if ($method !== 'POST' || $uri !== '/login') {
+    return;
 }
 
-// ---  LOGIN-LOGIK (Example) ---
-$loginWasWrong = true; 
+$key = md5($ip . '|login');
+$lockFile = $cacheDir . '/' . $key . '.json';
+
+$limit  = 5;
+$window = 5;
+
+$fp = fopen($lockFile, 'c+');
+if (!$fp) {
+    die('Cannot open lock file.');
+}
+
+flock($fp, LOCK_EX);
+
+rewind($fp);
+$raw = stream_get_contents($fp);
+$data = json_decode($raw, true);
+
+if (!is_array($data) || !isset($data['attempts']) || !is_array($data['attempts'])) {
+    $data = ['attempts' => []];
+}
+
+$now = time();
+
+$data['attempts'] = array_values(array_filter($data['attempts'], function ($ts) use ($now, $window) {
+    return ($now - $ts) < $window;
+}));
+
+if (count($data['attempts']) >= $limit) {
+    flock($fp, LOCK_UN);
+    fclose($fp);
+
+    header('HTTP/1.1 429 Too Many Requests');
+    header('Retry-After: 5');
+    die('Too many login attempts. Please wait a moment.');
+}
+
+// Replace this with your real login check
+$loginWasWrong = true;
 
 if ($loginWasWrong) {
-    $currentData = file_exists($lockFile) ? json_decode(file_get_contents($lockFile), true) : ['attempts' => 0];
-    
-    file_put_contents($lockFile, json_encode([
-        'attempts' => $currentData['attempts'] + 1,
-        'last_attempt' => time()
-    ]));
+    $data['attempts'][] = $now;
+} else {
+    $data['attempts'] = [];
 }
+
+ftruncate($fp, 0);
+rewind($fp);
+fwrite($fp, json_encode($data));
+fflush($fp);
+
+flock($fp, LOCK_UN);
+fclose($fp);
 ?>
 ````
 You can modify the pathes 
