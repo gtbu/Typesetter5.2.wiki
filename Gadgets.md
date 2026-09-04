@@ -1,5 +1,4 @@
-[Gadgets:](http://typesetter5.bplaced.net/Gadgets) are content elements of addons (like : Back2Top_Button). They can be added to the layout via Layout Manager or to the content via File Include sections. 
-Gadgets can also be called programmatically from template.php and defined in settings.php
+[Gadgets:](http://typesetter5.bplaced.net/Gadgets) are content elements of addons (like : Back2Top_Button). They can be added to the layout via Layout Manager or to the content via File Include sections od direct in the template.php at the place where they should appear.
 
 [Variable :](https://github.com/gtbu/Typesetter5.2/wiki/General-Dev-%E2%80%93-Variables)  $GP_GETALLGADGETS ; boolean : Normally used in a theme's settings.php file to define if all available Gadgets should be loaded by default.
 
@@ -37,3 +36,5 @@ gpOutput::GetArea('Search-Gadget', '');
 * Other examples are in the [Bootstrap4-Theme](https://github.com/gtbu/Typesetter-5.3-p8/blob/main/themes/Bootstrap4/footer/template.php#L153)
 
 * Evtl. it is necessary to put the php-call at a specific position of the code (like page-button in the footer)
+
+* Sometimes gpOutput::Flush(); can improve speed
