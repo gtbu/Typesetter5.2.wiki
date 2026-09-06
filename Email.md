@@ -13,4 +13,4 @@ The solution remains the same and is now more critical than ever: You must use t
 * Typesettercms stores an individual email-address für every user but only one common smtp-user-mail-address. Therefore a smtp - password-recovery goes in a multiuser-enveronment to this email. A multiuser-solution with individual smtp-configuration for every single user is in preparation.
 
 
-* P.S. The new PHPMailer 7.1 is more flexible. Users of Typesetter 5.3.1+ can simply replace the `phpmailer` directory located under `/include/thirdparty`. 
+* P.S. The new PHPMailer 7.1 (used in Typesetter 5.3.3) is more flexible. Users of Typesetter 5.3.1+ can simply replace the `phpmailer` directory located under `/include/thirdparty`. 
