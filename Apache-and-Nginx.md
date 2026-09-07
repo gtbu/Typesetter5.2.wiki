@@ -1,6 +1,6 @@
 Typesetter creates the .htaccess for Apache-Webserver automatic.
 
-* Many users tend to Nginx and others [because of speed](https://linuxconfig.org/ultimate-web-server-benchmark-apache-nginx-litespeed-openlitespeed-caddy-lighttpd-compared). For normal users Apache with Nginx-Proxy is more than sufficient, also because Typesettercms is very fast.
+* Many users tend to _Nginx_ and _open-litespeed_ and others [because of speed](https://linuxconfig.org/ultimate-web-server-benchmark-apache-nginx-litespeed-openlitespeed-caddy-lighttpd-compared). The values at linuxconfig.org begin with 50% !!! For normal users, Apache alone or with with Nginx-Proxy, is more than sufficient, also because Typesettercms is so fast.
 
 * Nginx - configuration ( see also [winginx](https://www.winginx.com/en/htaccess) - online converter ) - but NOT for [CSP-conversion](https://github.com/gtbu/Typesetter5.2/wiki/Security-Features#csp)
 
