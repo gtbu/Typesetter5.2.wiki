@@ -193,3 +193,7 @@ gzip on;
 gzip_types text/plain text/css application/json application/javascript text/xml 
 
 ````
+
+Next Steps for NginxPlace this code inside your site's Nginx configuration file (typically in /etc/nginx/sites-available/).
+Test your Nginx configuration syntax by running:bash sudo nginx -t (Use code with caution.)
+If the test passes, reload Nginx to apply changes safely:bash sudo systemctl reload nginx
