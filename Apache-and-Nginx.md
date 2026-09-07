@@ -99,13 +99,13 @@ MIME Types (AddType)
 
 .htaccess: AddType application/x-javascript .js
 
-Nginx: Nginx handles MIME types via a types block, which is usually defined in a global /etc/nginx/mime.types file and included in your main nginx.conf. This file already contains the correct MIME types for .js, .css, and .xml, so no extra configuration is typically needed.
+**Nginx**: Nginx handles MIME types via a types block, which is usually defined in a global /etc/nginx/mime.types file and included in your main nginx.conf. This file already contains the correct MIME types for .js, .css, and .xml, so no extra configuration is typically needed.
 
 AcceptPathInfo On
 
 .htaccess: AcceptPathInfo On
 
-Nginx: This is achieved within the location ~ \.php$ block using the fastcgi_split_path_info directive, which splits the URI into the script name and path information.
+**Nginx**: This is achieved within the location ~ \.php$ block using the fastcgi_split_path_info directive, which splits the URI into the script name and path information.
 
 Typesetter Rewrite Rules (mod_rewrite)
 
@@ -121,17 +121,17 @@ Compression (mod_deflate)
 
 .htaccess: <IfModule mod_deflate.c>
 
-Nginx: This is replaced by the gzip directive and its associated options (gzip_types, etc.), which are part of Nginx's standard Gzip module.
+[text](url): This is replaced by the gzip directive and its associated options (gzip_types, etc.), which are part of Nginx's standard Gzip module.
 
 Security Rules (TRACE block and Headers)
 
 .htaccess: RewriteCond %{REQUEST_METHOD} ^TRACE
 
-Nginx: A simple if block checking the $request_method variable handles this.
+**Nginx**: A simple if block checking the $request_method variable handles this.
 
 .htaccess: Header set Content-Security-Policy ...
 
-Nginx: This is directly converted using the add_header directive. The always parameter ensures the header is set for all response codes.
+**Nginx**: This is directly converted using the add_header directive. The always parameter ensures the header is set for all response codes.
 
 After adding this configuration, make sure to test it and then reload Nginx for the changes to take effect:
 
@@ -145,4 +145,51 @@ sudo systemctl reload nginx
 
 ##  CSP - Security ###
 [Security Features](https://github.com/gtbu/Typesetter5.2/wiki/Security-Features)
-    
+
+***
+Another nginx.conf for typesetter install-directory /tp53331826d
+
+````   
+
+# 1. Block TRACE HTTP Method globally
+if ($request_method ~ ^TRACE$) {
+    return 403;
+}
+
+# 2. Main Logic for the Typesetter Directory
+location /tp53331826d/ {
+    # Accept Path Info equivalent for PHP files in Nginx
+    fastcgi_split_path_info ^(.+\.php)(/.+)$;
+
+    # Don't rewrite multiple times if gp_rewrite is already present
+    if ($args ~* "gp_rewrite") {
+        break;
+    }
+
+    # Redirect away from requests explicitly containing index.php
+    if ($request_uri ~* "^/tp53331826d/index\.php(.*)$") {
+        return 302 /tp53331826d$1;
+    }
+
+    # Add gp_rewrite to root requests of this subfolder
+    if ($uri ~* "^/tp53331826d/$") {
+        rewrite ^.*$ /tp53331826d/index.php?gp_rewrite last;
+    }
+
+    # Serve existing files/directories directly, skip rewrite for static extensions
+    if (-f $request_filename) { break; }
+    if (-d $request_filename) { break; }
+    if ($uri ~* "\.(js|css|jpe?g|jpe|gif|png|ico)$") {
+        break;
+    }
+
+    # Send all other requests to index.php with query string arguments
+    rewrite ^/tp53331826d/(.*)$ /tp53331826d/index.php?gp_rewrite=$1 last;
+}
+
+# 3. Gzip Compression (Equivalent to mod_deflate)
+# Ensure this is in your server or http block if not already present
+gzip on;
+gzip_types text/plain text/css application/json application/javascript text/xml 
+
+````
