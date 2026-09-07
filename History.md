@@ -58,6 +58,7 @@ In 2024, Joshua Schmid closed typesettercms.com and the distribution is now only
 ### External  Links  
 
 * [Gratis CMS](https://www.gratis-cms.com/gpeasy-cms/gpeasy-cms-1172.htm) -  gpEasy CMS
+* [Typesettercms usage statistics](https://w3techs.com/technologies/details/cm-gpeasy)
 * [Internetblogger](https://internetblogger.de/2017/09/erste-erfahrungen-flat-file-cms-typesetter-erste-einschaetzung/) : Erste Erfahrungen mit Typesetter CMS
 * [Typesetter 5.2 - Anleitung](https://www.webks.de/docs/typesetter-dokumentation-einleitung)
 * [Cmscritic](https://cmscritic.com/flat-file-cms) : List of the best flat file cms
