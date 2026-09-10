@@ -26,7 +26,7 @@ The parameters of the sections of the single page are stored parallel to the pag
 * The code of a **new added gallery** is stored in data/pages/.../draft.php as array value of $file_sections = array {}.
 * The used image-files are stored in data/uploaded/imag/\galleryname. You can add further images with the file-manager.
 
-If You cklick at the right top of the sections at 'options' !['Options'](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Cms/section-options.jpg) then You get a table with parameter-classes . In the Cms is also a table with 'available classes'  under "settings-classes whhere you will also find a dropdwon with 3 Bootstrap versions.
+If You cklick at the right top of the sections at 'options' !['Options'](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Cms/section-options.jpg) then You get a table with parameter-classes . In the Cms is also a table with 'available classes'  under "manage-classes > classes"  whhere you will also find a dropdwon with 3 Bootstrap versions.
 
 * If you want to sort existing or added new images the you can go _in the page over the existing gallery_ -> edit and drag the inages at the right top to the wanted position
 
