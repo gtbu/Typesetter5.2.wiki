@@ -21,7 +21,7 @@ The parameters of the sections of the single page are stored parallel to the pag
 
 * In the CMS under content -> extra content (/Admin/extra) You can directly edit the code and the source - code of [Extra areas](https://github.com/gtbu/Typesetter5.2/wiki/Extra-Areas) - and PUBLISH !
 
- *. P.S. : An important point is the image width—for example, in a layout with text on the left and an image on the right: the image might fill the entire designated area on the right, regardless of the size set in the Image Editor. This can be due to the class assigned to the image, such as `gp-col-6`. You can change the assigned class via the image's options icon.
+ * * An important point is the image width—for example, in a layout with text on the left and an image on the right: the image might fill the entire designated area on the right, regardless of the size set in the Image Editor. This can be due to the class assigned to the image, such as `gp-col-6`. You can change the assigned class via the image's options icon.
 
 ***
 **Example - gallery ** 
