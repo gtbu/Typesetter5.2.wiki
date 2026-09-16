@@ -34,4 +34,4 @@ If You cklick at the right top of the sections at 'options' !['Options'](https:/
 
 ***
 
-
+P.S. There is a Colorbox dropdown under Settings in the CMS. It determines the border style for galleries in the Section Manager.
