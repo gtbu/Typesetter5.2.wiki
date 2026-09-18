@@ -8,3 +8,4 @@ During installation, a user with administrator rights is automatic created.
 
 !![Typesetter5 - Usermanagement](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Cms/usermanagement.png)
 
+You revoke the rights by clicking the buttons. For example, the green "User Management" button: the user no longer has the right to change other people's passwords.
