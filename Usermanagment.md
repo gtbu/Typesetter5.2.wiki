@@ -1,7 +1,0 @@
-During installation, a user with administrator rights is created.
-
-* New users are created via: 'Settings -> Permissions (now: Usermanagement)-> new user'.
-
-* The permissions for pages and parts of the CMS are created simply by clicking on the green buttons.
-
-* You can also set user permissions for a website while editing it under Options -> Permissions (top-left corner).
