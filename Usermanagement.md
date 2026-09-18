@@ -6,5 +6,5 @@ During installation, a user with administrator rights is automatic created.
 
 * You can also set user permissions for a website while editing it under Options -> Permissions (top-left corner).
 
-[Typesetter5 - Usermanagement](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/tree/main/x_Cms/usermanagement.png)
+!![Typesetter5 - Usermanagement](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Cms/usermanagement.png)
 
