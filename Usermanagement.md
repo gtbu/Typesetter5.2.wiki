@@ -4,7 +4,7 @@ During installation, a user with administrator rights is automatic created.
 
 * The permissions for pages and parts of the CMS are created simply by clicking on the green buttons.
 
-* You can also set user permissions for a website while editing it under Options -> Permissions (top-left corner).
+* You can also set user permissions for a website (page)  while editing it, under Options -> Permissions (top-left corner of the page).
 
 !![Typesetter5 - Usermanagement](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Cms/usermanagement.png)
 
