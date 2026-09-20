@@ -37,4 +37,9 @@ gpOutput::GetArea('Search-Gadget', '');
 
 * Evtl. it is necessary to put the php-call at a specific position of the code (like page-button in the footer)
 
+* or in the template.php
+```` 
+if (class_exists('gpOutput') && method_exists('gpOutput', 'GetGadget')) {
+		gpOutput::GetGadget('gadgetname');}
+````
 * Sometimes gpOutput::Flush(); can improve speed
