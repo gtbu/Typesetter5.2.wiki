@@ -156,7 +156,7 @@
 		<tr>
 			<td><em>$page</em></td>
 			<td>object</td>
-			<td>See <a href="https://github.com/Typesetter/Typesetter/wiki/General-Dev-–-The-$page-object">The $page object</a></td>
+			<td>See <a href="https://github.com/gtbu/Typesetter5.2/wiki/The-$page-Object">The $page object</a></td>
 		</tr>
 		<tr>
 			<td><em>$wbMessageBuffer</em></td>
