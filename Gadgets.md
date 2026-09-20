@@ -1,4 +1,4 @@
-[Gadgets:](http://typesetter5.bplaced.net/Gadgets) are content elements of addons (like : Back2Top_Button ; Simple-Blog). They can be added to the layout via Layout Manager or to the content via File Include sections od direct in the template.php at the place where they should appear.
+[Gadgets:](http://typesetter5.bplaced.net/Gadgets) are content elements of addons (like : Back2Top_Button ; Simple-Blog). They can be added to the layout via Layout Manager or to the content via File Include sections od direct in the template.php at the place where they should appear (though sometimes not because of unprecise programming of the authors).
 
 [Variable :](https://github.com/gtbu/Typesetter5.2/wiki/General-Dev-%E2%80%93-Variables)  $GP_GETALLGADGETS ; boolean : Normally used in a theme's settings.php file to define if all available Gadgets should be loaded by default.
 
