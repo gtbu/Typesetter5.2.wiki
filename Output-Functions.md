@@ -180,7 +180,7 @@ Example: `gpOutput::GetPoweredByLink(true);`
 
 
 ### GetGadget() ###
-Outputs a [Gadget](https://github.com/Typesetter/Typesetter/wiki/Content-Elements-%E2%80%93-Gadgets).  
+Outputs a [Gadget](https://github.com/gtbu/Typesetter5.2/wiki/Gadgets).  
 Example: `gpOutput::GetGadget('Search');`
 
 
