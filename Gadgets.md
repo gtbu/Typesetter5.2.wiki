@@ -15,20 +15,24 @@ gpOutput::Get('Gadget','Gadget_Name');
 *  Login Link
 
 1248 [output.php](https://github.com/gtbu/Typesetter5.2/blob/master/include/tool/Output.php#L1248) 
+````
 public static function Area($name,$html)
-
+````
 Several code-examples are in the [Bootstrap4-Theme](https://github.com/gtbu/Typesetter5.2/blob/master/themes/Bootstrap4/settings.php) !
-<pre>In **settings.php** :
+````
+In **settings.php** :
 ob_start();
 gpOutput::GetGadget('Search');
 $area_content = ob_get_clean();
 gpOutput::Area('Search-Gadget', $area_content);
-</pre>
+````
 * and in the **template.php** (in this case behind the menu : gpOutput::Get('TopTwoMenu'); )  
 ````
 gpOutput::GetArea('Search-Gadget', ''); 
---- 1259 [output.php](https://github.com/gtbu/Typesetter5.2/blob/master/include/tool/Output.php#L1259) 
-: public static function GetArea($name, $text)
+````
+1259 [output.php](https://github.com/gtbu/Typesetter5.2/blob/master/include/tool/Output.php#L1259) 
+````
+public static function GetArea($name, $text)
 ````
 
 [or](https://github.com/gtbu/Typesetter5.2/blob/master/themes/Bootstrap4/starter/template.php#L124) : 
