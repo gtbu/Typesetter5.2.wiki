@@ -2,7 +2,9 @@
 
 Typesetter plugins can be installed in two ways: via remote or manual installation. Most users will normally choose the remote method, which  automatically fetches all required files directly from typesettercms.com (which is DOWN since 2024 - a new repository will first be active at 2025) and install them in a (randomly named) subdirectory of ‌/‌‌‌‌‌‌data/‌‌‌‌‌‌_addoncode. This, of course, only works with plugins already published on typesettercms.com
 
-All plugins available for remote installation can also be downloaded as ZIP archive from [typesettercms.com/Plugins](https://www.typesettercms.com/Plugins). For manual installation, the folder from the downloaded ZIP and its content must be extracted into the /addons directory of your typesetter installation. The 'Example' and 'Multi Site' folders already exist there but the plugins are not installed by default. 
+All plugins available for remote installation could also be downloaded as ZIP archive from typesettercms.com/Plugins - but Typesettercms is down and in this [Git](https://github.com/[gtbu/Online-Plugins) is a backup.
+
+For manual installation, the folder from the downloaded ZIP and its content must be extracted into the /addons directory of your typesetter installation. The 'Example' and 'Multi Site' folders already exist there but the plugins are not installed by default. 
 
 For plugin development we choose the manual installation, which is also called 'developer' installation.
 
@@ -18,7 +20,7 @@ But for our debut we're starting from scratch:
 
 To get started, we first need to create a new plugin directory – e.g. `/‌addons/‌MyFirstPlugin`.
 
-** There is a demo [demo - plugin with examles](https://github.com/gtbu/Online-Plugins/blob/main/Plugin%20Examples.zip)
+** There is a demo [demo - plugin with examples](https://github.com/gtbu/Online-Plugins/blob/main/Plugin%20Examples.zip)
 
 ** Proceed to [Addon Dev – Addon.ini](https://github.com/gtbu/Typesetter5.2/wiki/Addon-Dev-%E2%80%93-Addon.ini)**
 
