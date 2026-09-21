@@ -7,4 +7,8 @@ The content of a content-page is directly edited and the published.
 3. Typesetter has further several types of Extra-content like [Extra Areas](https://github.com/gtbu/Typesetter5.2/wiki/Extra-Areas). 
 
 In the CMS - pages, several additional elements are available in the top left submenu under "Extra content" that can be edited there - and then must be published (important)
- 
+
+#### Php in the content 
+* External PHP code can only be placed in `template.php` and the automatically included `settings.php`. It is not possible to insert PHP code via CKEditor or its source code function. 
+* In flies.php 496 self::rmPHP($text); and 586 public static function rmPHP(&$text){.. this capability is disabled because it would open the door for untrusted users to introduce malicious code. With other commercial CMS platforms, it may be possible to include functions from a certified list. 
+* So the experienced user can modify line 496 for himself....
