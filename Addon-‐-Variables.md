@@ -2,13 +2,13 @@
 
 This variable can be used to accurately point to files in your addon that need to be accessed from a browser.
 
-=== Style Sheets ===
+#### Style Sheets 
 
 2. global $page, $addonRelativeCode;  	
 
 $page->head .= '< link rel="stylesheet" type="text/css" href="'.$addonRelativeCode.'/style.css'.'" />';
 
-2.  global $addonPathCode - An absolute path to your plugin code.</p>
+3.  global $addonPathCode - An absolute path to your plugin code.</p>
 
 Similar to $addonRelativeCode, $addonPathCode :  gives you a path to the directory where your addon code resides.
 
