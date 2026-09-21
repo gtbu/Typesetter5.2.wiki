@@ -39,7 +39,7 @@ public static function GetArea($name, $text)
 <pre>if( gpOutput::GadgetExists('Simple_Blog') ){ gpOutput::GetArea('Simple-Blog-Gadget', ''); }  </pre>
 // as defined in settings.php						}
 
-* Other examples are in the [Bootstrap4-Theme](https://github.com/gtbu/Typesetter-5.3-p8/blob/main/themes/Bootstrap4/footer/template.php#L153)
+* Other examples are in the [Bootstrap4-Theme](https://github.com/gtbu/Typesetter-5.3-p8/blob/main/themes/Bootstrap4/footer/template.php#L155)
 
 * Evtl. it is necessary to put the php-call at a specific position of the code (like page-button in the footer)
 
