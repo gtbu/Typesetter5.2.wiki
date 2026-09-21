@@ -147,7 +147,7 @@
 
 <hr>
 
-# Output functions #  - from [Typesettercms-Git](https://github.com/Typesetter/Typesetter/wiki/Theme-Dev-%E2%80%93-Output-Functions/github.com/Typesetter)
+# Output functions #  - from [Typesettercms-Git](https://github.com/Typesetter/Typesetter/wiki/Theme-Dev-%E2%80%93-Output-Functions)
 
 Usually called from template.php
 
