@@ -8,7 +8,7 @@ gpOutput::Get('Gadget','Gadget_Name');
 
 1071 [output.php](https://github.com/gtbu/Typesetter5.2/blob/master/include/tool/Output.php#L1071) public static function GetGadget($id)
 
-== CMS Built-in Gadgets ==
+###  CMS Built-in Gadgets are : 
 *  Contact
 *  Search
 *  Admin Link
