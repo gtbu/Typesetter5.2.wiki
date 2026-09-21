@@ -10,5 +10,5 @@ In the CMS - pages, several additional elements are available in the top left su
 
 #### Php in the content 
 * External PHP code can only be placed in `template.php` and the automatically included `settings.php`. It is not possible to insert PHP code via CKEditor or its source code function. 
-* In files.php 496 self::rmPHP($text); and 586 public static function rmPHP(&$text){.. this capability is disabled because it would open the door for untrusted users to introduce malicious code. With other commercial CMS platforms, it may be possible to include functions from a certified list. 
+* In [Files.php](https://github.com/gtbu/typesetter-5.3-p8/blob/main/include/tool/Files.php#L486) 496 self::rmPHP($text); and 586 public static function rmPHP(&$text){.. this capability is disabled because it would open the door for untrusted users to introduce malicious code. With other commercial CMS platforms, it may be possible to include functions from a certified list. 
 * So the experienced user can modify line 496 for himself....
