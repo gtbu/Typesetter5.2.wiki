@@ -1,4 +1,4 @@
-In the right top corner of the page are the four  fileds : Sections, Extra Content, Layout and Revision History
+In the right top corner of the page are four flieds : _Sections, Extra Content, Layout and Revision History_
 
 1. **Sections** : Different types of areas with images and gallerys (for some you have to install plugins which are available under "Avalabe Plugins")
 
