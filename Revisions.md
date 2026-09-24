@@ -6,4 +6,4 @@ In the right top corner of the page are four flieds : _Sections, Extra Content, 
 
 3. **Layout** : Allows to add additional css code for the chosen theme
 
-4. **Revision History** : This field allows to go back to prior versions of the page - if You get a no accesserror, the Admin has to activate it as "Installation" in the users profile under "Datails"
+4. **Revision History** : This field allows to go back to prior versions of the page - if You get a no access error, the Admin has to activate it as "Installation" in the users profile under "Details"
