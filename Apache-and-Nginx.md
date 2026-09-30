@@ -1,6 +1,8 @@
 Typesetter creates the .htaccess for Apache-Webserver automatic.
 
-* Many users tend to _Nginx_ and _open-litespeed_(supports .htaccess) and others [because of speed](https://linuxconfig.org/ultimate-web-server-benchmark-apache-nginx-litespeed-openlitespeed-caddy-lighttpd-compared). The values at linuxconfig.org begin with 50% !!! For normal users, Apache (Event MPM) alone or with with Nginx-Proxy, is more than sufficient, also because Typesettercms is so fast.
+* Many users tend to _Nginx_ and _open-litespeed_(supports .htaccess) and others [because of speed](https://linuxconfig.org/ultimate-web-server-benchmark-apache-nginx-litespeed-openlitespeed-caddy-lighttpd-compared). <br> The values at linuxconfig.org begin with 50% !!! For normal users, Apache (Event MPM) alone or with with Nginx-Proxy, is more than sufficient, also because Typesettercms is so fast. It stores the content of each page in a separate multimedia-array.
+
+****A final note on CMS speed**: A vserver or a shared hosting server hosts up to 100 (or even up to 1,000 in some countries) users who share the available computing power. Furthermore, the server has a network connection with bandwidth that is distributed across the total processing load. Providers also deliberately limit per-user bandwidth to avoid compromising their total purchased bandwidth capacity. Consequently, the delivery of images, JS, and CSS during the initial full page load—the metric evaluated by tools like PageSpeed—is constrained by this bandwidth and server load; in such cases, even the fastest web server won't help much.
 
 * Nginx - configuration ( see also [winginx](https://www.winginx.com/en/htaccess) - online converter ) - but NOT for [CSP-conversion](https://github.com/gtbu/Typesetter5.2/wiki/Security-Features#csp)
 
