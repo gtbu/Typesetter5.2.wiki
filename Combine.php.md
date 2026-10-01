@@ -2,18 +2,15 @@ The file [combine.php](https://github.com/gtbu/Typesetter5.2/blob/master/include
  
 bootstrap3-js, bootstrap4-js , bootstrap5.2-js and bootstrap-icons (Typesetter 5.3), fontawesome and fontawesome6 (Typesetter 5.3),
 
-***
-
+````
 'bootstrap5.3-js' => [	'file'	=> '/include/thirdparty/Bootstrap5.3/js/bootstrap.bundle.min.js',
 
 'bootstrap-icons' => [	'file'	=> '/include/thirdparty/Bootstrap5/fonts/bootstrap-icons.min.css',
-
+````
  etc.
-
-...
-
+This allows easy embedding these files in the [template.php](https://github.com/gtbu/typesetter-5.3-p8/blob/main/include/tool/Output/Combine.php#L531)
+````
  <head>
-
     <meta charset="utf-8">
 
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -24,6 +21,10 @@ bootstrap3-js, bootstrap4-js , bootstrap5.2-js and bootstrap-icons (Typesetter 5
 
     \gp\tool::LoadComponents( 'bootstrap3-js' , fontawesome);
 
-...
+````
+or also in the template 
+````
+common::LoadComponents( 'bootstrap4-js,fontawesome' );
+````
 
-This method allows easy embedding these files [in the template.php](https://github.com/gtbu/Typesetter5.2/blob/master/themes/Bootswatch4_Scss/template.php#L12)
+
