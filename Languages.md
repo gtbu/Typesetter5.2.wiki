@@ -1,8 +1,25 @@
 Typesetter5 has language files in the [language](https://github.com/gtbu/Typesetter5.2/tree/master/include/languages/) folder. 
 
+a language file contains an array with content like 
+````
+$langmessage = array (
+	'LOGGED_OUT'                      => 'You have been logged out.',
+	'configuration'                   => 'Configuration',
+	'Current Configuration'           => 'Current Configuration',
+	'Appearance'                      => 'Appearance',
+	'Content'                         => 'Content',
+	'Settings'                        => 'Settings',
+        .....
+        'Customizer'                      => 'Customizer',
+        );
+````
 In the code You can write : 
 ````
 msg($langmessage['OOPS'].' (Invalid Gadget)');    ---> OOPS will be translated into the language which You had chosen as standard for the cms.
+
+or
+
+echo $langmessage['confirm_uninstall'];
 
 or (also in plugins) :
 
