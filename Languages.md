@@ -1,4 +1,4 @@
-Typesetter5 has language files in the [language](https://github.com/gtbu/Typesetter5.2/blob/main/include/languages/) folder. 
+Typesetter5 has language files in the [language](https://github.com/gtbu/Typesetter5.2/tree/master/include/languages/) folder. 
 
 In the code You can write : 
 ````
