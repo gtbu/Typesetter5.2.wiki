@@ -15,7 +15,8 @@ $langmessage = array (
 ````
 In the code You can write : 
 ````
-msg($langmessage['OOPS'].' (Invalid Gadget)');    ---> OOPS will be translated into the language which You had chosen as standard for the cms.
+msg($langmessage['OOPS'].' (Invalid Gadget)');    ---> OOPS will be translated into the language which You had chosen as standard for the cms. 
+In the case of english (en) : 'Oops, that didn\'t work, please try again.'.
 
 or
 
