@@ -138,7 +138,7 @@
 			</td>
 		</tr>
 		<tr>
-			<td><em>$langmessage</em></td>
+			<td><em>$(langmessage)[https://github.com/gtbu/Typesetter5.2/tree/master/include/languages]</em></td>
 			<td>array</td>
 			<td>Predefined terms in the configured user interface language.</td>
 		</tr>
