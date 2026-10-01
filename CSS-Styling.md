@@ -16,5 +16,6 @@ The menu - point : _Menu Output - classes_ allows to add custom - classes to eac
 
 * More [mixins](https://github.com/uswds/uswds/tree/837f00f318784d180748414c4ddebf915776bc02/src/stylesheets/core/mixins) (untested with Typesetter)
 
-* [Responsive standard Css-grid](https://wiki.selfhtml.org/wiki/CSS/Tutorials/Grid/responsive_Raster_ohne_Media_Queries) 
-* [a flexbox - solution](https://github.com/kristoferjoseph/flexboxgrid) and a [small css- library ](https://github.com/pure-css/pure/) with a grid inside
+* [Responsive standard Css-grid](https://wiki.selfhtml.org/wiki/Grid_Layout/Responsive_Raster_ohne_Media_Queries) 
+* [a flexbox - solution](https://github.com/kristoferjoseph/flexboxgrid) 
+* a [small css- library ](https://github.com/pure-css/pure/) with a grid inside
