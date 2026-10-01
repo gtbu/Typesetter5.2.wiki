@@ -138,12 +138,12 @@
 			</td>
 		</tr>
 		<tr>
-			<td><em>$(langmessage)[https://github.com/gtbu/Typesetter5.2/tree/master/include/languages]</em></td>
+			<td><em>$langmessage</em></td>
 			<td>array</td>
 			<td>Predefined terms in the configured user interface language.</td>
 		</tr>
 		<tr>
-			<td><em>$languages</em></td>
+			<td>($languages)[https://github.com/gtbu/Typesetter5.2/tree/master/include/languages]</td>
 			<td>array</td>
 			<td>Available languages Typesetter has a translation for.</td>
 		</tr>
