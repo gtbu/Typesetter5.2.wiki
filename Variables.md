@@ -2,7 +2,7 @@
 
 <h3>Common Variables</h3>
 
-<table class="table table-bordered table-striped">
+<table class="table table-bordered table-striped" style="max-width:80vw;">
 	<thead>
 		<tr>
 			<th scope="col">Variable Name</th>
@@ -143,9 +143,9 @@
 			<td>Predefined terms in the configured user interface language.</td>
 		</tr>
 		<tr>
-			<td>$[languages](https://github.com/gtbu/Typesetter5.2/tree/master/include/languages)</td>
+			<td>$languages</td>
 			<td>array</td>
-			<td>Available languages Typesetter has a translation for.</td>
+			<td>Available <a href="https://github.com/gtbu/Typesetter5.2/wiki/Languages/">languages</a> Typesetter has a translation for.</td>
 		</tr>
 		<tr>
 			<td><em>$linkPrefix</em></td>
