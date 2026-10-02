@@ -49,3 +49,6 @@ if (class_exists('gpOutput') && method_exists('gpOutput', 'GetGadget')) {
 		gpOutput::GetGadget('gadgetname');}
 ````
 * Sometimes gpOutput::Flush(); can improve speed
+
+### Gadgets in single Pages
+If you want to add a gadget to a specific page, navigate to that page. At the top, under "Sections," you will find the area selection. Click on "File" in the center of the selection areas; a dropdown menu will appear from which you can select the gadget. (You can sometimes also copy the source code of the inserted gadget using the CKEditor's "Source" button and paste it into a sidebar or footer—though inserting PHP into the page is blocked via rmPHP for security reasons.)
