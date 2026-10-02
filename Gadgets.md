@@ -9,7 +9,7 @@ gpOutput::Get('Gadget','Gadget_Name');
 1071 [output.php](https://github.com/gtbu/Typesetter5.2/blob/master/include/tool/Output.php#L1071) public static function GetGadget($id)
 
 ### Gadgets in single Pages
-If you want to add a gadget to a specific page, navigate to that page. At the top, under "Sections," you will find the area selection. Click on "File include" button of the selectable areas; This adds an area. If You edit the area, a dropdown menu will appear from which you can select the gadget, and then save and publish. 
+If you want to add a gadget to a specific page, navigate to that page. At the top, under "[Sections](https://github.com/gtbu/Typesetter5.2/wiki/Sections)," you will find the area selection. Click on "File include" button of the selectable areas; This adds an area. If You edit the area, a dropdown menu will appear from which you can select the gadget, and then save and publish. 
 (You can sometimes also copy the source code of the inserted gadget using the CKEditor's "Source" button and paste it into a sidebar or footer—though inserting PHP into the page is blocked [via rmPHP](https://github.com/gtbu/Typesetter5.2/wiki/PHP-or-JS-in-editable-areas) for security reasons.)
 
 ###  CMS Built-in Gadgets are : 
