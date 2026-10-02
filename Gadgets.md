@@ -20,6 +20,8 @@ If You edit the area -  via the _section-list_ --> File include --> pen in the r
 *  Admin Link
 *  Login Link
 
+***
+
 1248 [output.php](https://github.com/gtbu/Typesetter5.2/blob/master/include/tool/Output.php#L1248) 
 ````
 public static function Area($name,$html)
