@@ -17,3 +17,5 @@ $addonPathCode, however, is an absolute path like  <i>/var/www/typesetter/data/
 4.  global $addonPathData
 
   $addonPathData gives you an absolute path to a writable folder within the /data folder specific to your addon.
+
+5. global $addonDataFolder, $addonCodeFolder; //deprecated
