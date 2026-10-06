@@ -1,16 +1,16 @@
 Typesetter Cms has 3 types of plugins 
 
-** [Gadgets](https://github.com/gtbu/Typesetter5.2/wiki/Gadgets) - installation and GetGadget-call in the theme-code
+** [Gadgets](https://github.com/gtbu/Typesetter5.2/wiki/Gadgets) - installation and GetGadget-call in the theme-code (or with Sections -> File-Area -> Publish (then : edit the new added area and choose the gadget-name in the scrollable popup  and publish. This adds a gadget to a single page)
 
-** Section-plugins - in the page-menu under sections -> plugins
+** Section-plugins - in the page-menu under sections -> _plugins_
 
-** general plugins - as for additional fonts etc.
+** General plugins - as for additional fonts etc. - appear in the Cms side menu after installation under available plugins - sometimes the admin must give additional rights in the user-profile : Details)
 
-The installation of plugins can be done
+_The installation of plugins can be done_
 
-* from the Internet (at the moment not possible since Tyesettercms.com is down - but will come back from github) into directory :  /_data/addoncode ) 
+* From the Internet (at the moment not possible since Tyesettercms.com is down) into directory :  /_data/addoncode ) 
 
-* manually with ftp (filezilla-portable) into the directory /Addons. (Winscp doesnt copy all types of files.)
+* Manually with ftp (filezilla-portable) into the directory /Addons. (Winscp doesnt copy all types of file-types.)
 
 ![Available plugins](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Cms/available-plugins.jpg)
 
