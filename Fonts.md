@@ -6,6 +6,8 @@ In the styles.css of a Typesetter-theme it is possible to import a fonts-css wit
 
 
 ###  Local fonts in scss
+
+* used for example in Bootstrap4-Theme  _common/customizer_common_typography.scss
 ````
 $font-file-path: '../../themes/Bootstrap4/assets/css';
 
