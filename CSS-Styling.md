@@ -21,7 +21,7 @@ The menu - point : _Menu Output - classes_ allows to add custom - classes to eac
 Typesetter defines a Grid with gpRow and gpCol in incluse/css/additional.css
  
 * Adaption for Bootstrap 4 
-// convert Typesetter grid in scss to become Bootstrap 4 (flex) grid =====================
+// convert Typesetter grid in scss to become Bootstrap 4 (flex) grid (as in Bootswatch Themes)
 ````
 .gpRow    { @extend .row; }
 .gpCol-1  { @extend .col-md-1; }
