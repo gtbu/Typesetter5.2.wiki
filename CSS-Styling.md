@@ -46,7 +46,7 @@ display: none;
 content: none;
 ````
 
-***  Bootstrap 5.3 
+###  Bootstrap 5.3 ###
 For Bootstrap 5.3, the grid logic remains virtually the same: `.row` and `.col-md-*` still exist. Consequently, your code will work with almost no changes; however, you can generally remove any fixes intended for the old float/clear behavior, as Bootstrap 5 no longer handles columns using floats or the `::before`/`::after` clearing technique.
 
 // Typesetter grid -> Bootstrap 5.3 grid
@@ -84,7 +84,7 @@ For Bootstrap 5.3, the grid logic remains virtually the same: `.row` and `.col-m
   }
 }
 ````
-***** What’s changing
+** What’s changing
 
 .gpRow continues to map to .row; Bootstrap 5.3 still uses Flexbox for this. 
 
@@ -97,10 +97,157 @@ margin-bottom: unset is not a Bootstrap issue, but rather a reset for Typesetter
 @extend .col-md-4 only works if the Bootstrap Sass is loaded or imported before your theme’s SCSS, and the class is available within the same Sass compilation. If you are using the precompiled Bootstrap CSS instead, @extend will trigger a Sass error because .col-md-4 does not exist there as a Sass selector.
 
 In that case, it is better to use a CSS variable or a direct declaration:
+````
+.gpRow {
+  display: flex;
+  flex-wrap: wrap;
+  margin-right: -0.75rem;
+  margin-left: -0.75rem;
+}
+
+@for $i from 1 through 11 {
+  .gpCol-#{$i} {
+    flex: 0 0 auto;
+    width: percentage($i / 12);
+    padding-right: 0.75rem;
+    padding-left: 0.75rem;
+  }
+}
+
+.gpCol-12 {
+  flex: 0 0 auto;
+  width: 100%;
+  padding-right: 0.75rem;
+  padding-left: 0.75rem;
+}
+
+[class*="gpCol-"] {
+  margin-bottom: unset;
+}
+````
+This corresponds to the standard 5.3 grid with a total spacing of 1.5rem between the columns; Bootstrap implements this spacing as horizontal padding on the columns and compensates for it on the `.row` element using negative margins.
+If you do not want any spacing:
+
+In the second variant, replace `0.75rem` with `0` and the negative row margins with `0`. In Bootstrap 5.3, this is equivalent to what was previously `.no-gutters` and is now `.g-0`.
+
+** Using Bootstrap Sass mixins
+
+If you include Bootstrap 5.3 as SCSS, use the official grid mixins:
+
+// Typesetter grid -> Bootstrap 5.3 grid
+````
+.gpRow {
+  @include make-row();
+}
+
+// Spalten ab md aufwärts
+@for $i from 1 through 11 {
+  .gpCol-#{$i} {
+    @include make-col-ready();
+    @include media-breakpoint-up(md) {
+      @include make-col($i);
+    }
+  }
+}
+
+.gpCol-12 {
+  @include make-col-ready();
+  @include make-col(12);
+}
+
+[class*="gpCol-"] {
+  margin-bottom: unset;
+}
+````
+`make-row()` creates the flex-row behavior, `make-col-ready()` establishes the column box model—including gutters—and `make-col($i)` defines the width, ranging from 1 to 12 grid units.
+Without Bootstrap Sass
+
+If Bootstrap is loaded only as precompiled CSS, you can still achieve this using standard SCSS/CSS. The following example uses the same default gutters as Bootstrap 5.3: 1.5rem horizontally, which translates to 0.75rem of padding per column.
+````
+.gpRow {
+  display: flex;
+  flex-wrap: wrap;
+  margin-right: -0.75rem;
+  margin-left: -0.75rem;
+}
+
+@for $i from 1 through 11 {
+  .gpCol-#{$i} {
+    flex: 0 0 auto;
+    width: percentage($i / 12);
+    padding-right: 0.75rem;
+    padding-left: 0.75rem;
+  }
+}
+
+.gpCol-12 {
+  flex: 0 0 auto;
+  width: 100%;
+  padding-right: 0.75rem;
+  padding-left: 0.75rem;
+}
+
+[class*="gpCol-"] {
+  margin-bottom: unset;
+}
+
+// Typesetter-Clears ausblenden
+.filetype-wrapper_section.row {
+  > .gpclear {
+    display: none;
+  }
+
+  &::after {
+    content: none;
+  }
+}
+````
+Responsive Behavior
+
+The version above is "md-first": the columns only take effect from the Bootstrap `md` breakpoint (starting at 768px by default). Below that, they stack because they do not yet have a fixed width.
+
+If you want to replicate this behavior exactly, use a media query:
+````
+@for $i from 1 through 11 {
+  .gpCol-#{$i} {
+    flex: 0 0 auto;
+    width: percentage($i / 12);
+    padding-right: 0.75rem;
+    padding-left: 0.75rem;
+  }
+}
+````
+For true Bootstrap behavior, however, the width should only be applied starting at `min-width: 768px`:
+
+````
+@for $i from 1 through 11 {
+  .gpCol-#{$i} {
+    padding-right: 0.75rem;
+    padding-left: 0.75rem;
+
+    @media (min-width: 768px) {
+      flex: 0 0 auto;
+      width: percentage($i / 12);
+    }
+  }
+}
+
+.gpCol-12 {
+  width: 100%;
+  padding-right: 0.75rem;
+  padding-left: 0.75rem;
+}
+````
+Recommendation
+
+*Bootstrap available as SCSS: Use the mixin approach; it remains the most reliable option when updating Bootstrap. 
+
+*Bootstrap available only as CSS: Use the standard CSS/SCSS approach. 
+
+* No horizontal spacing desired: Set all 0.75rem paddings and the negative .gpRow margins to 0; this is functionally equivalent to Bootstrap’s g-0.
 
 
-
-
+***
 
 * [Responsive standard Css-grid](https://wiki.selfhtml.org/wiki/Grid_Layout/Responsive_Raster_ohne_Media_Queries) 
 * [a flexbox - solution](https://github.com/kristoferjoseph/flexboxgrid) 
