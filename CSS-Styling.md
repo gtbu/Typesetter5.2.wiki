@@ -16,6 +16,92 @@ The menu - point : _Menu Output - classes_ allows to add custom - classes to eac
 
 * More [mixins](https://github.com/uswds/uswds/tree/837f00f318784d180748414c4ddebf915776bc02/src/stylesheets/core/mixins) (untested with Typesetter)
 
+### Typesetter grid  and Bootstrap ###
+
+Typesetter defines a Grid with gpRow and gpCol in incluse/css/additional.css
+ 
+* Adaption for Bootstrap 4 
+// convert Typesetter grid in scss to become Bootstrap 4 (flex) grid =====================
+````
+.gpRow    { @extend .row; }
+.gpCol-1  { @extend .col-md-1; }
+.gpCol-2  { @extend .col-md-2; }
+.gpCol-3  { @extend .col-md-3; }
+.gpCol-4  { @extend .col-md-4; }
+.gpCol-5  { @extend .col-md-5; }
+.gpCol-6  { @extend .col-md-6; }
+.gpCol-7  { @extend .col-md-7; }
+.gpCol-8  { @extend .col-md-8; }
+.gpCol-9  { @extend .col-md-9; }
+.gpCol-10 { @extend .col-md-10; }
+.gpCol-11 { @extend .col-md-11; }
+.gpCol-12 { @extend .col-12; }
+[class *= "gpCol-"] { margin-bottom: unset; }
+
+// fixes for flex grid
+.filetype-wrapper_section.row {
+> .gpclear {
+display: none;
+} &:after{
+content: none;
+````
+
+***  Bootstrap 5.3 
+For Bootstrap 5.3, the grid logic remains virtually the same: `.row` and `.col-md-*` still exist. Consequently, your code will work with almost no changes; however, you can generally remove any fixes intended for the old float/clear behavior, as Bootstrap 5 no longer handles columns using floats or the `::before`/`::after` clearing technique.
+
+// Typesetter grid -> Bootstrap 5.3 grid
+````
+.gpRow {
+  @extend .row;
+}
+
+.gpCol-1  { @extend .col-md-1; }
+.gpCol-2  { @extend .col-md-2; }
+.gpCol-3  { @extend .col-md-3; }
+.gpCol-4  { @extend .col-md-4; }
+.gpCol-5  { @extend .col-md-5; }
+.gpCol-6  { @extend .col-md-6; }
+.gpCol-7  { @extend .col-md-7; }
+.gpCol-8  { @extend .col-md-8; }
+.gpCol-9  { @extend .col-md-9; }
+.gpCol-10 { @extend .col-md-10; }
+.gpCol-11 { @extend .col-md-11; }
+.gpCol-12 { @extend .col-12; }
+
+[class*="gpCol-"] {
+  margin-bottom: unset;
+}
+
+// If Typesetter continues to generate .gpclear elements or ::after clears,
+// you can optionally keep these fixes:
+.filetype-wrapper_section.row {
+  > .gpclear {
+    display: none;
+  }
+
+  &::after {
+    content: none;
+  }
+}
+````
+***** What’s changing
+
+.gpRow continues to map to .row; Bootstrap 5.3 still uses Flexbox for this. 
+
+.col-md-1 through .col-md-11 remain valid in Bootstrap 5.3; .col-12 represents full width across all breakpoints. 
+
+margin-bottom: unset is not a Bootstrap issue, but rather a reset for Typesetter styles; it can remain if your theme requires it.
+
+-- Important note regarding @extend
+
+@extend .col-md-4 only works if the Bootstrap Sass is loaded or imported before your theme’s SCSS, and the class is available within the same Sass compilation. If you are using the precompiled Bootstrap CSS instead, @extend will trigger a Sass error because .col-md-4 does not exist there as a Sass selector.
+
+In that case, it is better to use a CSS variable or a direct declaration:
+
+
+
+
+
 * [Responsive standard Css-grid](https://wiki.selfhtml.org/wiki/Grid_Layout/Responsive_Raster_ohne_Media_Queries) 
 * [a flexbox - solution](https://github.com/kristoferjoseph/flexboxgrid) 
 * a [small css- library ](https://github.com/pure-css/pure/) with a grid inside
