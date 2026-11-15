@@ -11,6 +11,6 @@ A typesetter theme has some basic files
 
 * Typesetter 5.3 supports since 8/25 Less 3.13.1 with an inbuilt less-php-compiler.
 
-* A theme has a clar structure : Head - Navigation - Content (evtl. with sidebar) - Footer . 
+* A theme has a clear structure : Head - Navigation - Content (evtl. with sidebar) - Footer . 
 
 For the navigation exists a simple Navwalker as shown for example in [this Bootstrap theme](https://github.com/gtbu/typesetter-5.3-p8/blob/main/themes/Bootswatch5.2_Scss/template.php#L60), which allows to add specific styles.
