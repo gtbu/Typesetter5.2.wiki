@@ -17,7 +17,7 @@ If You edit the area -  via the _section-list_ --> File include --> pen in the r
 (You cannot copy the source code of the inserted gadget into a sidebar or footer—though inserting PHP into the page is blocked [via rmPHP](https://github.com/gtbu/Typesetter5.2/wiki/PHP-or-JS-in-editable-areas) for security reasons.)
 
 ### Gadgets in Extra Areas 
-In this case You go to _Themes -> Manage_ where you see the installed themes. Choose a theme, then in the list :  _Edit this layout_ : A window with right sidebar for the custom.(s-)css opens. Klick at an _Extra Area_ and you see two Insert - Remove - Buttons. Klick at Insert , and a window with header : "Extra contens, Gadgets, LinkMenus, Custom menu" opens. Just choose _Gadgets_ and then the registered Gadget in the list. --- and _Save_.
+In this case You go to _Themes -> Manage_ where you see the installed themes. Choose a theme, then in the list :  _Edit this layout_ : A window with right sidebar for the custom.(s-)css opens. Klick at an _Extra Area_ and you see two Insert - Remove - Buttons. Klick at Insert , and a window with header : "Extra contents, _Gadgets_, LinkMenus, Custom menu" opens. Just choose _Gadgets_ and then the registered Gadget in the list. --- and _Save_.
 
 ###  CMS Built-in Gadgets are : 
 *  Contact
