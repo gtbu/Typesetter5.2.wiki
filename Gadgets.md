@@ -3,8 +3,9 @@
 [Variable :](https://github.com/gtbu/Typesetter5.2/wiki/General-Dev-%E2%80%93-Variables)  $GP_GETALLGADGETS ; boolean : Normally used in a theme's settings.php file to define if all available Gadgets should be loaded by default (for testing which gadget-areas are available).
 
 The **Gadget - Name** stands in the **addon.ini** of the plugin like [Gadget:Easy_Comments] --> Easy_Comments  .  It is not the name of the first line !  Gadgets are also used in themes like bootstrap4.
-gpOutput::Get('Gadget','Gadget_Name'); 
-* now Typesetter 5.2 : gpOutput::GetGadget('Gadget_Name'); 
+
+* Old : gpOutput::Get('Gadget','Gadget_Name'); 
+* Now Typesetter 5.2+ : gpOutput::GetGadget('Gadget_Name'); 
 
 1071 [output.php](https://github.com/gtbu/Typesetter5.2/blob/master/include/tool/Output.php#L1071) public static function GetGadget($id)
 
