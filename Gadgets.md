@@ -10,7 +10,8 @@ gpOutput::Get('Gadget','Gadget_Name');
 
 ### Gadgets in single Pages
 If you want to add a gadget to a specific page, navigate to that page. At the top, under "[Sections](https://github.com/gtbu/Typesetter5.2/wiki/Sections)," you will find the area selection. <br>
-Click on "File include" button![>>](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Cms/section-include.png) of the selectable areas; This adds an area. <br>
+Click on "File include" button!![>>](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Cms/section-include.png) or ![new](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Cms/file-gadget.png) of the selectable areas; This adds an area. <br>
+
 If You edit the area -  via the _section-list_ --> File include --> pen in the right corner or direct in the page - , a dropdown menu (with scroll down) will appear from which you can select the gadget, and then save and publish. <br>
 (You cannot copy the source code of the inserted gadget into a sidebar or footer—though inserting PHP into the page is blocked [via rmPHP](https://github.com/gtbu/Typesetter5.2/wiki/PHP-or-JS-in-editable-areas) for security reasons.)
 
