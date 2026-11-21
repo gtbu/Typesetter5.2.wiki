@@ -1,4 +1,4 @@
-Typesettercms has _inbuilt themes_ under /themes and until 2022 the option to load themes from the now closed Typesetterms.com repository. 
+Typesettercms has _inbuilt themes_ under /themes and until 2022 the option to load themes from the now closed (caution now casino-page!) Typesetterms.com repository. 
 Such Themes landed under data/_themes/crypted-theme-directory-name.  It is still possible to make such a directory manually und then unpack the content of any theme. Such themes appear then at the end of the available themes list - evtl. first under themepage 2.
 
 A typesetter theme has some basic files
