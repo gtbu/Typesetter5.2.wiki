@@ -1,4 +1,4 @@
-[Gadgets:](https://github.com/gtbu/Typesetter5.2/wiki/Addon-Dev-%E2%80%93-Plugin-Pages#gadgets) are content elements of addons (like : Back2Top_Button ; Simple-Blog). They can be added to the layout via Layout Manager or to the content via _File Include sections_ or direct in the template.php at the place where they should appear (though sometimes not because of unprecise programming of the authors).
+[Gadgets:](https://github.com/gtbu/Typesetter5.2/wiki/Addon-Dev-%E2%80%93-Plugin-Pages#gadgets) are content elements of addons (like : Back2Top_Button ; Simple-Blog). They can be added to the layout via Layout Manager (Extra-Area -> Insert -> Gadget) or to the content via _File Include sections_ or direct in the template.php at the place where they should appear (though sometimes not because of unprecise programming of the authors).
 
 [Variable :](https://github.com/gtbu/Typesetter5.2/wiki/General-Dev-%E2%80%93-Variables)  $GP_GETALLGADGETS ; boolean : Normally used in a theme's settings.php file to define if all available Gadgets should be loaded by default (for testing which gadget-areas are available).
 
