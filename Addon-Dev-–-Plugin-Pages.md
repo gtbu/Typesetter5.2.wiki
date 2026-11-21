@@ -41,8 +41,7 @@ echo '<h2>A Special Page</h2>';
 echo '<p>This page was created by my first Typesetter plugin.</p>';
   
 ```
-  
-  
+    
 <blockquote>
 <h3>Notes</h3>
 
@@ -73,7 +72,7 @@ We already know how to define a new ini-section. Now we use 'Admin_Link:Admin_My
 
 Again, create a new `Admin.php` file and add some PHP:
 
-##### Content of Admin.php #####
+#### Content of Admin.php ####
 ```php
 <?php 
  
@@ -84,11 +83,26 @@ echo '<p>This is the configuration page of my first Typesetter plugin. </p>';
   
 ```
   
-**Ready to install**
+***
+
+### Gadgets - [Example](https://github.com/gtbu/Typesetter5.2/blob/master/addons/--Easy_Comments/Addon.ini)###
+Addon with Gadget Option have a special entry
+[Gadget:Easy_Comments]
+;optional, relative to the addon directory
+script = 'EasyComments_Gadget.php'
+
+;optional, relative to the plugin's data directory
+;data = 'Gadget_Data.php'
+
+; optional
+class = 'EasyComments_Gadget'
+
+The **Gadget name** is here Easy_Comments (not the name of the first line of the addon.ini !)
+
+### Ready to install**
 
 At this point you may already install your plugin via Typesetter's _Admin Toolbox &rarr; Plugins &rarr; Manage &rarr; Available &rarr; My First Plugin_. Of course this plugin yet doesn't do much and the Admin Page won't actually have configuration options.  
   
-
 <blockquote>
 <h3>Upgrade</h3>
 You may always change the code of installed plugins. Sometimes you will need to click the 'Upgrade' link in the <em>Options</em> section of your plugin on the <em>Plugins &rarr; Manage</em> page in order to activate new parts and features. There are also cases where un-installation and re-installation is required, e.g. when you want to change the plugin name.
