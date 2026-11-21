@@ -85,8 +85,9 @@ echo '<p>This is the configuration page of my first Typesetter plugin. </p>';
   
 ***
 
-### Gadgets - [Example](https://github.com/gtbu/Typesetter5.2/blob/master/addons/--Easy_Comments/Addon.ini)###
-Addon with Gadget Option have a special entry
+## Gadgets 
+Addons with a Gadget Option have a special Gadget-entry - [Example](https://github.com/gtbu/Typesetter5.2/blob/master/addons/--Easy_Comments/Addon.ini).
+
 [Gadget:Easy_Comments]
 ;optional, relative to the addon directory
 script = 'EasyComments_Gadget.php'
@@ -97,9 +98,9 @@ script = 'EasyComments_Gadget.php'
 ; optional
 class = 'EasyComments_Gadget'
 
-The **Gadget name** is here Easy_Comments (not the name of the first line of the addon.ini !)
+The **Gadget name** is here Easy_Comments (not the name of the first line of the addon.ini ! Please avoid empty spaces like Easy Comments.) 
 
-### Ready to install**
+### Ready to install
 
 At this point you may already install your plugin via Typesetter's _Admin Toolbox &rarr; Plugins &rarr; Manage &rarr; Available &rarr; My First Plugin_. Of course this plugin yet doesn't do much and the Admin Page won't actually have configuration options.  
   
