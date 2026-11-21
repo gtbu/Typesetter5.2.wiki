@@ -1,3 +1,6 @@
+Typesettercms has _inbuilt themes _under /themes and until 2022 the option to load themes from the now closed Typesetterms.com repository. 
+Such Themes landed under data/_themes/cryptedthemedirrectoryname.  Iit is still possible to make such a directory manually und then unpack the content of any theme. Such themes appear then at the end of the available themes list - evtl. first under themepage 2.
+
 A typesetter theme has some basic files
 1. [Addon.ini](https://github.com/gtbu/Typesetter5.2/wiki/Addon-Dev-%E2%80%93-Addon.ini) for name and parameters and registration
 2. template.php for the theme-structure 
@@ -7,7 +10,7 @@ A typesetter theme has some basic files
 
 * **Multi-color-themes** have a standard template.php and "color"-subdirectories with another template.php or only different styles.
 
-* Typesettercms supports [Bootstrap Framework](https://www.w3schools.com/bootstrap5/bootstrap_get_started.php) 3 , 4 and 5 with the inbuilt scss-complier.
+* Typesettercms supports besides css the [Bootstrap Framework](https://www.w3schools.com/bootstrap5/bootstrap_get_started.php) 3 , 4 and 5 with the inbuilt scss-compiler.
 
 * Typesetter 5.3 supports since 8/25 Less 3.13.1 with an inbuilt less-php-compiler.
 
