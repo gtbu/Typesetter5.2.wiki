@@ -87,7 +87,7 @@ echo '<p>This is the configuration page of my first Typesetter plugin. </p>';
 
 ## Gadgets 
 Addons with a Gadget Option have a special Gadget-entry - [Example](https://github.com/gtbu/Typesetter5.2/blob/master/addons/--Easy_Comments/Addon.ini).
-
+````
 [Gadget:Easy_Comments]
 ;optional, relative to the addon directory
 script = 'EasyComments_Gadget.php'
@@ -97,7 +97,7 @@ script = 'EasyComments_Gadget.php'
 
 ; optional
 class = 'EasyComments_Gadget'
-
+````
 The **Gadget name** is here Easy_Comments (not the name of the first line of the addon.ini ! Please avoid empty spaces like Easy Comments.) 
 
 ### Ready to install
