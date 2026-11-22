@@ -5,4 +5,6 @@ The core only recognizes ExtraAreas in data/_extra (function AreaExists). If a t
 
 After adding and editing, these areas still need to be published!
 
+* You can insert [Gadgets](https://github.com/gtbu/Typesetter5.2/wiki/Gadgets) into such Areas, and also edit Text and insert images manually.
+
 * A special type of Typesetter extra-areas are the [sections](https://github.com/gtbu/Typesetter5.2/wiki/Sections).
