@@ -21,35 +21,35 @@
 			<th>In Add-ons</th>
 		</tr>
 		<tr class="line_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/AllowedTypes" title="AllowedTypes">AllowedTypes</a></td>
+			<td><a href="/Plugin_Hooks/AllowedTypes" title="AllowedTypes">AllowedTypes</a></td>
 			<td>filter</td>
 			<td>4.5 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>2</td>
 		</tr>
 		<tr class="line_row odd_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/AntiSpam_Check" title="AntiSpam_Check">AntiSpam_Check</a></td>
+			<td><a href="/Plugin_Hooks/AntiSpam_Check" title="AntiSpam_Check">AntiSpam_Check</a></td>
 			<td>filter</td>
 			<td>2.3.3 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>2</td>
 		</tr>
 		<tr class="line_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/AntiSpam_Form" title="AntiSpam_Form">AntiSpam_Form</a></td>
+			<td><a href="/Plugin_Hooks/AntiSpam_Form" title="AntiSpam_Form">AntiSpam_Form</a></td>
 			<td>filter</td>
 			<td>2.3.3 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>2</td>
 		</tr>
 		<tr class="line_row odd_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/CKEditorConfig" title="CKEditorConfig">CKEditorConfig</a></td>
+			<td><a href="/Plugin_Hooks/CKEditorConfig" title="CKEditorConfig">CKEditorConfig</a></td>
 			<td>filter</td>
 			<td>3.6 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>14</td>
 		</tr>
 		<tr class="line_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/CKEditorPlugins" title="CKEditorPlugins">CKEditorPlugins</a></td>
+			<td><a href="/Plugin_Hooks/CKEditorPlugins" title="CKEditorPlugins">CKEditorPlugins</a></td>
 			<td>filter</td>
 			<td>3.6 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
@@ -63,119 +63,119 @@
 			<td>0</td>
 		</tr>
 		<tr class="line_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/contact_form_check" title="contact_form_check">contact_form_check</a></td>
+			<td><a href="/Plugin_Hooks/contact_form_check" title="contact_form_check">contact_form_check</a></td>
 			<td>filter</td>
 			<td>2.1 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>0</td>
 		</tr>
 		<tr class="line_row odd_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/contact_form_pre_captcha" title="contact_form_pre_captcha">contact_form_pre_captcha</a></td>
+			<td><a href="/Plugin_Hooks/contact_form_pre_captcha" title="contact_form_pre_captcha">contact_form_pre_captcha</a></td>
 			<td>action</td>
 			<td>2.1 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>0</td>
 		</tr>
 		<tr class="line_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/edit_layout_cmd" title="edit_layout_cmd">edit_layout_cmd</a></td>
+			<td><a href="/Plugin_Hooks/edit_layout_cmd" title="edit_layout_cmd">edit_layout_cmd</a></td>
 			<td>action</td>
 			<td>2.2 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>0</td>
 		</tr>
 		<tr class="line_row odd_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/edit_layout_end" title="edit_layout_end">edit_layout_end</a></td>
+			<td><a href="/Plugin_Hooks/edit_layout_end" title="edit_layout_end">edit_layout_end</a></td>
 			<td>action</td>
 			<td>2.2 &nbsp; to &nbsp; 2.4</td>
 			<td>1</td>
 			<td>0</td>
 		</tr>
 		<tr class="line_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/edit_layout_mid" title="edit_layout_mid">edit_layout_mid</a></td>
+			<td><a href="/Plugin_Hooks/edit_layout_mid" title="edit_layout_mid">edit_layout_mid</a></td>
 			<td>action</td>
 			<td>2.2 &nbsp; to &nbsp; 2.4</td>
 			<td>1</td>
 			<td>0</td>
 		</tr>
 		<tr class="line_row odd_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/FileChanged" title="FileChanged">FileChanged</a></td>
+			<td><a href="/Plugin_Hooks/FileChanged" title="FileChanged">FileChanged</a></td>
 			<td>action</td>
 			<td>3.5 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>0</td>
 		</tr>
 		<tr class="line_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/FileDeleted" title="FileDeleted">FileDeleted</a></td>
+			<td><a href="/Plugin_Hooks/FileDeleted" title="FileDeleted">FileDeleted</a></td>
 			<td>action</td>
 			<td>3.5 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>0</td>
 		</tr>
 		<tr class="line_row odd_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/FileUploaded" title="FileUploaded">FileUploaded</a></td>
+			<td><a href="/Plugin_Hooks/FileUploaded" title="FileUploaded">FileUploaded</a></td>
 			<td>action</td>
 			<td>2.0.1 &nbsp; to &nbsp; 4.6.1</td>
 			<td>2</td>
 			<td>0</td>
 		</tr>
 		<tr class="line_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/FinderOptionsClient" title="FinderOptionsClient">FinderOptionsClient</a></td>
+			<td><a href="/Plugin_Hooks/FinderOptionsClient" title="FinderOptionsClient">FinderOptionsClient</a></td>
 			<td>filter</td>
 			<td>4.6 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>1</td>
 		</tr>
 		<tr class="line_row odd_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/FinderOptionsServer" title="FinderOptionsServer">FinderOptionsServer</a></td>
+			<td><a href="/Plugin_Hooks/FinderOptionsServer" title="FinderOptionsServer">FinderOptionsServer</a></td>
 			<td>filter</td>
 			<td>4.6 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>0</td>
 		</tr>
 		<tr class="line_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/GenerateContent_Admin" title="GenerateContent_Admin">GenerateContent_Admin</a></td>
+			<td><a href="/Plugin_Hooks/GenerateContent_Admin" title="GenerateContent_Admin">GenerateContent_Admin</a></td>
 			<td>action</td>
 			<td>2.0 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>9</td>
 		</tr>
 		<tr class="line_row odd_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/GetAdminLink" title="GetAdminLink">GetAdminLink</a></td>
+			<td><a href="/Plugin_Hooks/GetAdminLink" title="GetAdminLink">GetAdminLink</a></td>
 			<td>action</td>
 			<td>4.3 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>0</td>
 		</tr>
 		<tr class="line_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/GetContent_After" title="GetContent_After">GetContent_After</a></td>
+			<td><a href="/Plugin_Hooks/GetContent_After" title="GetContent_After">GetContent_After</a></td>
 			<td>action</td>
 			<td>2.0.1 &nbsp; to &nbsp; 4.6.1</td>
 			<td>2</td>
 			<td>8</td>
 		</tr>
 		<tr class="line_row odd_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/GetDefaultContent" title="GetDefaultContent">GetDefaultContent</a></td>
+			<td><a href="/Plugin_Hooks/GetDefaultContent" title="GetDefaultContent">GetDefaultContent</a></td>
 			<td>filter</td>
 			<td>2.0 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>25</td>
 		</tr>
 		<tr class="line_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/GetExtra" title="GetExtra">GetExtra</a></td>
+			<td><a href="/Plugin_Hooks/GetExtra" title="GetExtra">GetExtra</a></td>
 			<td>filter</td>
 			<td>2.0.1 &nbsp; to &nbsp; 3.5.2</td>
 			<td>1</td>
 			<td>0</td>
 		</tr>
 		<tr class="line_row odd_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/GetHead" title="GetHead">GetHead</a></td>
+			<td><a href="/Plugin_Hooks/GetHead" title="GetHead">GetHead</a></td>
 			<td>action</td>
 			<td>2.0 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>49</td>
 		</tr>
 		<tr class="line_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/GetMenuArray" title="GetMenuArray">GetMenuArray</a></td>
+			<td><a href="/Plugin_Hooks/GetMenuArray" title="GetMenuArray">GetMenuArray</a></td>
 			<td>filter</td>
 			<td>3.0 &nbsp; to &nbsp; 4.6.1</td>
 			<td>2</td>
@@ -189,56 +189,56 @@
 			<td>3</td>
 		</tr>
 		<tr class="line_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/HeadContent" title="HeadContent">HeadContent</a></td>
+			<td><a href="/Plugin_Hooks/HeadContent" title="HeadContent">HeadContent</a></td>
 			<td>action</td>
 			<td>3.6 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>1</td>
 		</tr>
 		<tr class="line_row odd_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/Html_Output" title="Html_Output">Html_Output</a></td>
+			<td><a href="/Plugin_Hooks/Html_Output" title="Html_Output">Html_Output</a></td>
 			<td>filter</td>
 			<td>2.0.1 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>0</td>
 		</tr>
 		<tr class="line_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/InlineEdit_Scripts" title="InlineEdit_Scripts">InlineEdit_Scripts</a></td>
+			<td><a href="/Plugin_Hooks/InlineEdit_Scripts" title="InlineEdit_Scripts">InlineEdit_Scripts</a></td>
 			<td>filter</td>
 			<td>2.2 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>24</td>
 		</tr>
 		<tr class="line_row odd_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/LoggedIn" title="LoggedIn">LoggedIn</a></td>
+			<td><a href="/Plugin_Hooks/LoggedIn" title="LoggedIn">LoggedIn</a></td>
 			<td>filter</td>
 			<td>3.5 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>1</td>
 		</tr>
 		<tr class="line_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/MenuCommand" title="MenuCommand">MenuCommand</a></td>
+			<td><a href="/Plugin_Hooks/MenuCommand" title="MenuCommand">MenuCommand</a></td>
 			<td>filter</td>
 			<td>2.4 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>3</td>
 		</tr>
 		<tr class="line_row odd_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/MenuPageOptions" title="MenuPageOptions">MenuPageOptions</a></td>
+			<td><a href="/Plugin_Hooks/MenuPageOptions" title="MenuPageOptions">MenuPageOptions</a></td>
 			<td>action</td>
 			<td>2.4 &nbsp; to &nbsp; 4.6.1</td>
 			<td>2</td>
 			<td>3</td>
 		</tr>
 		<tr class="line_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/MenuPageTrashed" title="MenuPageTrashed">MenuPageTrashed</a></td>
+			<td><a href="/Plugin_Hooks/MenuPageTrashed" title="MenuPageTrashed">MenuPageTrashed</a></td>
 			<td>action</td>
 			<td>4.6 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>1</td>
 		</tr>
 		<tr class="line_row odd_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/NewSections" title="NewSections">NewSections</a></td>
+			<td><a href="/Plugin_Hooks/NewSections" title="NewSections">NewSections</a></td>
 			<td>filter</td>
 			<td>4.5 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
@@ -252,56 +252,56 @@
 			<td>8</td>
 		</tr>
 		<tr class="line_row odd_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/PageSetVars" title="PageSetVars">PageSetVars</a></td>
+			<td><a href="/Plugin_Hooks/PageSetVars" title="PageSetVars">PageSetVars</a></td>
 			<td>action</td>
 			<td>2.4 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>0</td>
 		</tr>
 		<tr class="line_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/PostedSlug" title="PostedSlug">PostedSlug</a></td>
+			<td><a href="/Plugin_Hooks/PostedSlug" title="PostedSlug">PostedSlug</a></td>
 			<td>filter</td>
 			<td>4.6 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>0</td>
 		</tr>
 		<tr class="line_row odd_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/RenameFileDone" title="RenameFileDone">RenameFileDone</a></td>
+			<td><a href="/Plugin_Hooks/RenameFileDone" title="RenameFileDone">RenameFileDone</a></td>
 			<td>action</td>
 			<td>2.4 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>1</td>
 		</tr>
 		<tr class="line_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/SaveSection" title="SaveSection">SaveSection</a></td>
+			<td><a href="/Plugin_Hooks/SaveSection" title="SaveSection">SaveSection</a></td>
 			<td>filter</td>
 			<td>2.0 &nbsp; to &nbsp; 3.5.2</td>
 			<td>1</td>
 			<td>23</td>
 		</tr>
 		<tr class="line_row odd_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/Search" title="Search">Search</a></td>
+			<td><a href="/Plugin_Hooks/Search" title="Search">Search</a></td>
 			<td>action</td>
 			<td>3.5 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>4</td>
 		</tr>
 		<tr class="line_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/SectionToContent" title="SectionToContent">SectionToContent</a></td>
+			<td><a href="/Plugin_Hooks/SectionToContent" title="SectionToContent">SectionToContent</a></td>
 			<td>filter</td>
 			<td>2.0 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>26</td>
 		</tr>
 		<tr class="line_row odd_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/SectionTypes" title="SectionTypes">SectionTypes</a></td>
+			<td><a href="/Plugin_Hooks/SectionTypes" title="SectionTypes">SectionTypes</a></td>
 			<td>filter</td>
 			<td>2.0 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
 			<td>24</td>
 		</tr>
 		<tr class="line_row">
-			<td><a href="https://www.typesettercms.com/Plugin_Hooks/WhichPage" title="WhichPage">WhichPage</a></td>
+			<td><a href="/Plugin_Hooks/WhichPage" title="WhichPage">WhichPage</a></td>
 			<td>filter</td>
 			<td>2.2 &nbsp; to &nbsp; 4.6.1</td>
 			<td>1</td>
