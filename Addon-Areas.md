@@ -1,4 +1,4 @@
-Typesetter treats Addon-Areas different from Areas in themes !
+Typesetter treats Addon-Areas different from [Extra Areas](https://github.com/gtbu/Typesetter5.2/wiki/Extra-Areas) in themes !
 
 * gpOutput::Get('Extra', 'Area_name'); may throw a user notice in Addons like : \gp\tool\Output::Area() must be called before all other output functions
 
