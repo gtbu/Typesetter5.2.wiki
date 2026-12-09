@@ -78,6 +78,9 @@ Both filter and action hooks are commonly used to process global variables (e.g.
 * [GenerateContent_Admin](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AAction%28%27GenerateContent_Admin%27%22)		(action)  
 				Add to all pages in case a user adds a gallery
 
+* [GetAddonText](https://github.com/gtbu/Typesetter5.2/blob/master/include/tool/Output.php#L1374) (action)
+                                May be used for editable one line Texts in addons (gpOutput::Get('Extra', 'Area_name'); may throw a user notice in Addons)
+
 * [GetAdminLink](https://github.com/gtbu/Typesetter5.2/search?q=%22Plugins%3A%3AAction%28%27GetAdminLink%27%22)							(action)  
 			May be used to add output to the admin link (login / logout link)
 
