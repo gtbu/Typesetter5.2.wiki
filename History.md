@@ -2,7 +2,7 @@
 
 ### History
 
-Typesetter CMS started 2008 as **Gpeasy CMS**, a free and open-source content management system (CMS) for PHP 4 under GPL V2 - license. 
+Typesetter CMS started 2008 as **Gpeasy CMS**, a free and open-source content management system (CMS) for PHP 4 under GPL V2 - license. You can still see this today in the many variables that begin with `gp_`.
 
 Gpeasy was developed by [Joshua Schmid](https://github.com/oyejorge) who opened a forum on gpeasy.com in 2010. 
 
@@ -38,15 +38,15 @@ In 2020, Grafik Krausz gave up web development, and due to the Ukraine war, thre
 However, Typesetter CMS was forked here on GitHub. This allowed the CMS to be further developed and updated for newer PHP versions, bugs to be fixed and new features to be added. The actual [version 5.3](https://github.com/gtbu/Typesetter-5.3-p8) is one of the fastest CMSs with [Pagespeed over 90%](https://pagespeed.web.dev/analysis/https-cms-2ix-ch/gqqhrlc9zi?form_factor=mobile) without special htacess-caching-parameters. 
 
 [Version 5.3](https://github.com/gtbu/Typesetter-5.3-p8) supports now
-* PHP 8.x.
-* jQuery UI 14.1 and jQuery 3.6.3
+* PHP 8.x
+* jQuery UI 14.2 and jQuery 3.6.4
 * Bootstrap - Framework 3.4 – 5.3
-* Scssphp 1.12
+* Scssphp 2.10
 * Lessphp 3.13 (before 2.53)
 * [[CKEditor]] 4.22 (with easy plugin-addition and skin-switching)
-* a Sil-Fonts - Repo
 * Elfinder 2.1 filemanager
-* [PhpMailer 6.9.1](https://github.com/PHPMailer/PHPMailer) with [G-Recaptcha v2](https://github.com/gtbu/Typesetter-5.3-p8/wiki/Google-Recapcha-v2%E2%80%903-and-spam) and Spam-Math-Plugin (under 'available plugins')
+* a Sil-Fonts - Repo
+* [PhpMailer 7.1](https://github.com/PHPMailer/PHPMailer) with [G-Recaptcha v2](https://github.com/gtbu/Typesetter-5.3-p8/wiki/Google-Recapcha-v2%E2%80%903-and-spam) and a Spam-Math-Plugin (under 'available plugins')
 
 In 2024, Joshua Schmid closed typesettercms.com and the distribution is now only here at Github.
 
