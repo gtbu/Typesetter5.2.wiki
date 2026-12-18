@@ -1,6 +1,7 @@
 The $page object
 
-The property definitions of the $page object in Typesetter CMS are distributed across multiple classes. This is achieved through an object-oriented programming principle known as inheritance. Depending on the URL called, a different class is used to create the $page object, but they all inherit from a common base class. <br>
+The property definitions of the $page object in Typesetter CMS are distributed across multiple classes. This is achieved through an object-oriented programming principle known as inheritance. Depending on the URL called, a different class is used to create the $page object, but they all inherit from a [common base class](https://github.com/gtbu/Typesetter5.2/blob/master/include/Page.php). 
+<br>
 The main.php file analyzes the requested URL to decide what type of page is being requested ( $page = new \gp\special\Page($title, $type);  --- $page->ajaxReplace[] = array('location',$url,0); etc. :
 
 * Use `global $page;` (evtl. also global $addonFolderName;) in your functions to access it. 
@@ -10,6 +11,8 @@ The $page object contains (almost) all data of the currently rendered page. You 
 Php-Css-Example : $page->css_user[]  = '/data/_addoncode/'.$addonFolderName.'/static/style.css'; <br>
 
 Php-jQuery-Example : $page->jQueryCode	.= '$(".blog_gadget_link").click(function(){ $(this).next(".nodisplay").toggle(); });';
+
+Php-Example : $page->SetTheme();
 ````
 <table class="table table-bordered table-striped" style="max-width:150%">
 	<thead>
