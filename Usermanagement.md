@@ -11,11 +11,11 @@ During installation, a user with administrator rights is automatic created.
 You revoke the rights by clicking the buttons. For example, the green "User Management" button: the user no longer has the right to change other people's passwords.
 
 ### Multiuser
-At the moment a logged-in user blocks the login of others users. 
+At the moment a logged-in user blocks the login of other users. 
 
 If you add in gp_config.php (not recommended - just for testing!)
-'''
+````
 define('gp_lock_time', 0);
-'''
+````
 several users can login parallel. Problems arise if users work at the same page or in the pagemanager etc. 
-This will be a theme of Typesetter 5.3.4
+* This will be a theme of Typesetter 5.3.4
