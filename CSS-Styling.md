@@ -16,11 +16,13 @@ The menu - point : _Menu Output - classes_ allows to add custom - classes to eac
 
 * More [mixins](https://github.com/uswds/uswds/tree/837f00f318784d180748414c4ddebf915776bc02/src/stylesheets/core/mixins) (untested with Typesetter)
 
-### Typesetter grid  and Bootstrap ###
+### Typesetter section s- grid  and Bootstrap ###
 
-Typesetter defines a Grid with gpRow and gpCol in incluse/css/additional.css
+Typesetter defines a Grid for sections  with gpRow and gpCol in incluse/css/additional.css
  
-* Adaption for Bootstrap 4 
+**NEW **: Since 12/2006 Typesetter5 has an [extended grid](https://github.com/gtbu/typesetter-5.3-p8/blob/main/include/css/additional.css)
+
+* Old Adaption for Bootstrap 4 
 // convert Typesetter grid in scss to become Bootstrap 4 (flex) grid (as in Bootswatch Themes)
 ````
 .gpRow    { @extend .row; }
@@ -240,15 +242,16 @@ For true Bootstrap behavior, however, the width should only be applied starting 
 ````
 Recommendation
 
-*Bootstrap available as SCSS: Use the mixin approach; it remains the most reliable option when updating Bootstrap. 
+* Bootstrap available as SCSS: Use the mixin approach; it remains the most reliable option when updating Bootstrap. 
 
-*Bootstrap available only as CSS: Use the standard CSS/SCSS approach. 
+* Bootstrap available only as CSS: Use the standard CSS/SCSS approach. 
 
 * No horizontal spacing desired: Set all 0.75rem paddings and the negative .gpRow margins to 0; this is functionally equivalent to Bootstrap’s g-0.
 
 
-***
+### Weblinks
 
 * [Responsive standard Css-grid](https://wiki.selfhtml.org/wiki/Grid_Layout/Responsive_Raster_ohne_Media_Queries) 
 * [a flexbox - solution](https://github.com/kristoferjoseph/flexboxgrid) 
 * a [small css- library ](https://github.com/pure-css/pure/) with a grid inside
+* [Css object model](https://developer.mozilla.org/en-US/docs/Web/API/CSS/registerProperty_static)
