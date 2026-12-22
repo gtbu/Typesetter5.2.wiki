@@ -16,11 +16,11 @@ The menu - point : _Menu Output - classes_ allows to add custom - classes to eac
 
 * More [mixins](https://github.com/uswds/uswds/tree/837f00f318784d180748414c4ddebf915776bc02/src/stylesheets/core/mixins) (untested with Typesetter)
 
-### Typesetter section s- grid  and Bootstrap ###
+### Typesetter sections- grid  and Bootstrap ###
 
-Typesetter defines a Grid for sections  with gpRow and gpCol in incluse/css/additional.css
+Typesetter defines a grid for sections with gpRow and gpCol in incluse/css/additional.css
  
-**NEW **: Since 12/2006 Typesetter5 has an [extended grid](https://github.com/gtbu/typesetter-5.3-p8/blob/main/include/css/additional.css)
+**NEW **: Since 12/2006 Typesetter5 has an [extended grid](https://github.com/gtbu/typesetter-5.3-p8/blob/main/include/css/additional.css#L198) - and the following adaptions are mostly not necessary
 
 * Old Adaption for Bootstrap 4 
 // convert Typesetter grid in scss to become Bootstrap 4 (flex) grid (as in Bootswatch Themes)
