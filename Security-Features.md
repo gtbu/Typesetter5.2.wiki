@@ -112,7 +112,24 @@ header('Strict-Transport-Security: max-age=31536000; includeSubDomains; preload'
 ````
 * [Hstspreload](https://hstspreload.org/)
 
+## Cache header ##
 
+Webserver / Reverse Proxy (Apache / Nginx)
+
+*    Apache (.htaccess oder VHost for the Login-Route):
+````
+  <IfModule mod_headers.c>
+      Header always set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
+      Header always set Pragma "no-cache"
+      Header always set Expires "0"
+  </IfModule>
+````
+*    Nginx (Location-Block für Login):
+````
+  add_header Cache-Control "no-store, no-cache, must-revalidate, max-age=0" always;
+  add_header Pragma "no-cache" always;
+  expires -1;
+````
 ## CSP ##
 
 A Content Security Policy is a security feature that helps prevent cross-site scripting (XSS) attacks.
